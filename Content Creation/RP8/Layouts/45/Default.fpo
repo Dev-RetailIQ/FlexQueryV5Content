@@ -1,0 +1,16 @@
+1
+2
+1
+1
+1
+1
+0
+
+
+
+
+
+"cashier",giDefault,10,stSum,svNone,0
+"doc_datetime",giDateDayOfWeek,1,stSum,svNone,0
+"iso_weekno",giDefault,10,stSum,svNone,0
+"hours_worked",giDefault,10,stSum,svNone,0

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Devart (www.devart.com), SQL document design file -->
+<!-- Modifying this generated file will probably render it invalid -->
+<Document>
+  <Properties>
+    <Type>SQL Document Design</Type>
+    <DatabaseProvider>a8c9171f-1f52-4698-85d8-8f58f0b59e75</DatabaseProvider>
+    <ProviderVersion>3.1.198.0</ProviderVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+  </Properties>
+  <Connection Name="RP9 Data (Oracle)">
+    <ConnectionString>User Id=reportuser;Server=RPROODS;Unicode=True;Direct=False;</ConnectionString>
+    <Database />
+  </Connection>
+  <Views ShowAdditionalViews="True" IsLayoutActiveAttribute="True" MainViewAttribute="Code" MainViewScale="50">
+    <View Name="Design" Visible="False" />
+    <View Name="Code" Active="True" Visible="True">
+      <Data>
+        <Parameters>
+          <Parameter Name="STARTDATE" Direction="Input" DbType="VarChar">01/01/2012</Parameter>
+          <Parameter Name="ENDDATE" Direction="Input" DbType="VarChar">01/01/2015</Parameter>
+        </Parameters>
+      </Data>
+    </View>
+    <View Name="Data" Visible="True" />
+    <View Name="Profiler" Visible="False" />
+    <View Name="PivotGrid" Visible="False" />
+  </Views>
+</Document>
