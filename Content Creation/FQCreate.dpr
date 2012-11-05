@@ -2,7 +2,7 @@ program FQCreate;
 
 uses
   ExceptionLog,
-  Vcl.Forms,
+  Forms,
   umain in 'umain.pas' {Form2};
 
 {$R *.res}

@@ -3,8 +3,8 @@ unit umain;
 interface
 
 uses
-  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
-  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, cxGraphics, cxControls, cxLookAndFeels,
+  Windows, Messages, SysUtils, Variants, Classes, Graphics,
+  Controls, Forms, Dialogs, cxGraphics, cxControls, cxLookAndFeels,
   cxLookAndFeelPainters, cxContainer, cxEdit, dxSkinsCore, dxSkinBlack,
   dxSkinBlue, dxSkinBlueprint, dxSkinCaramel, dxSkinCoffee, dxSkinDarkRoom,
   dxSkinDarkSide, dxSkinDevExpressDarkStyle, dxSkinDevExpressStyle, dxSkinFoggy,
@@ -17,11 +17,11 @@ uses
   dxSkinSpringTime, dxSkinStardust, dxSkinSummer2008, dxSkinTheAsphaltWorld,
   dxSkinsDefaultPainters, dxSkinValentine, dxSkinVS2010, dxSkinWhiteprint,
   dxSkinXmas2008Blue, cxStyles, dxSkinscxPCPainter, cxCustomData, cxFilter,
-  cxData, cxDataStorage, Data.DB, cxDBData, Vcl.ComCtrls, Winapi.ShlObj,
+  cxData, cxDataStorage, DB, cxDBData, ComCtrls, ShlObj,
   cxShellCommon, cxMaskEdit, cxDropDownEdit, cxShellComboBox, cxGridLevel,
   cxClasses, cxGridCustomView, cxGridCustomTableView, cxGridTableView,
   cxGridDBTableView, cxGrid, cxGroupBox, cxSplitter, cxTextEdit, cxMemo,
-  cxDBEdit, Vcl.Menus, Vcl.StdCtrls, cxButtons, ABSMain;
+  cxDBEdit, Menus, StdCtrls, cxButtons, ABSMain, cxNavigator;
 
 type
   TForm2 = class(TForm)

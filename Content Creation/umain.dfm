@@ -33,7 +33,6 @@ object Form2: TForm2
     DataBinding.DataSource = DataSource2
     Properties.ScrollBars = ssBoth
     TabOrder = 1
-    ExplicitLeft = 816
     Height = 627
     Width = 300
   end
@@ -43,7 +42,6 @@ object Form2: TForm2
     Width = 8
     Height = 627
     Control = cxDBMemo1
-    ExplicitLeft = 297
   end
   object cxSplitter2: TcxSplitter
     Left = 825
@@ -52,8 +50,6 @@ object Form2: TForm2
     Height = 627
     AlignSplitter = salRight
     Control = cxDBMemo2
-    ExplicitLeft = 760
-    ExplicitTop = 8
   end
   object cxGroupBox1: TcxGroupBox
     Left = 308
@@ -61,8 +57,6 @@ object Form2: TForm2
     Align = alClient
     PanelStyle.Active = True
     TabOrder = 4
-    ExplicitLeft = 233
-    ExplicitWidth = 631
     Height = 627
     Width = 517
     object cxGrid1: TcxGrid
@@ -72,7 +66,6 @@ object Form2: TForm2
       Height = 304
       Align = alTop
       TabOrder = 0
-      ExplicitWidth = 615
       object cxGrid1DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
         Navigator.Visible = True
@@ -130,8 +123,6 @@ object Form2: TForm2
       Height = 272
       Align = alClient
       TabOrder = 1
-      ExplicitLeft = 146
-      ExplicitTop = 352
       object cxGrid2DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
         Navigator.Visible = True
@@ -244,7 +235,6 @@ object Form2: TForm2
       Align = alTop
       Style.Edges = [bBottom]
       TabOrder = 2
-      ExplicitWidth = 627
       DesignSize = (
         513
         39)
@@ -278,13 +268,12 @@ object Form2: TForm2
       Height = 8
       AlignSplitter = salTop
       Control = cxGrid1
-      ExplicitWidth = 627
     end
   end
   object ABSDatabase1: TABSDatabase
     Connected = True
     CurrentVersion = '7.05 '
-    DatabaseFileName = 'D:\Workspace\FlexQuery\Content Creation\RP9\Core.abs'
+    DatabaseFileName = 'D:\GIT Workspace\FlexQuery Content\Content Creation\RP9\Core.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
     Password = 'Ja*He!54Af'

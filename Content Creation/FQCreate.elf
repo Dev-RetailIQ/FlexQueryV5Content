@@ -409,3 +409,629 @@ Stack:               Memory Dump:
 
 
 
+EurekaLog 6.1.04
+
+Application:
+-------------------------------------------------------
+  1.1 Start Date      : Tue, 6 Nov 2012 09:51:46 +1300
+  1.2 Name/Description: FQCreate.exe
+  1.3 Version Number  : 1.0.0.0
+  1.4 Parameters      : 
+  1.5 Compilation Date: Sun, 21 Oct 2012 16:35:29 +1300
+  1.6 Up Time         : 0 second
+
+Exception:
+------------------------------------------------------------------------------------------------------------------------
+  2.1 Date          : Tue, 6 Nov 2012 09:51:46 +1300
+  2.2 Address       : 77E4BEF2
+  2.3 Module Name   : kernel32.dll - (Windows NT BASE API Client DLL)
+  2.4 Module Version: 5.2.3790.4480
+  2.5 Type          : EDatabaseError
+  2.6 Message       : ABSDatabase1: Database file 'D:\Workspace\FlexQuery\Content Creation\RP9\Core.abs' does not exist.
+  2.7 ID            : DD65
+  2.8 Count         : 1
+  2.9 Status        : New
+  2.10 Note         : 
+
+User:
+-------------------------------------------------------
+  3.1 ID        : RIQDev
+  3.2 Name      : Retail IQ
+  3.3 Email     : 
+  3.4 Company   : Retail IQ
+  3.5 Privileges: SeLockMemoryPrivilege           - OFF
+                  SeChangeNotifyPrivilege         - ON
+                  SeAssignPrimaryTokenPrivilege   - OFF
+                  SeIncreaseQuotaPrivilege        - OFF
+                  SeImpersonatePrivilege          - ON
+                  SeSecurityPrivilege             - OFF
+                  SeBackupPrivilege               - OFF
+                  SeRestorePrivilege              - OFF
+                  SeSystemtimePrivilege           - OFF
+                  SeShutdownPrivilege             - OFF
+                  SeRemoteShutdownPrivilege       - OFF
+                  SeTakeOwnershipPrivilege        - OFF
+                  SeDebugPrivilege                - OFF
+                  SeSystemEnvironmentPrivilege    - OFF
+                  SeSystemProfilePrivilege        - OFF
+                  SeProfileSingleProcessPrivilege - OFF
+                  SeIncreaseBasePriorityPrivilege - OFF
+                  SeLoadDriverPrivilege           - OFF
+                  SeCreatePagefilePrivilege       - OFF
+                  SeUndockPrivilege               - OFF
+                  SeManageVolumePrivilege         - OFF
+                  SeCreateGlobalPrivilege         - ON
+
+Active Controls:
+------------------------------------------------------------------------
+  4.1 Form Class   : CabinetWClass
+  4.2 Form Text    : D:\GIT Workspace\FlexQuery Content\Content Creation
+  4.3 Control Class: 
+  4.4 Control Text : 
+
+Computer:
+------------------------------------------------------------------------------
+  5.1 Name          : VIKING
+  5.2 Total Memory  : 4061 Mb
+  5.3 Free Memory   : 1792 Mb
+  5.4 Total Disk    : 365 Gb
+  5.5 Free Disk     : 67.61 Gb
+  5.6 System Up Time: 20 hours, 28 minutes, 7 seconds
+  5.7 Processor     : Intel(R) Core(TM)2 Quad  CPU   Q8200  @ 2.33GHz
+  5.8 Display Mode  : 1920 x 1080, 16 bit
+  5.9 Display DPI   : 96
+  5.10 Video Card   :  (driver  - RAM 1024 MB)
+  5.11 Printer      : Samsung Universal Print Driver PCL 6 (driver 3.11.41.03)
+
+Operating System:
+--------------------------------------
+  6.1 Type    : Microsoft Windows 2003
+  6.2 Build # : 3790
+  6.3 Update  : Service Pack 2
+  6.4 Language: English
+  6.5 Charset : 0
+
+Network:
+---------------------------------------------------
+  7.1 IP Address: 010.001.001.099 - 005.101.018.086
+  7.2 Submask   : 255.255.000.000 - 255.000.000.000
+  7.3 Gateway   : 010.001.001.253 - 000.000.000.000
+  7.4 DNS 1     : 010.001.001.253 - 000.000.000.000
+  7.5 DNS 2     : 010.001.001.254 - 000.000.000.000
+  7.6 DHCP      : OFF             - ON             
+
+Call Stack Information:
+----------------------------------------------------------------------------------------
+|Address |Module      |Unit        |Class                     |Procedure/Method|Line   |
+----------------------------------------------------------------------------------------
+|*Exception Thread: ID=7752; Priority=0; Class=; [Main]                                |
+|--------------------------------------------------------------------------------------|
+|77E4BEF2|kernel32.dll|            |                          |                |       |
+|006953F8|FQCreate.exe|cxEdit.pas  |TcxEditChangeEventsCatcher|Lock            |2388[0]|
+|006A171A|FQCreate.exe|cxEdit.pas  |TcxCustomEdit             |LockChangeEvents|7730[1]|
+|00A7560D|FQCreate.exe|FQCreate.dpr|                          |                |13[3]  |
+----------------------------------------------------------------------------------------
+
+Modules Information:
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|Handle  |Name                       |Description                                                          |Version          |Size    |Modified           |Path                                                                                                |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|00400000|FQCreate.exe               |                                                                     |1.0.0.0          |41628269|2012-10-21 16:35:28|D:\GIT Workspace\FlexQuery Content\Content Creation                                                 |
+|06250000|xpsp2res.dll               |Service Pack 2 Messages                                              |5.2.3790.3959    |2897920 |2007-02-17 05:12:28|C:\WINDOWS\system32                                                                                 |
+|06730000|BoxIconOverlayHandler.dll  |BoxIconOverlayHandler                                                |3.3.33.0         |9216    |2012-09-26 17:52:30|C:\Program Files\Box Sync                                                                           |
+|067C0000|BoxUtils.dll               |BoxUtils                                                             |3.3.33.0         |90112   |2012-09-26 17:52:30|C:\Program Files\Box Sync                                                                           |
+|06AF0000|CbFsMntNtf3.dll            |CbFs Mount Notifier                                                  |3.2.101.84       |158224  |2011-11-04 20:33:18|C:\WINDOWS\system32                                                                                 |
+|06B40000|TortoiseOverlays.dll       |TortoiseSVN overlay handler shim                                     |1.1.3.21564      |64792   |2011-06-13 11:20:44|C:\Program Files\Common Files\TortoiseOverlays                                                      |
+|06B80000|TortoiseStub32.dll         |TortoiseSVN shell extension client                                   |1.7.7.22907      |40328   |2012-05-15 13:54:30|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06BB0000|TortoiseSVN32.dll          |TortoiseSVN shell extension client                                   |1.7.7.22907      |428936  |2012-05-15 13:54:32|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06C30000|Normaliz.dll               |Unicode Normalization DLL                                            |6.0.5441.0       |23552   |2009-01-07 19:20:36|C:\WINDOWS\system32                                                                                 |
+|06C40000|libsvn_tsvn32.dll          |Subversion library dll built for TortoiseSVN                         |1.7.5.26110      |3059080 |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06F50000|intl3_tsvn32.dll           |LGPLed libintl for Windows NT/2000/XP and Windows 95/98/ME           |0.14.6.0         |45960   |2012-05-15 13:54:14|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06F70000|libsasl32.dll              |                                                                     |2.1.24.0         |70536   |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|070E0000|TortoiseGit32.dll          |TortoiseGit shell extension client                                   |1.7.14.0         |584928  |2012-10-14 13:44:38|C:\Program Files\TortoiseGit\bin                                                                    |
+|07190000|gitdll32.dll               |libgit (based on git version 1.7.11.1) implementation for TortoiseGit|1.7.14.0         |1163488 |2012-10-14 13:44:32|C:\Program Files\TortoiseGit\bin                                                                    |
+|07310000|zlib132.dll                |zlib data compression library                                        |1.2.7.0          |72416   |2012-10-14 13:44:44|C:\Program Files\TortoiseGit\bin                                                                    |
+|07340000|libgit232.dll              |libgit2 - the Git linkable library                                   |0.17.0.0         |392416  |2012-10-14 13:44:36|C:\Program Files\TortoiseGit\bin                                                                    |
+|07530000|crshhndl.dll               |Crash handler library                                                |1.0.10.0         |1610120 |2012-05-15 13:54:14|C:\Program Files\TortoiseSVN\bin                                                                    |
+|10000000|OverlayIcon.dll            |Wuala OverlayIcons                                                   |1.0.0.1          |559104  |2011-05-27 03:07:40|C:\Program Files\Wuala OverlayIcons                                                                 |
+|403F0000|WININET.dll                |Internet Extensions for Win32                                        |8.0.6001.19298   |916992  |2012-07-03 06:50:42|C:\WINDOWS\system32                                                                                 |
+|40A90000|iertutil.dll               |Run time utility for Internet Explorer                               |8.0.6001.19298   |2000384 |2012-07-03 06:50:42|C:\WINDOWS\system32                                                                                 |
+|4DC30000|msctfime.ime               |Microsoft Text Frame Work Service IME                                |5.2.3790.3959    |177152  |2007-02-17 04:34:28|C:\WINDOWS\system32                                                                                 |
+|4DD60000|gdiplus.dll                |Microsoft GDI+                                                       |5.2.6002.22791   |1748992 |2012-02-11 05:35:42|C:\WINDOWS\WinSxS\x86_Microsoft.Windows.GdiPlus_6595b64144ccf1df_1.0.6002.22791_x-ww_C8DFF154       |
+|4E7C0000|WINHTTP.dll                |Windows HTTP Services                                                |5.2.3790.4929    |365568  |2011-11-08 22:04:36|C:\WINDOWS\WinSxS\x86_Microsoft.Windows.WinHTTP_6595b64144ccf1df_5.1.3790.4929_x-ww_00269083        |
+|603B0000|mscoreei.dll               |Microsoft .NET Runtime Execution Engine                              |4.0.30319.1      |413008  |2010-03-18 13:16:28|C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319                                                       |
+|637A0000|System.Xml.dll             |.NET Framework                                                       |2.0.50727.3082   |2048000 |2012-06-14 01:00:54|C:\WINDOWS\assembly\GAC_MSIL\System.Xml\2.0.0.0__b77a5c561934e089                                   |
+|64890000|System.Configuration.ni.dll|System.Configuration.dll                                             |2.0.50727.3053   |971264  |2012-05-17 15:25:16|C:\WINDOWS\assembly\NativeImages_v2.0.50727_32\System.Configuration\3d5b7368bde0f65aa15d9f46b498cc89|
+|6EE60000|libaprutil_tsvn32.dll      |Apache Portable Runtime Utility Library                              |1.3.12.0         |210312  |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|6EEC0000|libapr_tsvn32.dll          |Apache Portable Runtime Library                                      |1.4.6.0          |134024  |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|6F350000|urlmon.dll                 |OLE32 Extensions for Win32                                           |8.0.6001.19298   |1212416 |2012-07-03 06:50:42|C:\WINDOWS\system32                                                                                 |
+|71B20000|mswsock.dll                |Microsoft Windows Sockets 2.0 Service Provider                       |5.2.3790.4318    |256000  |2008-06-21 07:32:38|C:\WINDOWS\system32                                                                                 |
+|71B70000|UxTheme.dll                |Microsoft UxTheme Library                                            |6.0.3790.3959    |206848  |2007-02-17 05:07:46|C:\WINDOWS\system32                                                                                 |
+|71BB0000|wsock32.dll                |Windows Socket 32-Bit DLL                                            |5.2.3790.0       |22528   |2003-03-26 01:00:00|C:\WINDOWS\system32                                                                                 |
+|71BF0000|WS2HELP.dll                |Windows Socket 2.0 Helper for Windows NT                             |5.2.3790.3959    |19456   |2007-02-17 05:11:36|C:\WINDOWS\system32                                                                                 |
+|71C00000|WS2_32.dll                 |Windows Socket 2.0 32-Bit DLL                                        |5.2.3790.3959    |83456   |2007-02-17 05:11:36|C:\WINDOWS\system32                                                                                 |
+|71C20000|tsappcmp.dll               |Terminal Services Application Compatibility DLL                      |5.2.3790.3959    |58880   |2007-02-17 05:06:52|C:\WINDOWS\system32                                                                                 |
+|71C40000|NETAPI32.dll               |Net Win32 API DLL                                                    |5.2.3790.5030    |345600  |2012-06-30 05:14:32|C:\WINDOWS\system32                                                                                 |
+|73070000|winspool.drv               |Windows Spooler Driver                                               |5.2.3790.3959    |150528  |2007-02-17 05:09:14|C:\WINDOWS\system32                                                                                 |
+|75DA0000|sxs.dll                    |Fusion 2.5                                                           |5.2.3790.3959    |762368  |2007-02-17 05:04:28|C:\WINDOWS\system32                                                                                 |
+|75E60000|apphelp.dll                |Application Compatibility Client Library                             |5.2.3790.3959    |148992  |2007-02-17 03:17:04|C:\WINDOWS\system32                                                                                 |
+|76190000|MSASN1.dll                 |ASN.1 Runtime APIs                                                   |5.2.3790.4584    |58880   |2009-09-05 10:28:00|C:\WINDOWS\system32                                                                                 |
+|761B0000|CRYPT32.dll                |Crypto API32                                                         |5.131.3790.5012  |595456  |2012-06-01 02:12:06|C:\WINDOWS\system32                                                                                 |
+|76280000|msimg32.dll                |GDIEXT Client DLL                                                    |5.2.3790.0       |4608    |2003-03-26 01:00:00|C:\WINDOWS\system32                                                                                 |
+|76290000|IMM32.DLL                  |Windows IMM32 API Client DLL                                         |5.2.3790.3959    |110592  |2007-02-17 04:19:36|C:\WINDOWS\system32                                                                                 |
+|762B0000|comdlg32.dll               |Common Dialogs DLL                                                   |6.0.3790.3959    |273408  |2007-02-17 03:31:40|C:\WINDOWS\system32                                                                                 |
+|766D0000|shfolder.dll               |Shell Folder Service                                                 |6.0.3790.3959    |25088   |2007-02-17 04:59:28|C:\WINDOWS\system32                                                                                 |
+|76920000|USERENV.dll                |Userenv                                                              |5.2.3790.3959    |780800  |2007-02-17 05:07:44|C:\WINDOWS\system32                                                                                 |
+|76B70000|PSAPI.DLL                  |Process Status Helper                                                |5.2.3790.3959    |20480   |2007-02-17 04:52:44|C:\WINDOWS\system32                                                                                 |
+|76F00000|wtsapi32.dll               |Windows Terminal Server SDK APIs                                     |5.2.3790.3959    |19456   |2007-02-17 05:12:10|C:\WINDOWS\system32                                                                                 |
+|76F10000|WLDAP32.dll                |Win32 LDAP API DLL                                                   |5.2.3790.3959    |179712  |2007-02-17 05:09:28|C:\WINDOWS\system32                                                                                 |
+|76F50000|Secur32.dll                |Security Support Provider Interface                                  |5.2.3790.4530    |65536   |2009-06-16 19:59:00|C:\WINDOWS\system32                                                                                 |
+|77010000|COMRes.dll                 |COM+ Resources                                                       |2001.12.4720.3959|797184  |2007-02-17 03:31:50|C:\WINDOWS\system32                                                                                 |
+|770E0000|SETUPAPI.dll               |Windows Setup API                                                    |5.2.3790.3959    |1069568 |2007-02-17 04:59:06|C:\WINDOWS\system32                                                                                 |
+|771F0000|WINSTA.dll                 |Winstation Library                                                   |5.2.3790.3959    |56320   |2007-02-17 05:09:16|C:\WINDOWS\system32                                                                                 |
+|77380000|USER32.dll                 |Windows USER API Client DLL                                          |5.2.3790.4033    |583680  |2007-03-02 19:38:46|C:\WINDOWS\system32                                                                                 |
+|77420000|comctl32.dll               |User Experience Controls Library                                     |6.0.3790.4770    |1051648 |2010-09-08 01:08:32|C:\WINDOWS\WinSxS\x86_Microsoft.Windows.Common-Controls_6595b64144ccf1df_6.0.3790.4770_x-ww_05FDF087|
+|77670000|ole32.dll                  |Microsoft OLE for Windows                                            |5.2.3790.4926    |1267712 |2011-11-02 06:32:38|C:\WINDOWS\system32                                                                                 |
+|777B0000|CLBCatQ.DLL                |COM+ Configuration Catalog                                           |2001.12.4720.3959|510976  |2007-02-17 03:30:58|C:\WINDOWS\system32                                                                                 |
+|77B90000|version.dll                |Version Checking and File Installation Libraries                     |5.2.3790.3959    |18432   |2007-02-17 05:07:52|C:\WINDOWS\system32                                                                                 |
+|77BA0000|msvcrt.dll                 |Windows NT CRT DLL                                                   |7.0.3790.3959    |348672  |2007-02-17 04:36:50|C:\WINDOWS\system32                                                                                 |
+|77C00000|GDI32.dll                  |GDI Client DLL                                                       |5.2.3790.4396    |284672  |2008-10-24 00:43:54|C:\WINDOWS\system32                                                                                 |
+|77C50000|RPCRT4.dll                 |Remote Procedure Call Runtime                                        |5.2.3790.4759    |647168  |2010-08-18 22:27:26|C:\WINDOWS\system32                                                                                 |
+|77E40000|kernel32.dll               |Windows NT BASE API Client DLL                                       |5.2.3790.4480    |1038336 |2009-03-22 06:08:28|C:\WINDOWS\system32                                                                                 |
+|78050000|MSVCP100.dll               |MicrosoftÆ C Runtime Library                                         |10.0.40219.325   |421200  |2011-06-11 02:58:52|C:\WINDOWS\system32                                                                                 |
+|78130000|MSVCR80.dll                |MicrosoftÆ C Runtime Library                                         |8.0.50727.6195   |632656  |2011-05-14 02:17:40|C:\WINDOWS\WinSxS\x86_Microsoft.VC80.CRT_1fc8b3b9a1e18e3b_8.0.50727.6195_x-ww_44262B86              |
+|78480000|MSVCP90.dll                |MicrosoftÆ C++ Runtime Library                                       |9.0.30729.6161   |569680  |2011-04-18 23:51:18|C:\WINDOWS\WinSxS\x86_Microsoft.VC90.CRT_1fc8b3b9a1e18e3b_9.0.30729.6161_x-ww_31A54E43              |
+|78520000|MSVCR90.dll                |MicrosoftÆ C Runtime Library                                         |9.0.30729.6161   |653136  |2011-04-18 23:51:18|C:\WINDOWS\WinSxS\x86_Microsoft.VC90.CRT_1fc8b3b9a1e18e3b_9.0.30729.6161_x-ww_31A54E43              |
+|78AA0000|MSVCR100.dll               |MicrosoftÆ C Runtime Library                                         |10.0.40219.325   |773968  |2011-06-11 02:58:52|C:\WINDOWS\system32                                                                                 |
+|79000000|mscoree.dll                |Microsoft .NET Runtime Execution Engine                              |4.0.31106.0      |297808  |2009-11-07 02:07:04|C:\WINDOWS\system32                                                                                 |
+|79060000|mscorjit.dll               |Microsoft .NET Runtime Just-In-Time Compiler                         |2.0.50727.3634   |364816  |2011-12-25 04:50:30|C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727                                                       |
+|790C0000|mscorlib.ni.dll            |Microsoft Common Language Runtime Class Library                      |2.0.50727.3634   |11492352|2012-05-17 14:58:08|C:\WINDOWS\assembly\NativeImages_v2.0.50727_32\mscorlib\e337c89bc9f81b69d7237aa70e935900            |
+|79E70000|mscorwks.dll               |Microsoft .NET Runtime Common Language Runtime - WorkStation         |2.0.50727.3634   |5913360 |2011-12-25 04:50:24|C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727                                                       |
+|7A440000|System.ni.dll              |.NET Framework                                                       |2.0.50727.3634   |7953408 |2012-05-17 14:58:46|C:\WINDOWS\assembly\NativeImages_v2.0.50727_32\System\e4b5afc4da43b1c576f9322f9f2e1bfe              |
+|7C800000|ntdll.dll                  |NT Layer DLL                                                         |5.2.3790.4937    |777216  |2011-11-23 05:29:04|C:\WINDOWS\system32                                                                                 |
+|7C8D0000|shell32.dll                |Windows Shell Common Dll                                             |6.0.3790.5018    |8362496 |2012-06-09 04:56:38|C:\WINDOWS\system32                                                                                 |
+|7D0E0000|oleaut32.dll               |                                                                     |5.2.3790.4807    |553984  |2010-12-21 08:03:08|C:\WINDOWS\system32                                                                                 |
+|7D180000|SHLWAPI.dll                |Shell Light-weight Utility Library                                   |6.0.3790.4603    |320000  |2009-10-16 09:19:54|C:\WINDOWS\system32                                                                                 |
+|7D1E0000|ADVAPI32.dll               |Advanced Windows 32 Base API                                         |5.2.3790.4555    |619008  |2009-07-19 04:58:24|C:\WINDOWS\system32                                                                                 |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Processes Information:
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|ID  |Name                   |Description                                                           |Version         |Memory   |Priority    |Threads|Path                                                                                      |
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|4   |System                 |                                                                      |                |249856   |Normal      |97     |                                                                                          |
+|136 |jqs.exe                |Java(TM) Quick Starter Service                                        |6.0.370.6       |1470464  |Low         |4      |C:\Program Files\Java\jre6\bin                                                            |
+|288 |ibguard.exe            |InterBase Server                                                      |10.0.2.474      |3051520  |Normal      |4      |C:\Embarcadero\InterBase\bin                                                              |
+|348 |smss.exe               |                                                                      |                |569344   |Normal      |2      |\SystemRoot\System32                                                                      |
+|364 |inetinfo.exe           |Internet Information Services                                         |6.0.3790.3959   |14553088 |Normal      |24     |C:\WINDOWS\system32\inetsrv                                                               |
+|420 |winlogon.exe           |                                                                      |                |3362816  |High        |22     |C:\WINDOWS\system32                                                                       |
+|468 |services.exe           |Services and Controller app                                           |5.2.3790.4455   |4554752  |Normal      |18     |C:\WINDOWS\system32                                                                       |
+|480 |lsass.exe              |LSA Shell                                                             |5.2.3790.0      |11055104 |Normal      |32     |C:\WINDOWS\system32                                                                       |
+|656 |svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |3461120  |Normal      |6      |C:\WINDOWS\system32                                                                       |
+|768 |MsMpEng.exe            |Antimalware Service Executable                                        |4.0.1526.0      |64892928 |Normal      |24     |C:\Program Files\Microsoft Security Client                                                |
+|888 |svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |37175296 |Normal      |61     |C:\WINDOWS\System32                                                                       |
+|1136|spoolsv.exe            |Spooler SubSystem App                                                 |5.2.3790.4759   |12300288 |Normal      |21     |C:\WINDOWS\system32                                                                       |
+|1152|mdm.exe                |Machine Debug Manager                                                 |7.10.3077.0     |4145152  |Normal      |5      |C:\Program Files\Common Files\Microsoft Shared\VS7Debug                                   |
+|1428|UpdateService.exe      |UpdateService                                                         |3.3.33.0        |18640896 |Normal      |6      |C:\Program Files\Box Sync                                                                 |
+|1496|appmgr.exe             |Remote Server Manager                                                 |5.2.3790.3959   |4579328  |Normal      |4      |C:\WINDOWS\system32\serverappliance                                                       |
+|1504|TSVNCache.exe          |TortoiseSVN status cache                                              |1.7.7.22907     |5828608  |Normal      |8      |C:\Program Files\TortoiseSVN\bin                                                          |
+|1520|BSQLServer.exe         |BlackfishSQL Server Launcher                                          |8.0.3420.21218  |12091392 |Normal      |4      |C:\Program Files\CodeGear\RAD Studio\6.0\bin                                              |
+|1576|cisvc.exe              |Content Index service                                                 |5.2.3790.3959   |1064960  |Normal      |20     |C:\WINDOWS\system32                                                                       |
+|1652|DWRCS.EXE              |DameWare Mini Remote Client Agent                                     |7.5.9.0         |7004160  |Normal      |12     |C:\WINDOWS\dwrcs                                                                          |
+|1736|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |17227776 |Normal      |9      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|1796|ANIWConnService.exe    |ANIWConnService                                                       |1.0.10.707      |3780608  |Normal      |2      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|1816|EcmExchange.exe        |                                                                      |9.20.760.178    |8634368  |Normal      |6      |D:\ECM                                                                                    |
+|1840|elementmgr.exe         |Web Element Manager                                                   |5.2.3790.3959   |4141056  |Normal      |3      |C:\WINDOWS\system32\serverappliance                                                       |
+|1896|GovSrv.EXE             |Goverlan Agent Service                                                |7.5.23.0        |913408   |Normal      |5      |C:\Program Files\PJ Technologies\GOVsrv                                                   |
+|1964|hamachi-2.exe          |Hamachi Client Tunneling Engine                                       |2.1.0.215       |7835648  |Normal      |2      |C:\Program Files\LogMeIn Hamachi                                                          |
+|2244|NLSSRV32.EXE           |This service enables products that use the Nalpeiron Licensing System |5.9.0.0         |2068480  |Normal      |2      |C:\WINDOWS\system32                                                                       |
+|2276|NMSAccessU.exe         |                                                                      |                |1994752  |Normal      |2      |C:\Program Files\CDBurnerXP                                                               |
+|2288|TNSLSNR.exe            |                                                                      |                |25128960 |Normal      |3      |D:\Oracle\ODS11gr1\BIN                                                                    |
+|2444|ORACLE.EXE             |Oracle RDBMS Kernel Executable                                        |11.1.0.7        |998981632|Normal      |31     |d:\oracle\ods11gr1\bin                                                                    |
+|2504|pxeftp.exe             |PXEFTP                                                                |2.0.6.5         |5652480  |Normal      |25     |C:\Program Files\DPS\Eftpos                                                               |
+|2652|pxpp.exe               |PXPP                                                                  |3.0.4.4         |6746112  |Normal      |7      |C:\Program Files\DPS\Eftpos                                                               |
+|2688|EmailAgent.exe         |EmailAgent 5.0.0.5 Service                                            |5.0.0.5         |3362816  |Normal      |3      |C:\Program Files\Persits Software\AspEmail\BIN                                            |
+|2760|ReflectService.exe     |Reflect Service - Enables mounting of images                          |4.2.4093.0      |3964928  |Normal      |2      |C:\Program Files\Macrium\Reflect                                                          |
+|2792|RproCentralsService.exe|Centrals Server                                                       |9.20.761.252    |4595712  |Normal      |6      |D:\RetailPro9                                                                             |
+|2860|licenseserver.exe      |                                                                      |9.20.761.252    |34033664 |Normal      |6      |D:\RetailPro9                                                                             |
+|2984|sqlwriter.exe          |SQL Server VSS Writer                                                 |2007.100.1600.22|3989504  |Normal      |3      |C:\Program Files\Microsoft SQL Server\90\Shared                                           |
+|3020|srvcsurg.exe           |Remote Administration Service                                         |5.2.3790.0      |4304896  |Normal      |3      |C:\WINDOWS\system32\serverappliance                                                       |
+|3100|lserver.exe            |MicrosoftÆ Terminal Server Licensing                                  |5.2.3790.3959   |8130560  |Normal      |14     |C:\WINDOWS\system32                                                                       |
+|3220|vmnat.exe              |VMware NAT Service                                                    |3.1.0.2643      |2670592  |Normal      |3      |C:\WINDOWS\system32                                                                       |
+|3240|Tomcat6.exe            |Service Runner                                                        |2.0.3.0         |24862720 |Normal      |18     |C:\Program Files\VMware\VMware Server\tomcat\bin                                          |
+|3416|V8LICENSESERVER.exe    |Retail Pro License Server 8.6                                         |8.60.400.122    |6033408  |Normal      |5      |D:\Retail\Rpro                                                                            |
+|3472|svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |5419008  |Normal      |29     |C:\WINDOWS\System32                                                                       |
+|3520|vmware-authd.exe       |VMware Authorization Service                                          |3.1.0.2643      |8785920  |Normal      |5      |C:\Program Files\VMware\VMware Server                                                     |
+|3544|vmnetdhcp.exe          |VMware VMnet DHCP service                                             |3.1.0.2643      |2334720  |Normal      |2      |C:\WINDOWS\system32                                                                       |
+|3556|svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |8912896  |Normal      |15     |C:\WINDOWS\System32                                                                       |
+|3668|cidaemon.exe           |Indexing Service filter daemon                                        |5.2.3790.3959   |557056   |Low         |2      |C:\WINDOWS\system32                                                                       |
+|3780|vmware-hostd.exe       |                                                                      |                |65589248 |Normal      |15     |C:\Program Files\VMware\VMware Server                                                     |
+|3804|Explorer.EXE           |Windows Explorer                                                      |6.0.3790.3959   |56045568 |Normal      |18     |C:\WINDOWS                                                                                |
+|3972|cidaemon.exe           |Indexing Service filter daemon                                        |5.2.3790.3959   |1028096  |Low         |3      |C:\WINDOWS\system32                                                                       |
+|4092|jusched.exe            |Java(TM) Update Scheduler                                             |2.0.7.2         |3031040  |Normal      |1      |C:\Program Files\Common Files\Java\Java Update                                            |
+|4224|ibserver.exe           |InterBase Server                                                      |10.0.2.474      |4657152  |Normal      |6      |C:\Embarcadero\InterBase\bin                                                              |
+|4324|svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |4419584  |Normal      |18     |C:\WINDOWS\System32                                                                       |
+|4560|jusched.exe            |Java(TM) Update Scheduler                                             |2.0.7.2         |2965504  |Normal      |1      |C:\Program Files\Common Files\Java\Java Update                                            |
+|4648|DWRCST.exe             |DameWare Mini Remote Control User Interface                           |7.5.9.0         |3866624  |Normal      |4      |C:\WINDOWS\dwrcs                                                                          |
+|4780|RTHDCPL.EXE            |Realtek HD Audio Control Panel                                        |2.2.2.4         |23408640 |Normal      |4      |C:\WINDOWS                                                                                |
+|4864|WZCSLDR2.exe           |ANIWZCS2 launcher for Windows.                                        |1.0.16.9424     |6537216  |Normal      |2      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|5280|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |37683200 |Normal      |19     |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|5344|winlogon.exe           |                                                                      |                |5615616  |High        |15     |C:\WINDOWS\system32                                                                       |
+|5540|FQCreate.exe           |                                                                      |1.0.0.0         |30629888 |Normal      |7      |D:\GIT Workspace\FlexQuery Content\Content Creation                                       |
+|5708|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |51417088 |Normal      |8      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|5888|hamachi-2-ui.exe       |Hamachi Client Application                                            |2.1.0.215       |2322432  |Normal      |2      |C:\Program Files\LogMeIn Hamachi                                                          |
+|5912|Scan2pc.exe            |ScanToPc MFC Application                                              |2.29.12.110     |8753152  |Normal      |3      |C:\WINDOWS\Twain_32\Samsung\SCX4x28                                                       |
+|5928|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |84103168 |Normal      |7      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|6108|cidaemon.exe           |Indexing Service filter daemon                                        |5.2.3790.3959   |270336   |Low         |2      |C:\WINDOWS\system32                                                                       |
+|6208|wuauclt.exe            |Windows Update                                                        |7.6.7600.256    |4087808  |Normal      |3      |C:\WINDOWS\system32                                                                       |
+|6240|Explorer.EXE           |Windows Explorer                                                      |6.0.3790.3959   |41246720 |Normal      |12     |C:\WINDOWS                                                                                |
+|6244|BoxSyncHelper.exe      |Box Sync Helper Process                                               |3.3.33.0        |15212544 |Normal      |5      |C:\Program Files\Box Sync                                                                 |
+|6284|AirGCFG.exe            |D-Link WLAN Application                                               |4.1.5.1228      |6164480  |Normal      |1      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|6288|WINWORD.EXE            |Microsoft Office Word                                                 |11.0.8345.0     |14045184 |Normal      |10     |C:\Program Files\Microsoft Office\OFFICE11                                                |
+|6316|msseces.exe            |Microsoft Security Client User Interface                              |4.0.1526.0      |11128832 |Normal      |6      |C:\Program Files\Microsoft Security Client                                                |
+|6348|hamachi-2-ui.exe       |Hamachi Client Application                                            |2.1.0.215       |2899968  |Normal      |2      |C:\Program Files\LogMeIn Hamachi                                                          |
+|6524|issch.exe              |InstallShield Update Service Scheduler                                |3.0.100.1161    |1753088  |Normal      |1      |C:\Program Files\Common Files\InstallShield\UpdateService                                 |
+|6564|SSMMgr.exe             |                                                                      |3.3.0.4         |5451776  |Normal      |5      |C:\WINDOWS\Samsung\PanelMgr                                                               |
+|6568|issch.exe              |InstallShield Update Service Scheduler                                |3.0.100.1161    |1798144  |Normal      |1      |C:\Program Files\Common Files\InstallShield\UpdateService                                 |
+|6700|SSMMgr.exe             |                                                                      |3.3.0.4         |5320704  |Normal      |5      |C:\WINDOWS\Samsung\PanelMgr                                                               |
+|7136|rdpclip.exe            |RDP Clip Monitor                                                      |5.2.3790.3959   |4866048  |Normal      |4      |C:\WINDOWS\system32                                                                       |
+|7296|BoxSyncHelper.exe      |Box Sync Helper Process                                               |3.3.33.0        |15331328 |Normal      |5      |C:\Program Files\Box Sync                                                                 |
+|7308|Scan2pc.exe            |ScanToPc MFC Application                                              |2.29.12.110     |8716288  |Normal      |3      |C:\WINDOWS\Twain_32\Samsung\SCX4x28                                                       |
+|7436|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |50372608 |Below-Normal|7      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|7568|RTHDCPL.EXE            |Realtek HD Audio Control Panel                                        |2.2.2.4         |24629248 |Normal      |3      |C:\WINDOWS                                                                                |
+|7756|WZCSLDR2.exe           |ANIWZCS2 launcher for Windows.                                        |1.0.16.9424     |6381568  |Normal      |2      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|7820|DpsEftTray.exe         |EFTPOS system tray application and file interface monitor             |1.0.4.1         |6193152  |Normal      |2      |C:\Program Files\DPS\Eftpos                                                               |
+|7900|AirGCFG.exe            |D-Link WLAN Application                                               |4.1.5.1228      |6168576  |Normal      |1      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|7964|DpsEftTray.exe         |EFTPOS system tray application and file interface monitor             |1.0.4.1         |6123520  |Normal      |2      |C:\Program Files\DPS\Eftpos                                                               |
+|7972|msseces.exe            |Microsoft Security Client User Interface                              |4.0.1526.0      |11001856 |Normal      |6      |C:\Program Files\Microsoft Security Client                                                |
+|8148|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |132382720|Normal      |37     |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Assembler Information:
+-----------------------------------------------------------------------------------------------
+77E4BEEC  add     [ebp+$FF50B045], cl
+77E4BEF2  adc     eax, $77E41560       ; 'oÑÇ|˛ÆÇ|…qÅ|.ÍÄ|ÁCÉ|IÍÄ|ùuÇ|›{Ç|'...  ; <-- EXCEPTION
+77E4BEF7  pop     esi
+77E4BEF8  leave
+
+Registers:
+-----------------------------
+EAX: 03C11A90   EDI: 00000000
+EBX: 034CE9B0   ESI: 0351B67C
+ECX: 0074D400   ESP: 0012FE1C
+EDX: 0075E0D0   EIP: 0075E0CB
+
+Stack:               Memory Dump:
+------------------   ---------------------------------------------------------------------------
+0012FE1C: 0012FE4C 034C3E60: 15 60 15 E4 77 5E C9 C2 10 00 3D 09 01 00 C0 0F  .`..w^....=.....
+0012FE20: 0040730C 034C3E70: 84 95 00 00 00 50 E9 9D F2 FF FF 90 90 90 90 90  .....P..........
+0012FE24: 0012FE44 034C3E80: 8B FF 55 8B EC 83 EC 14 8B 45 0C 53 8B 5D 08 F6  ..U......E.S.]..
+0012FE28: 0012FEB0 034C3E90: C7 04 0F 85 B4 6E FF FF 56 8B 75 18 89 5D 08 81  .....n..V.u..]..
+0012FE2C: 00A5F7F0 034C3EA0: 65 08 00 01 00 00 89 45 FC 57 0F 84 46 01 00 00  e......E.W..F...
+0012FE30: 0354452C 034C3EB0: 8B FE 85 FF 0F 84 FA 26 03 00 FF 75 20 FF 75 1C  .......&...u .u.
+0012FE34: 00000011 034C3EC0: 57 FF 75 14 FF 75 10 FF 75 FC 53 6A 01 E8 8E 37  W.u..u..u.Sj...7
+0012FE38: 0351B67C 034C3ED0: 00 00 8B D8 8B 45 0C 39 45 FC 0F 85 5D 6E FF FF  .....E.9E...]n..
+0012FE3C: 00A5F711 034C3EE0: 33 C9 3B D9 75 6F 39 4D 08 74 02 33 FF 3B F9 0F  3.;.uo9M.t.3.;..
+0012FE40: 00000000 034C3EF0: 85 C5 00 00 00 5F 8B C3 5E 5B C9 C2 1C 00 90 90  ....._..^[......
+0012FE44: 0012FE68 034C3F00: 90 90 90 66 A1 7C B3 EC 77 C3 F7 C7 00 08 00 00  ...f.|..w.......
+0012FE48: 0075E15A 034C3F10: 74 0C F7 C7 00 10 00 00 0F 85 7C 84 FF FF 8B DF  t.........|.....
+0012FE4C: 0012FE74 034C3F20: 81 E3 00 10 00 00 0F 85 2A 01 00 00 A1 F8 B6 EC  ........*.......
+0012FE50: 0040730C 034C3F30: 77 85 DB 0F 85 6B 01 00 00 68 3D 01 00 00 E8 94  w....k...h=.....
+0012FE54: 0012FE68 034C3F40: 5D 01 00 E9 2C 38 00 00 50 E8 50 5F 01 00 33 C0  ]...,8..P.P_..3.
+0012FE58: 03530AF8 034C3F50: E9 BB D3 01 00 8D 04 1B 66 89 45 F4 8B 45 F4 83  ........f.E..E..
+
+
+
+EurekaLog 6.1.04
+
+Application:
+-------------------------------------------------------
+  1.1 Start Date      : Tue, 6 Nov 2012 09:52:07 +1300
+  1.2 Name/Description: FQCreate.exe
+  1.3 Version Number  : 1.0.0.0
+  1.4 Parameters      : 
+  1.5 Compilation Date: Sun, 21 Oct 2012 16:35:29 +1300
+  1.6 Up Time         : 0 second
+
+Exception:
+------------------------------------------------------------------------------------------------------------------------
+  2.1 Date          : Tue, 6 Nov 2012 09:52:08 +1300
+  2.2 Address       : 77E4BEF2
+  2.3 Module Name   : kernel32.dll - (Windows NT BASE API Client DLL)
+  2.4 Module Version: 5.2.3790.4480
+  2.5 Type          : EDatabaseError
+  2.6 Message       : ABSDatabase1: Database file 'D:\Workspace\FlexQuery\Content Creation\RP9\Core.abs' does not exist.
+  2.7 ID            : DD65
+  2.8 Count         : 1
+  2.9 Status        : New
+  2.10 Note         : 
+
+User:
+-------------------------------------------------------
+  3.1 ID        : RIQDev
+  3.2 Name      : Retail IQ
+  3.3 Email     : 
+  3.4 Company   : Retail IQ
+  3.5 Privileges: SeLockMemoryPrivilege           - OFF
+                  SeChangeNotifyPrivilege         - ON
+                  SeAssignPrimaryTokenPrivilege   - OFF
+                  SeIncreaseQuotaPrivilege        - OFF
+                  SeImpersonatePrivilege          - ON
+                  SeSecurityPrivilege             - OFF
+                  SeBackupPrivilege               - OFF
+                  SeRestorePrivilege              - OFF
+                  SeSystemtimePrivilege           - OFF
+                  SeShutdownPrivilege             - OFF
+                  SeRemoteShutdownPrivilege       - OFF
+                  SeTakeOwnershipPrivilege        - OFF
+                  SeDebugPrivilege                - OFF
+                  SeSystemEnvironmentPrivilege    - OFF
+                  SeSystemProfilePrivilege        - OFF
+                  SeProfileSingleProcessPrivilege - OFF
+                  SeIncreaseBasePriorityPrivilege - OFF
+                  SeLoadDriverPrivilege           - OFF
+                  SeCreatePagefilePrivilege       - OFF
+                  SeUndockPrivilege               - OFF
+                  SeManageVolumePrivilege         - OFF
+                  SeCreateGlobalPrivilege         - ON
+
+Active Controls:
+------------------------------------------------------------------------
+  4.1 Form Class   : CabinetWClass
+  4.2 Form Text    : D:\GIT Workspace\FlexQuery Content\Content Creation
+  4.3 Control Class: 
+  4.4 Control Text : 
+
+Computer:
+------------------------------------------------------------------------------
+  5.1 Name          : VIKING
+  5.2 Total Memory  : 4061 Mb
+  5.3 Free Memory   : 1822 Mb
+  5.4 Total Disk    : 365 Gb
+  5.5 Free Disk     : 67.61 Gb
+  5.6 System Up Time: 20 hours, 28 minutes, 27 seconds
+  5.7 Processor     : Intel(R) Core(TM)2 Quad  CPU   Q8200  @ 2.33GHz
+  5.8 Display Mode  : 1920 x 1080, 16 bit
+  5.9 Display DPI   : 96
+  5.10 Video Card   :  (driver  - RAM 1024 MB)
+  5.11 Printer      : Samsung Universal Print Driver PCL 6 (driver 3.11.41.03)
+
+Operating System:
+--------------------------------------
+  6.1 Type    : Microsoft Windows 2003
+  6.2 Build # : 3790
+  6.3 Update  : Service Pack 2
+  6.4 Language: English
+  6.5 Charset : 0
+
+Network:
+---------------------------------------------------
+  7.1 IP Address: 010.001.001.099 - 005.101.018.086
+  7.2 Submask   : 255.255.000.000 - 255.000.000.000
+  7.3 Gateway   : 010.001.001.253 - 000.000.000.000
+  7.4 DNS 1     : 010.001.001.253 - 000.000.000.000
+  7.5 DNS 2     : 010.001.001.254 - 000.000.000.000
+  7.6 DHCP      : OFF             - ON             
+
+Call Stack Information:
+----------------------------------------------------------------------------------------
+|Address |Module      |Unit        |Class                     |Procedure/Method|Line   |
+----------------------------------------------------------------------------------------
+|*Exception Thread: ID=4984; Priority=0; Class=; [Main]                                |
+|--------------------------------------------------------------------------------------|
+|77E4BEF2|kernel32.dll|            |                          |                |       |
+|006953F8|FQCreate.exe|cxEdit.pas  |TcxEditChangeEventsCatcher|Lock            |2388[0]|
+|006A171A|FQCreate.exe|cxEdit.pas  |TcxCustomEdit             |LockChangeEvents|7730[1]|
+|00A7560D|FQCreate.exe|FQCreate.dpr|                          |                |13[3]  |
+----------------------------------------------------------------------------------------
+
+Modules Information:
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|Handle  |Name                       |Description                                                          |Version          |Size    |Modified           |Path                                                                                                |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|00400000|FQCreate.exe               |                                                                     |1.0.0.0          |41628269|2012-10-21 16:35:28|D:\GIT Workspace\FlexQuery Content\Content Creation                                                 |
+|06250000|xpsp2res.dll               |Service Pack 2 Messages                                              |5.2.3790.3959    |2897920 |2007-02-17 05:12:28|C:\WINDOWS\system32                                                                                 |
+|06730000|BoxIconOverlayHandler.dll  |BoxIconOverlayHandler                                                |3.3.33.0         |9216    |2012-09-26 17:52:30|C:\Program Files\Box Sync                                                                           |
+|067C0000|BoxUtils.dll               |BoxUtils                                                             |3.3.33.0         |90112   |2012-09-26 17:52:30|C:\Program Files\Box Sync                                                                           |
+|06AF0000|CbFsMntNtf3.dll            |CbFs Mount Notifier                                                  |3.2.101.84       |158224  |2011-11-04 20:33:18|C:\WINDOWS\system32                                                                                 |
+|06B40000|TortoiseOverlays.dll       |TortoiseSVN overlay handler shim                                     |1.1.3.21564      |64792   |2011-06-13 11:20:44|C:\Program Files\Common Files\TortoiseOverlays                                                      |
+|06B80000|TortoiseStub32.dll         |TortoiseSVN shell extension client                                   |1.7.7.22907      |40328   |2012-05-15 13:54:30|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06BB0000|TortoiseSVN32.dll          |TortoiseSVN shell extension client                                   |1.7.7.22907      |428936  |2012-05-15 13:54:32|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06C30000|Normaliz.dll               |Unicode Normalization DLL                                            |6.0.5441.0       |23552   |2009-01-07 19:20:36|C:\WINDOWS\system32                                                                                 |
+|06C40000|libsvn_tsvn32.dll          |Subversion library dll built for TortoiseSVN                         |1.7.5.26110      |3059080 |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06F50000|intl3_tsvn32.dll           |LGPLed libintl for Windows NT/2000/XP and Windows 95/98/ME           |0.14.6.0         |45960   |2012-05-15 13:54:14|C:\Program Files\TortoiseSVN\bin                                                                    |
+|06F70000|libsasl32.dll              |                                                                     |2.1.24.0         |70536   |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|070E0000|TortoiseGit32.dll          |TortoiseGit shell extension client                                   |1.7.14.0         |584928  |2012-10-14 13:44:38|C:\Program Files\TortoiseGit\bin                                                                    |
+|07190000|gitdll32.dll               |libgit (based on git version 1.7.11.1) implementation for TortoiseGit|1.7.14.0         |1163488 |2012-10-14 13:44:32|C:\Program Files\TortoiseGit\bin                                                                    |
+|07310000|zlib132.dll                |zlib data compression library                                        |1.2.7.0          |72416   |2012-10-14 13:44:44|C:\Program Files\TortoiseGit\bin                                                                    |
+|07340000|libgit232.dll              |libgit2 - the Git linkable library                                   |0.17.0.0         |392416  |2012-10-14 13:44:36|C:\Program Files\TortoiseGit\bin                                                                    |
+|07530000|crshhndl.dll               |Crash handler library                                                |1.0.10.0         |1610120 |2012-05-15 13:54:14|C:\Program Files\TortoiseSVN\bin                                                                    |
+|10000000|OverlayIcon.dll            |Wuala OverlayIcons                                                   |1.0.0.1          |559104  |2011-05-27 03:07:40|C:\Program Files\Wuala OverlayIcons                                                                 |
+|403F0000|WININET.dll                |Internet Extensions for Win32                                        |8.0.6001.19298   |916992  |2012-07-03 06:50:42|C:\WINDOWS\system32                                                                                 |
+|40A90000|iertutil.dll               |Run time utility for Internet Explorer                               |8.0.6001.19298   |2000384 |2012-07-03 06:50:42|C:\WINDOWS\system32                                                                                 |
+|4DC30000|msctfime.ime               |Microsoft Text Frame Work Service IME                                |5.2.3790.3959    |177152  |2007-02-17 04:34:28|C:\WINDOWS\system32                                                                                 |
+|4DD60000|gdiplus.dll                |Microsoft GDI+                                                       |5.2.6002.22791   |1748992 |2012-02-11 05:35:42|C:\WINDOWS\WinSxS\x86_Microsoft.Windows.GdiPlus_6595b64144ccf1df_1.0.6002.22791_x-ww_C8DFF154       |
+|4E7C0000|WINHTTP.dll                |Windows HTTP Services                                                |5.2.3790.4929    |365568  |2011-11-08 22:04:36|C:\WINDOWS\WinSxS\x86_Microsoft.Windows.WinHTTP_6595b64144ccf1df_5.1.3790.4929_x-ww_00269083        |
+|603B0000|mscoreei.dll               |Microsoft .NET Runtime Execution Engine                              |4.0.30319.1      |413008  |2010-03-18 13:16:28|C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319                                                       |
+|637A0000|System.Xml.dll             |.NET Framework                                                       |2.0.50727.3082   |2048000 |2012-06-14 01:00:54|C:\WINDOWS\assembly\GAC_MSIL\System.Xml\2.0.0.0__b77a5c561934e089                                   |
+|64890000|System.Configuration.ni.dll|System.Configuration.dll                                             |2.0.50727.3053   |971264  |2012-05-17 15:25:16|C:\WINDOWS\assembly\NativeImages_v2.0.50727_32\System.Configuration\3d5b7368bde0f65aa15d9f46b498cc89|
+|6EE60000|libaprutil_tsvn32.dll      |Apache Portable Runtime Utility Library                              |1.3.12.0         |210312  |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|6EEC0000|libapr_tsvn32.dll          |Apache Portable Runtime Library                                      |1.4.6.0          |134024  |2012-05-15 13:54:16|C:\Program Files\TortoiseSVN\bin                                                                    |
+|6F350000|urlmon.dll                 |OLE32 Extensions for Win32                                           |8.0.6001.19298   |1212416 |2012-07-03 06:50:42|C:\WINDOWS\system32                                                                                 |
+|71B20000|mswsock.dll                |Microsoft Windows Sockets 2.0 Service Provider                       |5.2.3790.4318    |256000  |2008-06-21 07:32:38|C:\WINDOWS\system32                                                                                 |
+|71B70000|UxTheme.dll                |Microsoft UxTheme Library                                            |6.0.3790.3959    |206848  |2007-02-17 05:07:46|C:\WINDOWS\system32                                                                                 |
+|71BB0000|wsock32.dll                |Windows Socket 32-Bit DLL                                            |5.2.3790.0       |22528   |2003-03-26 01:00:00|C:\WINDOWS\system32                                                                                 |
+|71BF0000|WS2HELP.dll                |Windows Socket 2.0 Helper for Windows NT                             |5.2.3790.3959    |19456   |2007-02-17 05:11:36|C:\WINDOWS\system32                                                                                 |
+|71C00000|WS2_32.dll                 |Windows Socket 2.0 32-Bit DLL                                        |5.2.3790.3959    |83456   |2007-02-17 05:11:36|C:\WINDOWS\system32                                                                                 |
+|71C20000|tsappcmp.dll               |Terminal Services Application Compatibility DLL                      |5.2.3790.3959    |58880   |2007-02-17 05:06:52|C:\WINDOWS\system32                                                                                 |
+|71C40000|NETAPI32.dll               |Net Win32 API DLL                                                    |5.2.3790.5030    |345600  |2012-06-30 05:14:32|C:\WINDOWS\system32                                                                                 |
+|73070000|winspool.drv               |Windows Spooler Driver                                               |5.2.3790.3959    |150528  |2007-02-17 05:09:14|C:\WINDOWS\system32                                                                                 |
+|75DA0000|sxs.dll                    |Fusion 2.5                                                           |5.2.3790.3959    |762368  |2007-02-17 05:04:28|C:\WINDOWS\system32                                                                                 |
+|75E60000|apphelp.dll                |Application Compatibility Client Library                             |5.2.3790.3959    |148992  |2007-02-17 03:17:04|C:\WINDOWS\system32                                                                                 |
+|76190000|MSASN1.dll                 |ASN.1 Runtime APIs                                                   |5.2.3790.4584    |58880   |2009-09-05 10:28:00|C:\WINDOWS\system32                                                                                 |
+|761B0000|CRYPT32.dll                |Crypto API32                                                         |5.131.3790.5012  |595456  |2012-06-01 02:12:06|C:\WINDOWS\system32                                                                                 |
+|76280000|msimg32.dll                |GDIEXT Client DLL                                                    |5.2.3790.0       |4608    |2003-03-26 01:00:00|C:\WINDOWS\system32                                                                                 |
+|76290000|IMM32.DLL                  |Windows IMM32 API Client DLL                                         |5.2.3790.3959    |110592  |2007-02-17 04:19:36|C:\WINDOWS\system32                                                                                 |
+|762B0000|comdlg32.dll               |Common Dialogs DLL                                                   |6.0.3790.3959    |273408  |2007-02-17 03:31:40|C:\WINDOWS\system32                                                                                 |
+|766D0000|shfolder.dll               |Shell Folder Service                                                 |6.0.3790.3959    |25088   |2007-02-17 04:59:28|C:\WINDOWS\system32                                                                                 |
+|76920000|USERENV.dll                |Userenv                                                              |5.2.3790.3959    |780800  |2007-02-17 05:07:44|C:\WINDOWS\system32                                                                                 |
+|76B70000|PSAPI.DLL                  |Process Status Helper                                                |5.2.3790.3959    |20480   |2007-02-17 04:52:44|C:\WINDOWS\system32                                                                                 |
+|76F00000|wtsapi32.dll               |Windows Terminal Server SDK APIs                                     |5.2.3790.3959    |19456   |2007-02-17 05:12:10|C:\WINDOWS\system32                                                                                 |
+|76F10000|WLDAP32.dll                |Win32 LDAP API DLL                                                   |5.2.3790.3959    |179712  |2007-02-17 05:09:28|C:\WINDOWS\system32                                                                                 |
+|76F50000|Secur32.dll                |Security Support Provider Interface                                  |5.2.3790.4530    |65536   |2009-06-16 19:59:00|C:\WINDOWS\system32                                                                                 |
+|77010000|COMRes.dll                 |COM+ Resources                                                       |2001.12.4720.3959|797184  |2007-02-17 03:31:50|C:\WINDOWS\system32                                                                                 |
+|770E0000|SETUPAPI.dll               |Windows Setup API                                                    |5.2.3790.3959    |1069568 |2007-02-17 04:59:06|C:\WINDOWS\system32                                                                                 |
+|771F0000|WINSTA.dll                 |Winstation Library                                                   |5.2.3790.3959    |56320   |2007-02-17 05:09:16|C:\WINDOWS\system32                                                                                 |
+|77380000|USER32.dll                 |Windows USER API Client DLL                                          |5.2.3790.4033    |583680  |2007-03-02 19:38:46|C:\WINDOWS\system32                                                                                 |
+|77420000|comctl32.dll               |User Experience Controls Library                                     |6.0.3790.4770    |1051648 |2010-09-08 01:08:32|C:\WINDOWS\WinSxS\x86_Microsoft.Windows.Common-Controls_6595b64144ccf1df_6.0.3790.4770_x-ww_05FDF087|
+|77670000|ole32.dll                  |Microsoft OLE for Windows                                            |5.2.3790.4926    |1267712 |2011-11-02 06:32:38|C:\WINDOWS\system32                                                                                 |
+|777B0000|CLBCatQ.DLL                |COM+ Configuration Catalog                                           |2001.12.4720.3959|510976  |2007-02-17 03:30:58|C:\WINDOWS\system32                                                                                 |
+|77B90000|version.dll                |Version Checking and File Installation Libraries                     |5.2.3790.3959    |18432   |2007-02-17 05:07:52|C:\WINDOWS\system32                                                                                 |
+|77BA0000|msvcrt.dll                 |Windows NT CRT DLL                                                   |7.0.3790.3959    |348672  |2007-02-17 04:36:50|C:\WINDOWS\system32                                                                                 |
+|77C00000|GDI32.dll                  |GDI Client DLL                                                       |5.2.3790.4396    |284672  |2008-10-24 00:43:54|C:\WINDOWS\system32                                                                                 |
+|77C50000|RPCRT4.dll                 |Remote Procedure Call Runtime                                        |5.2.3790.4759    |647168  |2010-08-18 22:27:26|C:\WINDOWS\system32                                                                                 |
+|77E40000|kernel32.dll               |Windows NT BASE API Client DLL                                       |5.2.3790.4480    |1038336 |2009-03-22 06:08:28|C:\WINDOWS\system32                                                                                 |
+|78050000|MSVCP100.dll               |MicrosoftÆ C Runtime Library                                         |10.0.40219.325   |421200  |2011-06-11 02:58:52|C:\WINDOWS\system32                                                                                 |
+|78130000|MSVCR80.dll                |MicrosoftÆ C Runtime Library                                         |8.0.50727.6195   |632656  |2011-05-14 02:17:40|C:\WINDOWS\WinSxS\x86_Microsoft.VC80.CRT_1fc8b3b9a1e18e3b_8.0.50727.6195_x-ww_44262B86              |
+|78480000|MSVCP90.dll                |MicrosoftÆ C++ Runtime Library                                       |9.0.30729.6161   |569680  |2011-04-18 23:51:18|C:\WINDOWS\WinSxS\x86_Microsoft.VC90.CRT_1fc8b3b9a1e18e3b_9.0.30729.6161_x-ww_31A54E43              |
+|78520000|MSVCR90.dll                |MicrosoftÆ C Runtime Library                                         |9.0.30729.6161   |653136  |2011-04-18 23:51:18|C:\WINDOWS\WinSxS\x86_Microsoft.VC90.CRT_1fc8b3b9a1e18e3b_9.0.30729.6161_x-ww_31A54E43              |
+|78AA0000|MSVCR100.dll               |MicrosoftÆ C Runtime Library                                         |10.0.40219.325   |773968  |2011-06-11 02:58:52|C:\WINDOWS\system32                                                                                 |
+|79000000|mscoree.dll                |Microsoft .NET Runtime Execution Engine                              |4.0.31106.0      |297808  |2009-11-07 02:07:04|C:\WINDOWS\system32                                                                                 |
+|79060000|mscorjit.dll               |Microsoft .NET Runtime Just-In-Time Compiler                         |2.0.50727.3634   |364816  |2011-12-25 04:50:30|C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727                                                       |
+|790C0000|mscorlib.ni.dll            |Microsoft Common Language Runtime Class Library                      |2.0.50727.3634   |11492352|2012-05-17 14:58:08|C:\WINDOWS\assembly\NativeImages_v2.0.50727_32\mscorlib\e337c89bc9f81b69d7237aa70e935900            |
+|79E70000|mscorwks.dll               |Microsoft .NET Runtime Common Language Runtime - WorkStation         |2.0.50727.3634   |5913360 |2011-12-25 04:50:24|C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727                                                       |
+|7A440000|System.ni.dll              |.NET Framework                                                       |2.0.50727.3634   |7953408 |2012-05-17 14:58:46|C:\WINDOWS\assembly\NativeImages_v2.0.50727_32\System\e4b5afc4da43b1c576f9322f9f2e1bfe              |
+|7C800000|ntdll.dll                  |NT Layer DLL                                                         |5.2.3790.4937    |777216  |2011-11-23 05:29:04|C:\WINDOWS\system32                                                                                 |
+|7C8D0000|shell32.dll                |Windows Shell Common Dll                                             |6.0.3790.5018    |8362496 |2012-06-09 04:56:38|C:\WINDOWS\system32                                                                                 |
+|7D0E0000|oleaut32.dll               |                                                                     |5.2.3790.4807    |553984  |2010-12-21 08:03:08|C:\WINDOWS\system32                                                                                 |
+|7D180000|SHLWAPI.dll                |Shell Light-weight Utility Library                                   |6.0.3790.4603    |320000  |2009-10-16 09:19:54|C:\WINDOWS\system32                                                                                 |
+|7D1E0000|ADVAPI32.dll               |Advanced Windows 32 Base API                                         |5.2.3790.4555    |619008  |2009-07-19 04:58:24|C:\WINDOWS\system32                                                                                 |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Processes Information:
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|ID  |Name                   |Description                                                           |Version         |Memory   |Priority    |Threads|Path                                                                                      |
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|4   |System                 |                                                                      |                |249856   |Normal      |97     |                                                                                          |
+|136 |jqs.exe                |Java(TM) Quick Starter Service                                        |6.0.370.6       |1454080  |Low         |4      |C:\Program Files\Java\jre6\bin                                                            |
+|288 |ibguard.exe            |InterBase Server                                                      |10.0.2.474      |3051520  |Normal      |4      |C:\Embarcadero\InterBase\bin                                                              |
+|348 |smss.exe               |                                                                      |                |569344   |Normal      |2      |\SystemRoot\System32                                                                      |
+|364 |inetinfo.exe           |Internet Information Services                                         |6.0.3790.3959   |14544896 |Normal      |23     |C:\WINDOWS\system32\inetsrv                                                               |
+|420 |winlogon.exe           |                                                                      |                |3362816  |High        |22     |C:\WINDOWS\system32                                                                       |
+|468 |services.exe           |Services and Controller app                                           |5.2.3790.4455   |4554752  |Normal      |18     |C:\WINDOWS\system32                                                                       |
+|480 |lsass.exe              |LSA Shell                                                             |5.2.3790.0      |11055104 |Normal      |32     |C:\WINDOWS\system32                                                                       |
+|656 |svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |3461120  |Normal      |6      |C:\WINDOWS\system32                                                                       |
+|768 |MsMpEng.exe            |Antimalware Service Executable                                        |4.0.1526.0      |71598080 |Normal      |24     |C:\Program Files\Microsoft Security Client                                                |
+|888 |svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |37175296 |Normal      |61     |C:\WINDOWS\System32                                                                       |
+|1136|spoolsv.exe            |Spooler SubSystem App                                                 |5.2.3790.4759   |12308480 |Normal      |21     |C:\WINDOWS\system32                                                                       |
+|1152|mdm.exe                |Machine Debug Manager                                                 |7.10.3077.0     |4145152  |Normal      |5      |C:\Program Files\Common Files\Microsoft Shared\VS7Debug                                   |
+|1428|UpdateService.exe      |UpdateService                                                         |3.3.33.0        |18640896 |Normal      |6      |C:\Program Files\Box Sync                                                                 |
+|1496|appmgr.exe             |Remote Server Manager                                                 |5.2.3790.3959   |4579328  |Normal      |4      |C:\WINDOWS\system32\serverappliance                                                       |
+|1504|TSVNCache.exe          |TortoiseSVN status cache                                              |1.7.7.22907     |5828608  |Normal      |8      |C:\Program Files\TortoiseSVN\bin                                                          |
+|1520|BSQLServer.exe         |BlackfishSQL Server Launcher                                          |8.0.3420.21218  |12091392 |Normal      |4      |C:\Program Files\CodeGear\RAD Studio\6.0\bin                                              |
+|1576|cisvc.exe              |Content Index service                                                 |5.2.3790.3959   |643072   |Normal      |20     |C:\WINDOWS\system32                                                                       |
+|1652|DWRCS.EXE              |DameWare Mini Remote Client Agent                                     |7.5.9.0         |7004160  |Normal      |12     |C:\WINDOWS\dwrcs                                                                          |
+|1736|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |17227776 |Normal      |9      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|1796|ANIWConnService.exe    |ANIWConnService                                                       |1.0.10.707      |3780608  |Normal      |2      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|1816|EcmExchange.exe        |                                                                      |9.20.760.178    |8634368  |Normal      |6      |D:\ECM                                                                                    |
+|1840|elementmgr.exe         |Web Element Manager                                                   |5.2.3790.3959   |4141056  |Normal      |3      |C:\WINDOWS\system32\serverappliance                                                       |
+|1896|GovSrv.EXE             |Goverlan Agent Service                                                |7.5.23.0        |913408   |Normal      |5      |C:\Program Files\PJ Technologies\GOVsrv                                                   |
+|1964|hamachi-2.exe          |Hamachi Client Tunneling Engine                                       |2.1.0.215       |7835648  |Normal      |2      |C:\Program Files\LogMeIn Hamachi                                                          |
+|2244|NLSSRV32.EXE           |This service enables products that use the Nalpeiron Licensing System |5.9.0.0         |2068480  |Normal      |2      |C:\WINDOWS\system32                                                                       |
+|2276|NMSAccessU.exe         |                                                                      |                |1994752  |Normal      |2      |C:\Program Files\CDBurnerXP                                                               |
+|2288|TNSLSNR.exe            |                                                                      |                |25128960 |Normal      |3      |D:\Oracle\ODS11gr1\BIN                                                                    |
+|2444|ORACLE.EXE             |Oracle RDBMS Kernel Executable                                        |11.1.0.7        |999804928|Normal      |32     |d:\oracle\ods11gr1\bin                                                                    |
+|2504|pxeftp.exe             |PXEFTP                                                                |2.0.6.5         |5652480  |Normal      |25     |C:\Program Files\DPS\Eftpos                                                               |
+|2652|pxpp.exe               |PXPP                                                                  |3.0.4.4         |6746112  |Normal      |7      |C:\Program Files\DPS\Eftpos                                                               |
+|2688|EmailAgent.exe         |EmailAgent 5.0.0.5 Service                                            |5.0.0.5         |3362816  |Normal      |3      |C:\Program Files\Persits Software\AspEmail\BIN                                            |
+|2736|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |24690688 |Below-Normal|8      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|2760|ReflectService.exe     |Reflect Service - Enables mounting of images                          |4.2.4093.0      |3964928  |Normal      |2      |C:\Program Files\Macrium\Reflect                                                          |
+|2792|RproCentralsService.exe|Centrals Server                                                       |9.20.761.252    |4595712  |Normal      |6      |D:\RetailPro9                                                                             |
+|2860|licenseserver.exe      |                                                                      |9.20.761.252    |34033664 |Normal      |6      |D:\RetailPro9                                                                             |
+|2984|sqlwriter.exe          |SQL Server VSS Writer                                                 |2007.100.1600.22|3989504  |Normal      |3      |C:\Program Files\Microsoft SQL Server\90\Shared                                           |
+|3020|srvcsurg.exe           |Remote Administration Service                                         |5.2.3790.0      |4304896  |Normal      |3      |C:\WINDOWS\system32\serverappliance                                                       |
+|3100|lserver.exe            |MicrosoftÆ Terminal Server Licensing                                  |5.2.3790.3959   |8130560  |Normal      |14     |C:\WINDOWS\system32                                                                       |
+|3220|vmnat.exe              |VMware NAT Service                                                    |3.1.0.2643      |2670592  |Normal      |3      |C:\WINDOWS\system32                                                                       |
+|3240|Tomcat6.exe            |Service Runner                                                        |2.0.3.0         |24862720 |Normal      |18     |C:\Program Files\VMware\VMware Server\tomcat\bin                                          |
+|3416|V8LICENSESERVER.exe    |Retail Pro License Server 8.6                                         |8.60.400.122    |6033408  |Normal      |5      |D:\Retail\Rpro                                                                            |
+|3472|svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |5419008  |Normal      |29     |C:\WINDOWS\System32                                                                       |
+|3520|vmware-authd.exe       |VMware Authorization Service                                          |3.1.0.2643      |8785920  |Normal      |5      |C:\Program Files\VMware\VMware Server                                                     |
+|3544|vmnetdhcp.exe          |VMware VMnet DHCP service                                             |3.1.0.2643      |2334720  |Normal      |2      |C:\WINDOWS\system32                                                                       |
+|3556|svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |8912896  |Normal      |15     |C:\WINDOWS\System32                                                                       |
+|3668|cidaemon.exe           |Indexing Service filter daemon                                        |5.2.3790.3959   |557056   |Low         |2      |C:\WINDOWS\system32                                                                       |
+|3780|vmware-hostd.exe       |                                                                      |                |65589248 |Normal      |15     |C:\Program Files\VMware\VMware Server                                                     |
+|3804|Explorer.EXE           |Windows Explorer                                                      |6.0.3790.3959   |56143872 |Normal      |18     |C:\WINDOWS                                                                                |
+|3972|cidaemon.exe           |Indexing Service filter daemon                                        |5.2.3790.3959   |1028096  |Low         |3      |C:\WINDOWS\system32                                                                       |
+|4092|jusched.exe            |Java(TM) Update Scheduler                                             |2.0.7.2         |3031040  |Normal      |1      |C:\Program Files\Common Files\Java\Java Update                                            |
+|4224|ibserver.exe           |InterBase Server                                                      |10.0.2.474      |4657152  |Normal      |6      |C:\Embarcadero\InterBase\bin                                                              |
+|4324|svchost.exe            |Generic Host Process for Win32 Services                               |5.2.3790.3959   |4419584  |Normal      |18     |C:\WINDOWS\System32                                                                       |
+|4560|jusched.exe            |Java(TM) Update Scheduler                                             |2.0.7.2         |2965504  |Normal      |1      |C:\Program Files\Common Files\Java\Java Update                                            |
+|4648|DWRCST.exe             |DameWare Mini Remote Control User Interface                           |7.5.9.0         |3866624  |Normal      |4      |C:\WINDOWS\dwrcs                                                                          |
+|4780|RTHDCPL.EXE            |Realtek HD Audio Control Panel                                        |2.2.2.4         |23408640 |Normal      |4      |C:\WINDOWS                                                                                |
+|4864|WZCSLDR2.exe           |ANIWZCS2 launcher for Windows.                                        |1.0.16.9424     |6537216  |Normal      |2      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|5280|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |26181632 |Normal      |13     |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|5344|winlogon.exe           |                                                                      |                |5615616  |High        |15     |C:\WINDOWS\system32                                                                       |
+|5888|hamachi-2-ui.exe       |Hamachi Client Application                                            |2.1.0.215       |2322432  |Normal      |2      |C:\Program Files\LogMeIn Hamachi                                                          |
+|5912|Scan2pc.exe            |ScanToPc MFC Application                                              |2.29.12.110     |8753152  |Normal      |3      |C:\WINDOWS\Twain_32\Samsung\SCX4x28                                                       |
+|5928|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |84111360 |Normal      |7      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|5944|FQCreate.exe           |                                                                      |1.0.0.0         |29224960 |Normal      |7      |D:\GIT Workspace\FlexQuery Content\Content Creation                                       |
+|6108|cidaemon.exe           |Indexing Service filter daemon                                        |5.2.3790.3959   |270336   |Low         |2      |C:\WINDOWS\system32                                                                       |
+|6208|wuauclt.exe            |Windows Update                                                        |7.6.7600.256    |4087808  |Normal      |3      |C:\WINDOWS\system32                                                                       |
+|6240|Explorer.EXE           |Windows Explorer                                                      |6.0.3790.3959   |41246720 |Normal      |12     |C:\WINDOWS                                                                                |
+|6244|BoxSyncHelper.exe      |Box Sync Helper Process                                               |3.3.33.0        |15212544 |Normal      |5      |C:\Program Files\Box Sync                                                                 |
+|6284|AirGCFG.exe            |D-Link WLAN Application                                               |4.1.5.1228      |6164480  |Normal      |1      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|6288|WINWORD.EXE            |Microsoft Office Word                                                 |11.0.8345.0     |14045184 |Normal      |10     |C:\Program Files\Microsoft Office\OFFICE11                                                |
+|6316|msseces.exe            |Microsoft Security Client User Interface                              |4.0.1526.0      |11128832 |Normal      |6      |C:\Program Files\Microsoft Security Client                                                |
+|6348|hamachi-2-ui.exe       |Hamachi Client Application                                            |2.1.0.215       |2904064  |Normal      |2      |C:\Program Files\LogMeIn Hamachi                                                          |
+|6524|issch.exe              |InstallShield Update Service Scheduler                                |3.0.100.1161    |1753088  |Normal      |1      |C:\Program Files\Common Files\InstallShield\UpdateService                                 |
+|6564|SSMMgr.exe             |                                                                      |3.3.0.4         |5451776  |Normal      |5      |C:\WINDOWS\Samsung\PanelMgr                                                               |
+|6568|issch.exe              |InstallShield Update Service Scheduler                                |3.0.100.1161    |1798144  |Normal      |1      |C:\Program Files\Common Files\InstallShield\UpdateService                                 |
+|6700|SSMMgr.exe             |                                                                      |3.3.0.4         |5320704  |Normal      |5      |C:\WINDOWS\Samsung\PanelMgr                                                               |
+|7136|rdpclip.exe            |RDP Clip Monitor                                                      |5.2.3790.3959   |4866048  |Normal      |4      |C:\WINDOWS\system32                                                                       |
+|7296|BoxSyncHelper.exe      |Box Sync Helper Process                                               |3.3.33.0        |15331328 |Normal      |5      |C:\Program Files\Box Sync                                                                 |
+|7308|Scan2pc.exe            |ScanToPc MFC Application                                              |2.29.12.110     |8716288  |Normal      |3      |C:\WINDOWS\Twain_32\Samsung\SCX4x28                                                       |
+|7436|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |50900992 |Normal      |7      |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+|7568|RTHDCPL.EXE            |Realtek HD Audio Control Panel                                        |2.2.2.4         |24629248 |Normal      |3      |C:\WINDOWS                                                                                |
+|7756|WZCSLDR2.exe           |ANIWZCS2 launcher for Windows.                                        |1.0.16.9424     |6381568  |Normal      |2      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|7820|DpsEftTray.exe         |EFTPOS system tray application and file interface monitor             |1.0.4.1         |6193152  |Normal      |2      |C:\Program Files\DPS\Eftpos                                                               |
+|7900|AirGCFG.exe            |D-Link WLAN Application                                               |4.1.5.1228      |6168576  |Normal      |1      |C:\Program Files\D-Link\DWA-125 revA                                                      |
+|7964|DpsEftTray.exe         |EFTPOS system tray application and file interface monitor             |1.0.4.1         |6123520  |Normal      |2      |C:\Program Files\DPS\Eftpos                                                               |
+|7972|msseces.exe            |Microsoft Security Client User Interface                              |4.0.1526.0      |11001856 |Normal      |6      |C:\Program Files\Microsoft Security Client                                                |
+|8148|chrome.exe             |Google Chrome                                                         |22.0.1229.94    |133431296|Normal      |36     |C:\Documents and Settings\RIQDev\Local Settings\Application Data\Google\Chrome\Application|
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Assembler Information:
+-----------------------------------------------------------------------------------------------
+77E4BEEC  add     [ebp+$FF50B045], cl
+77E4BEF2  adc     eax, $77E41560       ; 'oÑÇ|˛ÆÇ|…qÅ|.ÍÄ|ÁCÉ|IÍÄ|ùuÇ|›{Ç|'...  ; <-- EXCEPTION
+77E4BEF7  pop     esi
+77E4BEF8  leave
+
+Registers:
+-----------------------------
+EAX: 03C11A90   EDI: 00000000
+EBX: 034CE9B0   ESI: 0351B67C
+ECX: 0074D400   ESP: 0012FE1C
+EDX: 0075E0D0   EIP: 0075E0CB
+
+Stack:               Memory Dump:
+------------------   ---------------------------------------------------------------------------
+0012FE1C: 0012FE4C 034C3E60: 15 60 15 E4 77 5E C9 C2 10 00 3D 09 01 00 C0 0F  .`..w^....=.....
+0012FE20: 0040730C 034C3E70: 84 95 00 00 00 50 E9 9D F2 FF FF 90 90 90 90 90  .....P..........
+0012FE24: 0012FE44 034C3E80: 8B FF 55 8B EC 83 EC 14 8B 45 0C 53 8B 5D 08 F6  ..U......E.S.]..
+0012FE28: 0012FEB0 034C3E90: C7 04 0F 85 B4 6E FF FF 56 8B 75 18 89 5D 08 81  .....n..V.u..]..
+0012FE2C: 00A5F7F0 034C3EA0: 65 08 00 01 00 00 89 45 FC 57 0F 84 46 01 00 00  e......E.W..F...
+0012FE30: 0354452C 034C3EB0: 8B FE 85 FF 0F 84 FA 26 03 00 FF 75 20 FF 75 1C  .......&...u .u.
+0012FE34: 00000011 034C3EC0: 57 FF 75 14 FF 75 10 FF 75 FC 53 6A 01 E8 8E 37  W.u..u..u.Sj...7
+0012FE38: 0351B67C 034C3ED0: 00 00 8B D8 8B 45 0C 39 45 FC 0F 85 5D 6E FF FF  .....E.9E...]n..
+0012FE3C: 00A5F711 034C3EE0: 33 C9 3B D9 75 6F 39 4D 08 74 02 33 FF 3B F9 0F  3.;.uo9M.t.3.;..
+0012FE40: 00000000 034C3EF0: 85 C5 00 00 00 5F 8B C3 5E 5B C9 C2 1C 00 90 90  ....._..^[......
+0012FE44: 0012FE68 034C3F00: 90 90 90 66 A1 7C B3 EC 77 C3 F7 C7 00 08 00 00  ...f.|..w.......
+0012FE48: 0075E15A 034C3F10: 74 0C F7 C7 00 10 00 00 0F 85 7C 84 FF FF 8B DF  t.........|.....
+0012FE4C: 0012FE74 034C3F20: 81 E3 00 10 00 00 0F 85 2A 01 00 00 A1 F8 B6 EC  ........*.......
+0012FE50: 0040730C 034C3F30: 77 85 DB 0F 85 6B 01 00 00 68 3D 01 00 00 E8 94  w....k...h=.....
+0012FE54: 0012FE68 034C3F40: 5D 01 00 E9 2C 38 00 00 50 E8 50 5F 01 00 33 C0  ]...,8..P.P_..3.
+0012FE58: 03530AF8 034C3F50: E9 BB D3 01 00 8D 04 1B 66 89 45 F4 8B 45 F4 83  ........f.E..E..
+
+
+
