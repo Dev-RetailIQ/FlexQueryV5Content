@@ -273,7 +273,7 @@ object Form2: TForm2
   object ABSDatabase1: TABSDatabase
     Connected = True
     CurrentVersion = '7.05 '
-    DatabaseFileName = 'D:\GIT Workspace\FlexQuery Content\Content Creation\RP9\Core.abs'
+    DatabaseFileName = 'D:\GIT Workspace\FlexQuery Content\Content Creation\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
     Password = 'Ja*He!54Af'
