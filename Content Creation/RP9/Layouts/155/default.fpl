@@ -78,11 +78,11 @@ Area="faRow"
 AreaIndex=0
 Filter="Hex:0000000000"
 
-[Pivot/PivotINVC_NO: TcxDBPivotGridField]
+[Pivot/PivotCONTROLLER: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
 AreaIndex=7
@@ -108,17 +108,207 @@ Area="faFilter"
 AreaIndex=9
 Filter="Hex:0000000000"
 
-[Pivot/PivotCASHIER_ID: TcxDBPivotGridField]
+[Pivot/PivotGL: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
 AreaIndex=10
 Filter="Hex:0000000000"
 
-[Pivot/PivotCASHIER: TcxDBPivotGridField]
+[Pivot/PivotAR: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=13
+Filter="Hex:0000000000"
+
+[Pivot/PivotAR2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=16
+Filter="Hex:0000000000"
+
+[Pivot/PivotPR: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=19
+Filter="Hex:0000000000"
+
+[Pivot/PivotREGISTRY: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=22
+Filter="Hex:0000000000"
+
+[Pivot/PivotDEPOSIT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=25
+Filter="Hex:0000000000"
+
+[Pivot/PivotSENT_TO_CORP_V8: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=28
+Filter="Hex:0000000000"
+
+[Pivot/PivotEXPORTED_TO_BRIDGE: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=31
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTORE_CREDIT_NOT_UPDATED: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=34
+Filter="Hex:0000000000"
+
+[Pivot/PivotHIGH_SECURITY: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=37
+Filter="Hex:0000000000"
+
+[Pivot/PivotGLOBAL_DISCOUNT_SPREAD: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=40
+Filter="Hex:0000000000"
+
+[Pivot/PivotODB_SENT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=43
+Filter="Hex:0000000000"
+
+[Pivot/PivotODB_CANCELLED: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=46
+Filter="Hex:0000000000"
+
+[Pivot/PivotCOST_ADJUSTED: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=49
+Filter="Hex:0000000000"
+
+[Pivot/PivotRDW_SENT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=52
+Filter="Hex:0000000000"
+
+[Pivot/PivotREVERSED: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=55
+Filter="Hex:0000000000"
+
+[Pivot/PivotREVERSING: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=58
+Filter="Hex:0000000000"
+
+[Pivot/PivotCONSOLIDATED: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=61
+Filter="Hex:0000000000"
+
+[Pivot/PivotQBPOST_FAILED: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=64
+Filter="Hex:0000000000"
+
+[Pivot/PivotEFT_OFFLINE: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=67
+Filter="Hex:0000000000"
+
+[Pivot/PivotCASHIER_ID: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
@@ -128,7 +318,7 @@ Area="faFilter"
 AreaIndex=11
 Filter="Hex:0000000000"
 
-[Pivot/PivotSTATION: TcxDBPivotGridField]
+[Pivot/PivotCASHIER: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
@@ -138,17 +328,7 @@ Area="faFilter"
 AreaIndex=12
 Filter="Hex:0000000000"
 
-[Pivot/PivotWORKSTATION: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=13
-Filter="Hex:0000000000"
-
-[Pivot/PivotUSE_VAT: TcxDBPivotGridField]
+[Pivot/PivotSTATION: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
@@ -158,7 +338,7 @@ Area="faFilter"
 AreaIndex=14
 Filter="Hex:0000000000"
 
-[Pivot/PivotSO_NO: TcxDBPivotGridField]
+[Pivot/PivotWORKSTATION: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
@@ -168,17 +348,7 @@ Area="faFilter"
 AreaIndex=15
 Filter="Hex:0000000000"
 
-[Pivot/PivotCUST_PO_NO: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=16
-Filter="Hex:0000000000"
-
-[Pivot/PivotTAX_REB_PERC: TcxDBPivotGridField]
+[Pivot/PivotUSE_VAT: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
@@ -188,7 +358,7 @@ Area="faFilter"
 AreaIndex=17
 Filter="Hex:0000000000"
 
-[Pivot/PivotTAX_REB_AMT: TcxDBPivotGridField]
+[Pivot/PivotSO_NO: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
@@ -198,6 +368,36 @@ Area="faFilter"
 AreaIndex=18
 Filter="Hex:0000000000"
 
+[Pivot/PivotCUST_PO_NO: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="False"
+Width=0
+Area="faFilter"
+AreaIndex=20
+Filter="Hex:0000000000"
+
+[Pivot/PivotTAX_REB_PERC: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="False"
+Width=0
+Area="faFilter"
+AreaIndex=21
+Filter="Hex:0000000000"
+
+[Pivot/PivotTAX_REB_AMT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="False"
+Width=0
+Area="faFilter"
+AreaIndex=23
+Filter="Hex:0000000000"
+
 [Pivot/PivotCREATED_DATE: TcxDBPivotGridField]
 =
 SortOrder="soNone"
@@ -205,7 +405,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=19
+AreaIndex=24
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVOICE_DATE: TcxDBPivotGridField]
@@ -235,7 +435,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=20
+AreaIndex=26
 Filter="Hex:0000000000"
 
 [Pivot/PivotMNTH: TcxDBPivotGridField]
@@ -245,7 +445,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=214
+AreaIndex=231
 Filter="Hex:0000000000"
 
 [Pivot/PivotWEEK_NO: TcxDBPivotGridField]
@@ -255,7 +455,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=21
+AreaIndex=27
 Filter="Hex:0000000000"
 
 [Pivot/PivotISO_WEEKNO: TcxDBPivotGridField]
@@ -265,7 +465,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=22
+AreaIndex=29
 Filter="Hex:0000000000"
 
 [Pivot/PivotMONTH: TcxDBPivotGridField]
@@ -275,7 +475,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=213
+AreaIndex=230
 Filter="Hex:0000000000"
 
 [Pivot/PivotQUARTER: TcxDBPivotGridField]
@@ -285,7 +485,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=23
+AreaIndex=30
 Filter="Hex:0000000000"
 
 [Pivot/PivotWEEK_OF_MONTH: TcxDBPivotGridField]
@@ -295,7 +495,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=24
+AreaIndex=32
 Filter="Hex:0000000000"
 
 [Pivot/PivotDAY_OF_YEAR: TcxDBPivotGridField]
@@ -305,7 +505,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=25
+AreaIndex=33
 Filter="Hex:0000000000"
 
 [Pivot/PivotDAY: TcxDBPivotGridField]
@@ -325,7 +525,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=26
+AreaIndex=35
 Filter="Hex:0000000000"
 
 [Pivot/PivotISO_WEEK_DAY: TcxDBPivotGridField]
@@ -335,7 +535,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=27
+AreaIndex=36
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHORT_DAY_NAME: TcxDBPivotGridField]
@@ -345,7 +545,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=28
+AreaIndex=38
 Filter="Hex:0000000000"
 
 [Pivot/PivotDAY_NAME: TcxDBPivotGridField]
@@ -355,7 +555,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=29
+AreaIndex=39
 Filter="Hex:0000000000"
 
 [Pivot/PivotHOUR_NO: TcxDBPivotGridField]
@@ -365,7 +565,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=30
+AreaIndex=41
 Filter="Hex:0000000000"
 
 [Pivot/PivotPOST_DATE: TcxDBPivotGridField]
@@ -375,7 +575,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=31
+AreaIndex=42
 Filter="Hex:0000000000"
 
 [Pivot/PivotTRACKING_NO: TcxDBPivotGridField]
@@ -385,7 +585,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=32
+AreaIndex=44
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUDITED: TcxDBPivotGridField]
@@ -395,7 +595,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=33
+AreaIndex=45
 Filter="Hex:0000000000"
 
 [Pivot/PivotCMS_POST_DATE: TcxDBPivotGridField]
@@ -405,7 +605,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=34
+AreaIndex=47
 Filter="Hex:0000000000"
 
 [Pivot/PivotHELD: TcxDBPivotGridField]
@@ -415,7 +615,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=35
+AreaIndex=48
 Filter="Hex:0000000000"
 
 [Pivot/PivotTILL_NAME: TcxDBPivotGridField]
@@ -425,7 +625,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=36
+AreaIndex=50
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK_ID: TcxDBPivotGridField]
@@ -435,7 +635,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=37
+AreaIndex=51
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK: TcxDBPivotGridField]
@@ -445,7 +645,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=38
+AreaIndex=53
 Filter="Hex:0000000000"
 
 [Pivot/PivotACTIVITY_PERC: TcxDBPivotGridField]
@@ -455,7 +655,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=39
+AreaIndex=54
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK_ID2: TcxDBPivotGridField]
@@ -465,7 +665,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=40
+AreaIndex=56
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK2: TcxDBPivotGridField]
@@ -475,7 +675,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=41
+AreaIndex=57
 Filter="Hex:0000000000"
 
 [Pivot/PivotACTIVITY_PERC2: TcxDBPivotGridField]
@@ -485,7 +685,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=42
+AreaIndex=59
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK_ID3: TcxDBPivotGridField]
@@ -495,7 +695,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=43
+AreaIndex=60
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK3: TcxDBPivotGridField]
@@ -505,7 +705,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=44
+AreaIndex=62
 Filter="Hex:0000000000"
 
 [Pivot/PivotACTIVITY_PERC3: TcxDBPivotGridField]
@@ -515,7 +715,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=45
+AreaIndex=63
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK_ID4: TcxDBPivotGridField]
@@ -525,7 +725,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=46
+AreaIndex=65
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK4: TcxDBPivotGridField]
@@ -535,7 +735,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=47
+AreaIndex=66
 Filter="Hex:0000000000"
 
 [Pivot/PivotACTIVITY_PERC4: TcxDBPivotGridField]
@@ -545,7 +745,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=48
+AreaIndex=68
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK_ID5: TcxDBPivotGridField]
@@ -555,7 +755,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=49
+AreaIndex=69
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLERK5: TcxDBPivotGridField]
@@ -565,7 +765,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=50
+AreaIndex=70
 Filter="Hex:0000000000"
 
 [Pivot/PivotACTIVITY_PERC5: TcxDBPivotGridField]
@@ -575,7 +775,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=51
+AreaIndex=71
 Filter="Hex:0000000000"
 
 [Pivot/PivotFISCAL_DOC_ID: TcxDBPivotGridField]
@@ -585,7 +785,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=52
+AreaIndex=72
 Filter="Hex:0000000000"
 
 [Pivot/PivotDETAX: TcxDBPivotGridField]
@@ -595,7 +795,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=53
+AreaIndex=73
 Filter="Hex:0000000000"
 
 [Pivot/PivotTAX_AREA_ID: TcxDBPivotGridField]
@@ -605,7 +805,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=54
+AreaIndex=74
 Filter="Hex:0000000000"
 
 [Pivot/PivotTAX_AREA_NAME: TcxDBPivotGridField]
@@ -615,7 +815,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=55
+AreaIndex=75
 Filter="Hex:0000000000"
 
 [Pivot/PivotTAX_AREA2_ID: TcxDBPivotGridField]
@@ -625,7 +825,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=56
+AreaIndex=76
 Filter="Hex:0000000000"
 
 [Pivot/PivotTAX_AREA2_NAME: TcxDBPivotGridField]
@@ -635,7 +835,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=57
+AreaIndex=77
 Filter="Hex:0000000000"
 
 [Pivot/PivotCOMMENT1: TcxDBPivotGridField]
@@ -645,7 +845,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=58
+AreaIndex=78
 Filter="Hex:0000000000"
 
 [Pivot/PivotCOMMENT2: TcxDBPivotGridField]
@@ -655,7 +855,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=59
+AreaIndex=79
 Filter="Hex:0000000000"
 
 [Pivot/PivotPOS_FLAG1: TcxDBPivotGridField]
@@ -665,7 +865,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=60
+AreaIndex=80
 Filter="Hex:0000000000"
 
 [Pivot/PivotPOS_FLAG2: TcxDBPivotGridField]
@@ -675,7 +875,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=61
+AreaIndex=81
 Filter="Hex:0000000000"
 
 [Pivot/PivotPOS_FLAG3: TcxDBPivotGridField]
@@ -685,7 +885,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=62
+AreaIndex=82
 Filter="Hex:0000000000"
 
 [Pivot/PivotNOTE: TcxDBPivotGridField]
@@ -695,7 +895,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=63
+AreaIndex=83
 Filter="Hex:0000000000"
 
 [Pivot/PivotDISC_PERC_SPREAD: TcxDBPivotGridField]
@@ -705,7 +905,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=64
+AreaIndex=84
 Filter="Hex:0000000000"
 
 [Pivot/PivotDISC_PERC: TcxDBPivotGridField]
@@ -715,7 +915,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=65
+AreaIndex=85
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_DISC_AMT: TcxDBPivotGridField]
@@ -725,7 +925,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=66
+AreaIndex=86
 Filter="Hex:0000000000"
 
 [Pivot/PivotDISC_AMT: TcxDBPivotGridField]
@@ -735,7 +935,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=67
+AreaIndex=87
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_ROUNDING: TcxDBPivotGridField]
@@ -745,7 +945,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=68
+AreaIndex=88
 Filter="Hex:0000000000"
 
 [Pivot/PivotROUNDING: TcxDBPivotGridField]
@@ -755,7 +955,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=69
+AreaIndex=89
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEE_NAME: TcxDBPivotGridField]
@@ -765,7 +965,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=70
+AreaIndex=90
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEE_TAX_PERC: TcxDBPivotGridField]
@@ -775,7 +975,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=71
+AreaIndex=91
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEE_TAX_INCL: TcxDBPivotGridField]
@@ -785,7 +985,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=72
+AreaIndex=92
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_FEE_AMT: TcxDBPivotGridField]
@@ -795,7 +995,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=73
+AreaIndex=93
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEE_AMT: TcxDBPivotGridField]
@@ -805,7 +1005,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=74
+AreaIndex=94
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEE_TAX_AMT: TcxDBPivotGridField]
@@ -815,7 +1015,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=75
+AreaIndex=95
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPPING_TAX_PERC: TcxDBPivotGridField]
@@ -825,7 +1025,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=76
+AreaIndex=96
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPPING_TAX_INCL: TcxDBPivotGridField]
@@ -835,7 +1035,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=77
+AreaIndex=97
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_SHIPPING_AMT: TcxDBPivotGridField]
@@ -845,7 +1045,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=78
+AreaIndex=98
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPPING_AMT: TcxDBPivotGridField]
@@ -855,7 +1055,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=79
+AreaIndex=99
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPPING_TAX_AMT: TcxDBPivotGridField]
@@ -865,7 +1065,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=80
+AreaIndex=100
 Filter="Hex:0000000000"
 
 [Pivot/PivotTENDER_TOTAL: TcxDBPivotGridField]
@@ -875,7 +1075,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=81
+AreaIndex=101
 Filter="Hex:0000000000"
 
 [Pivot/PivotCASH_AMT: TcxDBPivotGridField]
@@ -885,7 +1085,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=88
+AreaIndex=108
 Filter="Hex:0000000000"
 
 [Pivot/PivotCHEQUE_AMT: TcxDBPivotGridField]
@@ -895,7 +1095,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=91
+AreaIndex=111
 Filter="Hex:0000000000"
 
 [Pivot/PivotCREDITCARD_AMT: TcxDBPivotGridField]
@@ -905,7 +1105,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=94
+AreaIndex=112
 Filter="Hex:0000000000"
 
 [Pivot/PivotCOD_AMT: TcxDBPivotGridField]
@@ -915,7 +1115,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=97
+AreaIndex=113
 Filter="Hex:0000000000"
 
 [Pivot/PivotCHARGE_AMT: TcxDBPivotGridField]
@@ -925,7 +1125,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=100
+AreaIndex=114
 Filter="Hex:0000000000"
 
 [Pivot/PivotSTORECREDIT_AMT: TcxDBPivotGridField]
@@ -935,7 +1135,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=104
+AreaIndex=115
 Filter="Hex:0000000000"
 
 [Pivot/PivotDEPOSIT_AMT: TcxDBPivotGridField]
@@ -945,7 +1145,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=107
+AreaIndex=116
 Filter="Hex:0000000000"
 
 [Pivot/PivotPAYMENTS_AMT: TcxDBPivotGridField]
@@ -955,7 +1155,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=110
+AreaIndex=117
 Filter="Hex:0000000000"
 
 [Pivot/PivotGIFTCERT_AMT: TcxDBPivotGridField]
@@ -965,7 +1165,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=113
+AreaIndex=118
 Filter="Hex:0000000000"
 
 [Pivot/PivotGIFTCARD_AMT: TcxDBPivotGridField]
@@ -975,7 +1175,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=116
+AreaIndex=121
 Filter="Hex:0000000000"
 
 [Pivot/PivotDEBITCARD_AMT: TcxDBPivotGridField]
@@ -985,7 +1185,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=119
+AreaIndex=124
 Filter="Hex:0000000000"
 
 [Pivot/PivotTRAVCHEQUE_AMT: TcxDBPivotGridField]
@@ -995,7 +1195,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=122
+AreaIndex=127
 Filter="Hex:0000000000"
 
 [Pivot/PivotCUST_SID: TcxDBPivotGridField]
@@ -1005,7 +1205,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=82
+AreaIndex=102
 Filter="Hex:0000000000"
 
 [Pivot/PivotCUST_ID: TcxDBPivotGridField]
@@ -1015,7 +1215,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=83
+AreaIndex=103
 Filter="Hex:0000000000"
 
 [Pivot/PivotCOMPANY_NAME: TcxDBPivotGridField]
@@ -1025,17 +1225,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=84
-Filter="Hex:0000000000"
-
-[Pivot/PivotTITLE: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="True"
-Width=0
-Area="faFilter"
-AreaIndex=102
+AreaIndex=104
 Filter="Hex:0000000000"
 
 [Pivot/PivotFIRST_NAME: TcxDBPivotGridField]
@@ -1045,7 +1235,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=85
+AreaIndex=105
 Filter="Hex:0000000000"
 
 [Pivot/PivotLAST_NAME: TcxDBPivotGridField]
@@ -1055,7 +1245,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=86
+AreaIndex=106
 Filter="Hex:0000000000"
 
 [Pivot/PivotFULL_NAME: TcxDBPivotGridField]
@@ -1065,7 +1255,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=130
+AreaIndex=135
 Filter="Hex:0000000000"
 
 [Pivot/PivotLASTFIRST_NAME: TcxDBPivotGridField]
@@ -1075,7 +1265,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=133
+AreaIndex=138
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_CUST_SID: TcxDBPivotGridField]
@@ -1085,7 +1275,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=137
+AreaIndex=141
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_CUST_ID: TcxDBPivotGridField]
@@ -1095,7 +1285,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=141
+AreaIndex=145
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_COMPANY_NAME: TcxDBPivotGridField]
@@ -1105,7 +1295,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=145
+AreaIndex=150
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_FIRST_NAME: TcxDBPivotGridField]
@@ -1115,7 +1305,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=148
+AreaIndex=155
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_LAST_NAME: TcxDBPivotGridField]
@@ -1125,7 +1315,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=151
+AreaIndex=159
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_FULL_NAME: TcxDBPivotGridField]
@@ -1135,7 +1325,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=154
+AreaIndex=164
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPTO_LASTFIRST_NAME: TcxDBPivotGridField]
@@ -1145,7 +1335,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=157
+AreaIndex=166
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEE_AMT_WT: TcxDBPivotGridField]
@@ -1155,7 +1345,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=87
+AreaIndex=107
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIPPING_AMT_WT: TcxDBPivotGridField]
@@ -1165,7 +1355,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=89
+AreaIndex=109
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVOICE_TOTAL: TcxDBPivotGridField]
@@ -1175,247 +1365,207 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=90
+AreaIndex=110
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_ASSOCIATE_ID: TcxDBPivotGridField]
+[Pivot/PivotINV_LINE_DETAX: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=163
+AreaIndex=143
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_ASSOCIATE: TcxDBPivotGridField]
+[Pivot/PivotINV_LINE_USE_VAT: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=166
+AreaIndex=146
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_DETAX: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=92
-Filter="Hex:0000000000"
-
-[Pivot/PivotLINE_USE_VAT: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=93
-Filter="Hex:0000000000"
-
-[Pivot/PivotNO_OF_LINES: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=95
-Filter="Hex:0000000000"
-
-[Pivot/PivotQTY_SOLD: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=96
-Filter="Hex:0000000000"
-
-[Pivot/PivotEXT_COST: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=98
-Filter="Hex:0000000000"
-
-[Pivot/PivotEXT_ORIG_PRICE: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=99
-Filter="Hex:0000000000"
-
-[Pivot/PivotEXT_ORIG_TAX_AMT: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=101
-Filter="Hex:0000000000"
-
-[Pivot/PivotEXT_NETT_PRICE: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="True"
-Width=54
-Area="faData"
-AreaIndex=1
-Filter="Hex:0000000000"
-
-[Pivot/PivotLINE_NON_TAXABLE_TOTAL: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=103
-Filter="Hex:0000000000"
-
-[Pivot/PivotLINE_TAXABLE_TOTAL: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=105
-Filter="Hex:0000000000"
-
-[Pivot/PivotLINE_DETAX_TOTAL: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=106
-Filter="Hex:0000000000"
-
-[Pivot/PivotEXT_TAX_AMT: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=108
-Filter="Hex:0000000000"
-
-[Pivot/PivotTAX1_PC: TcxDBPivotGridField]
+[Pivot/PivotINV_NO_OF_LINES: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=134
+AreaIndex=148
 Filter="Hex:0000000000"
 
-[Pivot/PivotEXT_TAX_AMT2: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=109
-Filter="Hex:0000000000"
-
-[Pivot/PivotTAX2_PC: TcxDBPivotGridField]
+[Pivot/PivotINV_QTY_SOLD: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=138
+AreaIndex=151
 Filter="Hex:0000000000"
 
-[Pivot/PivotTOTAL_LINE_TAX: TcxDBPivotGridField]
-=
-SortOrder="soNone"
-GroupExpanded="True"
-Visible="False"
-Width=0
-Area="faFilter"
-AreaIndex=111
-Filter="Hex:0000000000"
-
-[Pivot/PivotTOTAL_TAX_PC: TcxDBPivotGridField]
+[Pivot/PivotINV_EXT_COST: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=142
+AreaIndex=153
 Filter="Hex:0000000000"
 
-[Pivot/PivotEXT_DISCOUNT: TcxDBPivotGridField]
+[Pivot/PivotINV_EXT_ORIG_PRICE: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=112
+AreaIndex=157
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_DISCOUNT_PC: TcxDBPivotGridField]
+[Pivot/PivotINV_EXT_ORIG_TAX_AMT: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=114
+AreaIndex=160
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_EXT_MARGIN: TcxDBPivotGridField]
+[Pivot/PivotINV_EXT_NETT_PRICE: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=115
+AreaIndex=161
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_MARKUP_PC: TcxDBPivotGridField]
+[Pivot/PivotINV_NON_TAXABLE_TOTAL: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=117
+AreaIndex=165
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_MARGIN_PC: TcxDBPivotGridField]
+[Pivot/PivotINV_TAXABLE_TOTAL: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=118
+AreaIndex=167
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_DETAX_TOTAL: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=168
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_EXT_LINE_TAX_AMT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=169
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_EXT_LINE_TAX_AMT2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=173
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_TOTAL_LINE_TAX: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=174
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_EXT_DISCOUNT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=177
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_LINE_DISCOUNT_PC: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=180
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_AVG_LINE_DISCOUNT_PC: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=182
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_EXT_MARGIN: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=185
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_LINE_MARKUP_PC: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=189
+Filter="Hex:0000000000"
+
+[Pivot/PivotINV_LINE_MARGIN_PC: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=191
 Filter="Hex:0000000000"
 
 [Pivot/PivotVERIFIED: TcxDBPivotGridField]
@@ -1425,7 +1575,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=120
+AreaIndex=125
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVC_SID_1: TcxDBPivotGridField]
@@ -1435,7 +1585,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=121
+AreaIndex=126
 Filter="Hex:0000000000"
 
 [Pivot/PivotITEM_SID: TcxDBPivotGridField]
@@ -1445,7 +1595,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=123
+AreaIndex=128
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK_ID: TcxDBPivotGridField]
@@ -1455,7 +1605,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=124
+AreaIndex=129
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_LINE_QTY: TcxDBPivotGridField]
@@ -1465,7 +1615,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=125
+AreaIndex=130
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_LINE_COST: TcxDBPivotGridField]
@@ -1475,7 +1625,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=126
+AreaIndex=131
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_LINE_ORIG_PRICE_WT: TcxDBPivotGridField]
@@ -1485,7 +1635,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=127
+AreaIndex=132
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_LINE_ORIG_PRICE: TcxDBPivotGridField]
@@ -1495,7 +1645,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=128
+AreaIndex=133
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_LINE_PRICE_WT: TcxDBPivotGridField]
@@ -1505,7 +1655,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=129
+AreaIndex=134
 Filter="Hex:0000000000"
 
 [Pivot/PivotDOC_LINE_PRICE: TcxDBPivotGridField]
@@ -1515,7 +1665,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=131
+AreaIndex=136
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_AMT: TcxDBPivotGridField]
@@ -1525,7 +1675,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=132
+AreaIndex=137
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_AMT2: TcxDBPivotGridField]
@@ -1535,7 +1685,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=135
+AreaIndex=139
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_QTY: TcxDBPivotGridField]
@@ -1555,7 +1705,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=136
+AreaIndex=140
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_ORIG_PRICE: TcxDBPivotGridField]
@@ -1565,7 +1715,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=139
+AreaIndex=142
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_ORIG_PRICE_WT: TcxDBPivotGridField]
@@ -1575,7 +1725,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=140
+AreaIndex=144
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_ORIG_TAX_AMT: TcxDBPivotGridField]
@@ -1585,7 +1735,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=143
+AreaIndex=147
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_PRICE: TcxDBPivotGridField]
@@ -1595,7 +1745,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=144
+AreaIndex=149
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_PRICE_WT: TcxDBPivotGridField]
@@ -1605,7 +1755,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=146
+AreaIndex=152
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_DISCOUNT: TcxDBPivotGridField]
@@ -1615,7 +1765,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=147
+AreaIndex=154
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_DISCOUNT_WT: TcxDBPivotGridField]
@@ -1625,7 +1775,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=149
+AreaIndex=156
 Filter="Hex:0000000000"
 
 [Pivot/PivotDISC_REASON: TcxDBPivotGridField]
@@ -1635,7 +1785,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=209
+AreaIndex=225
 Filter="Hex:0000000000"
 
 [Pivot/PivotRETURN_REASON: TcxDBPivotGridField]
@@ -1645,7 +1795,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=212
+AreaIndex=229
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_TAX_AMT2: TcxDBPivotGridField]
@@ -1655,7 +1805,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=150
+AreaIndex=158
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_TAX_AMT: TcxDBPivotGridField]
@@ -1665,7 +1815,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=152
+AreaIndex=162
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_EXT_TOTAL_TAX: TcxDBPivotGridField]
@@ -1675,47 +1825,47 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=153
+AreaIndex=163
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_DISCOUNT_PC_1: TcxDBPivotGridField]
+[Pivot/PivotLINE_DISCOUNT_PC: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=155
+AreaIndex=119
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_EXT_MARGIN_1: TcxDBPivotGridField]
+[Pivot/PivotLINE_EXT_MARGIN: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=156
+AreaIndex=120
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_MARKUP_PC_1: TcxDBPivotGridField]
+[Pivot/PivotLINE_MARKUP_PC: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=158
+AreaIndex=122
 Filter="Hex:0000000000"
 
-[Pivot/PivotLINE_MARGIN_PC_1: TcxDBPivotGridField]
+[Pivot/PivotLINE_MARGIN_PC: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=159
+AreaIndex=123
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_CODE: TcxDBPivotGridField]
@@ -1725,7 +1875,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=160
+AreaIndex=170
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_PERC: TcxDBPivotGridField]
@@ -1735,7 +1885,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=161
+AreaIndex=171
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_TAX_AMT: TcxDBPivotGridField]
@@ -1745,7 +1895,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=162
+AreaIndex=172
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_AREA2_ID: TcxDBPivotGridField]
@@ -1755,7 +1905,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=164
+AreaIndex=175
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_CODE2: TcxDBPivotGridField]
@@ -1765,7 +1915,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=165
+AreaIndex=176
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_TAX_PERC2: TcxDBPivotGridField]
@@ -1775,7 +1925,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=167
+AreaIndex=178
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_TAX_AMT2: TcxDBPivotGridField]
@@ -1785,7 +1935,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=168
+AreaIndex=179
 Filter="Hex:0000000000"
 
 [Pivot/PivotPRICE_LVL: TcxDBPivotGridField]
@@ -1795,7 +1945,17 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=169
+AreaIndex=181
+Filter="Hex:0000000000"
+
+[Pivot/PivotDOC_LINE_SPIF: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=226
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_SPIF: TcxDBPivotGridField]
@@ -1805,7 +1965,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=170
+AreaIndex=183
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_COMM_CODE: TcxDBPivotGridField]
@@ -1815,7 +1975,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=171
+AreaIndex=184
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_COMM_AMT: TcxDBPivotGridField]
@@ -1825,7 +1985,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=172
+AreaIndex=186
 Filter="Hex:0000000000"
 
 [Pivot/PivotSCAN_UPC: TcxDBPivotGridField]
@@ -1835,7 +1995,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=173
+AreaIndex=187
 Filter="Hex:0000000000"
 
 [Pivot/PivotLOT_NUMBER: TcxDBPivotGridField]
@@ -1845,7 +2005,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=174
+AreaIndex=188
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK_ID2: TcxDBPivotGridField]
@@ -1855,7 +2015,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=175
+AreaIndex=190
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK_ID3: TcxDBPivotGridField]
@@ -1865,7 +2025,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=176
+AreaIndex=192
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK_ID4: TcxDBPivotGridField]
@@ -1875,7 +2035,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=177
+AreaIndex=193
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK_ID5: TcxDBPivotGridField]
@@ -1885,7 +2045,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=178
+AreaIndex=194
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_ACTIVITY_PERC: TcxDBPivotGridField]
@@ -1895,7 +2055,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=179
+AreaIndex=195
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_ACTIVITY_PERC2: TcxDBPivotGridField]
@@ -1905,7 +2065,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=180
+AreaIndex=196
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_ACTIVITY_PERC3: TcxDBPivotGridField]
@@ -1915,7 +2075,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=181
+AreaIndex=197
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_ACTIVITY_PERC4: TcxDBPivotGridField]
@@ -1925,7 +2085,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=182
+AreaIndex=198
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_ACTIVITY_PERC5: TcxDBPivotGridField]
@@ -1935,7 +2095,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=183
+AreaIndex=199
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_COMM_AMT2: TcxDBPivotGridField]
@@ -1945,7 +2105,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=184
+AreaIndex=200
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_COMM_AMT3: TcxDBPivotGridField]
@@ -1955,7 +2115,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=185
+AreaIndex=201
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_COMM_AMT4: TcxDBPivotGridField]
@@ -1965,7 +2125,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=186
+AreaIndex=202
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNIT_LINE_COMM_AMT5: TcxDBPivotGridField]
@@ -1975,7 +2135,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=187
+AreaIndex=203
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_SO_SID: TcxDBPivotGridField]
@@ -1985,7 +2145,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=188
+AreaIndex=204
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_ITEM_ORIGIN: TcxDBPivotGridField]
@@ -1995,7 +2155,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=189
+AreaIndex=205
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_PROMO_FLAG: TcxDBPivotGridField]
@@ -2005,7 +2165,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=190
+AreaIndex=206
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_RETURNED_QTY: TcxDBPivotGridField]
@@ -2015,7 +2175,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=191
+AreaIndex=207
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK_NAME: TcxDBPivotGridField]
@@ -2025,7 +2185,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=192
+AreaIndex=208
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK2_NAME: TcxDBPivotGridField]
@@ -2035,7 +2195,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=193
+AreaIndex=209
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK3_NAME: TcxDBPivotGridField]
@@ -2045,7 +2205,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=194
+AreaIndex=210
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK4_NAME: TcxDBPivotGridField]
@@ -2055,7 +2215,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=195
+AreaIndex=211
 Filter="Hex:0000000000"
 
 [Pivot/PivotLINE_CLERK5_NAME: TcxDBPivotGridField]
@@ -2065,7 +2225,107 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=196
+AreaIndex=212
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=254
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=257
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE3: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=260
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE4: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=263
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE5: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=266
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE6: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=269
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE7: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=272
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE8: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=275
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE9: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=278
+Filter="Hex:0000000000"
+
+[Pivot/PivotITEM_NOTE10: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=281
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_ITEM_SID: TcxDBPivotGridField]
@@ -2075,7 +2335,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=197
+AreaIndex=213
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_SBS_NO: TcxDBPivotGridField]
@@ -2085,7 +2345,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=198
+AreaIndex=214
 Filter="Hex:0000000000"
 
 [Pivot/PivotVAT: TcxDBPivotGridField]
@@ -2095,7 +2355,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=217
+AreaIndex=234
 Filter="Hex:0000000000"
 
 [Pivot/PivotALU: TcxDBPivotGridField]
@@ -2105,7 +2365,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=199
+AreaIndex=215
 Filter="Hex:0000000000"
 
 [Pivot/PivotSTYLE_SID: TcxDBPivotGridField]
@@ -2115,7 +2375,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=200
+AreaIndex=216
 Filter="Hex:0000000000"
 
 [Pivot/PivotDCS_CODE: TcxDBPivotGridField]
@@ -2145,7 +2405,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=201
+AreaIndex=217
 Filter="Hex:0000000000"
 
 [Pivot/PivotDESCRIPTION1: TcxDBPivotGridField]
@@ -2155,7 +2415,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=202
+AreaIndex=218
 Filter="Hex:0000000000"
 
 [Pivot/PivotDESCRIPTION2: TcxDBPivotGridField]
@@ -2165,7 +2425,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=203
+AreaIndex=219
 Filter="Hex:0000000000"
 
 [Pivot/PivotDESCRIPTION3: TcxDBPivotGridField]
@@ -2175,7 +2435,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=204
+AreaIndex=220
 Filter="Hex:0000000000"
 
 [Pivot/PivotDESCRIPTION4: TcxDBPivotGridField]
@@ -2185,7 +2445,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=205
+AreaIndex=221
 Filter="Hex:0000000000"
 
 [Pivot/PivotATTR: TcxDBPivotGridField]
@@ -2195,7 +2455,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=206
+AreaIndex=222
 Filter="Hex:0000000000"
 
 [Pivot/PivotSIZ: TcxDBPivotGridField]
@@ -2205,7 +2465,207 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=207
+AreaIndex=223
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=296
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC3_DESC1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=299
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC4_DESC1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=302
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_ATTR_DESC1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=305
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_SIZE_DESC1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=308
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=311
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC3_DESC2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=314
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC4_DESC2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=317
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_ATTR_DESC2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=320
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_SIZE_DESC2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=323
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC12: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=326
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC3_DESC12: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=329
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC4_DESC12: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=332
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_ATTR_DESC12: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=335
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_SIZE_DESC12: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=338
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC21: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=341
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC3_DESC21: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=344
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_DESC4_DESC21: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=347
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_ATTR_DESC21: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=350
+Filter="Hex:0000000000"
+
+[Pivot/PivotSTYLE_SIZE_DESC21: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=353
 Filter="Hex:0000000000"
 
 [Pivot/PivotCOST: TcxDBPivotGridField]
@@ -2215,7 +2675,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=208
+AreaIndex=224
 Filter="Hex:0000000000"
 
 [Pivot/PivotSPIF: TcxDBPivotGridField]
@@ -2225,7 +2685,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=210
+AreaIndex=227
 Filter="Hex:0000000000"
 
 [Pivot/PivotFC_COST: TcxDBPivotGridField]
@@ -2235,7 +2695,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=211
+AreaIndex=228
 Filter="Hex:0000000000"
 
 [Pivot/PivotCURRENCY_ID: TcxDBPivotGridField]
@@ -2245,7 +2705,17 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=215
+AreaIndex=232
+Filter="Hex:0000000000"
+
+[Pivot/PivotFST_RCVD_DATETIME: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=355
 Filter="Hex:0000000000"
 
 [Pivot/PivotFST_RCVD_DATE: TcxDBPivotGridField]
@@ -2255,7 +2725,27 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=216
+AreaIndex=233
+Filter="Hex:0000000000"
+
+[Pivot/PivotFST_RCVD_TIME: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=356
+Filter="Hex:0000000000"
+
+[Pivot/PivotLST_RCVD_DATETIME: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=357
 Filter="Hex:0000000000"
 
 [Pivot/PivotLST_RCVD_DATE: TcxDBPivotGridField]
@@ -2265,7 +2755,27 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=218
+AreaIndex=235
+Filter="Hex:0000000000"
+
+[Pivot/PivotLST_RCVD_TIME: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=358
+Filter="Hex:0000000000"
+
+[Pivot/PivotLST_SOLD_DATETIME: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=359
 Filter="Hex:0000000000"
 
 [Pivot/PivotLST_SOLD_DATE: TcxDBPivotGridField]
@@ -2275,7 +2785,17 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=219
+AreaIndex=236
+Filter="Hex:0000000000"
+
+[Pivot/PivotLST_SOLD_TIME: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=360
 Filter="Hex:0000000000"
 
 [Pivot/PivotMARKED_DATE: TcxDBPivotGridField]
@@ -2285,7 +2805,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=220
+AreaIndex=237
 Filter="Hex:0000000000"
 
 [Pivot/PivotDISCONT_DATE: TcxDBPivotGridField]
@@ -2295,7 +2815,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=221
+AreaIndex=238
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_CREATED_DATE: TcxDBPivotGridField]
@@ -2305,7 +2825,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=222
+AreaIndex=239
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_MODIFIED_DATE: TcxDBPivotGridField]
@@ -2315,7 +2835,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=223
+AreaIndex=240
 Filter="Hex:0000000000"
 
 [Pivot/PivotTAX_CODE: TcxDBPivotGridField]
@@ -2325,7 +2845,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=224
+AreaIndex=241
 Filter="Hex:0000000000"
 
 [Pivot/PivotCOMM_CODE: TcxDBPivotGridField]
@@ -2335,7 +2855,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=225
+AreaIndex=242
 Filter="Hex:0000000000"
 
 [Pivot/PivotSCHED_NO: TcxDBPivotGridField]
@@ -2345,7 +2865,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=226
+AreaIndex=243
 Filter="Hex:0000000000"
 
 [Pivot/PivotFST_PRICE: TcxDBPivotGridField]
@@ -2355,7 +2875,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=227
+AreaIndex=244
 Filter="Hex:0000000000"
 
 [Pivot/PivotMARKDOWN_PRICE: TcxDBPivotGridField]
@@ -2365,7 +2885,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=228
+AreaIndex=245
 Filter="Hex:0000000000"
 
 [Pivot/PivotQTY_PER_CASE: TcxDBPivotGridField]
@@ -2375,7 +2895,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=229
+AreaIndex=246
 Filter="Hex:0000000000"
 
 [Pivot/PivotLST_RCVD_COST: TcxDBPivotGridField]
@@ -2385,7 +2905,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=230
+AreaIndex=247
 Filter="Hex:0000000000"
 
 [Pivot/PivotFLAG: TcxDBPivotGridField]
@@ -2395,7 +2915,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=231
+AreaIndex=248
 Filter="Hex:0000000000"
 
 [Pivot/PivotEXT_FLAG: TcxDBPivotGridField]
@@ -2405,7 +2925,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=232
+AreaIndex=249
 Filter="Hex:0000000000"
 
 [Pivot/PivotEDI_FLAG: TcxDBPivotGridField]
@@ -2415,7 +2935,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=233
+AreaIndex=250
 Filter="Hex:0000000000"
 
 [Pivot/PivotKIT_TYPE: TcxDBPivotGridField]
@@ -2425,27 +2945,27 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=234
+AreaIndex=251
 Filter="Hex:0000000000"
 
-[Pivot/PivotMAX_DISC_PERC1: TcxDBPivotGridField]
+[Pivot/PivotINVN_MAX_DISC_PC1: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=235
+AreaIndex=361
 Filter="Hex:0000000000"
 
-[Pivot/PivotMAX_DISC_PERC2: TcxDBPivotGridField]
+[Pivot/PivotINVN_MAX_DISC_PC2: TcxDBPivotGridField]
 =
 SortOrder="soNone"
 GroupExpanded="True"
-Visible="False"
+Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=236
+AreaIndex=362
 Filter="Hex:0000000000"
 
 [Pivot/PivotMIN_ORD_QTY: TcxDBPivotGridField]
@@ -2455,7 +2975,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=237
+AreaIndex=252
 Filter="Hex:0000000000"
 
 [Pivot/PivotVEND_LEAD_TIME: TcxDBPivotGridField]
@@ -2465,7 +2985,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=238
+AreaIndex=253
 Filter="Hex:0000000000"
 
 [Pivot/PivotVEND_LIST_COST: TcxDBPivotGridField]
@@ -2475,7 +2995,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=239
+AreaIndex=255
 Filter="Hex:0000000000"
 
 [Pivot/PivotTRADE_DISC_PERC: TcxDBPivotGridField]
@@ -2485,7 +3005,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=240
+AreaIndex=256
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_UDF1_DATE: TcxDBPivotGridField]
@@ -2495,7 +3015,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=241
+AreaIndex=258
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_UDF2_VALUE: TcxDBPivotGridField]
@@ -2505,7 +3025,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=242
+AreaIndex=259
 Filter="Hex:0000000000"
 
 [Pivot/PivotUNORDERABLE: TcxDBPivotGridField]
@@ -2515,7 +3035,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=243
+AreaIndex=261
 Filter="Hex:0000000000"
 
 [Pivot/PivotPRINT_TAG: TcxDBPivotGridField]
@@ -2525,7 +3045,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=244
+AreaIndex=262
 Filter="Hex:0000000000"
 
 [Pivot/PivotMARK_FOR_DEL: TcxDBPivotGridField]
@@ -2535,7 +3055,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=245
+AreaIndex=264
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_CMS: TcxDBPivotGridField]
@@ -2545,7 +3065,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=246
+AreaIndex=265
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_ACTIVE: TcxDBPivotGridField]
@@ -2555,7 +3075,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=247
+AreaIndex=267
 Filter="Hex:0000000000"
 
 [Pivot/PivotITEM_NO: TcxDBPivotGridField]
@@ -2565,7 +3085,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=248
+AreaIndex=268
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_CMS_POST_DATE: TcxDBPivotGridField]
@@ -2575,7 +3095,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=249
+AreaIndex=270
 Filter="Hex:0000000000"
 
 [Pivot/PivotECI_FLAG: TcxDBPivotGridField]
@@ -2585,7 +3105,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=250
+AreaIndex=271
 Filter="Hex:0000000000"
 
 [Pivot/PivotREGIONAL: TcxDBPivotGridField]
@@ -2595,7 +3115,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=251
+AreaIndex=273
 Filter="Hex:0000000000"
 
 [Pivot/PivotTAG_ID: TcxDBPivotGridField]
@@ -2605,7 +3125,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=252
+AreaIndex=274
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_CREATEDBY_ID: TcxDBPivotGridField]
@@ -2615,7 +3135,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=253
+AreaIndex=276
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_MODIFIEDBY_ID: TcxDBPivotGridField]
@@ -2625,7 +3145,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=254
+AreaIndex=277
 Filter="Hex:0000000000"
 
 [Pivot/PivotGIFT_FLAG: TcxDBPivotGridField]
@@ -2635,7 +3155,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=255
+AreaIndex=279
 Filter="Hex:0000000000"
 
 [Pivot/PivotITEM_STATE: TcxDBPivotGridField]
@@ -2645,7 +3165,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=256
+AreaIndex=280
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_ORDERABLE_DATE: TcxDBPivotGridField]
@@ -2655,7 +3175,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=257
+AreaIndex=282
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_SELLABLE_DATE: TcxDBPivotGridField]
@@ -2665,7 +3185,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=258
+AreaIndex=283
 Filter="Hex:0000000000"
 
 [Pivot/PivotRANGE_ID: TcxDBPivotGridField]
@@ -2675,7 +3195,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=259
+AreaIndex=284
 Filter="Hex:0000000000"
 
 [Pivot/PivotKEYITEM_GROUP_ID: TcxDBPivotGridField]
@@ -2685,7 +3205,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=260
+AreaIndex=285
 Filter="Hex:0000000000"
 
 [Pivot/PivotLONG_DESCRIPTION: TcxDBPivotGridField]
@@ -2695,7 +3215,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=261
+AreaIndex=286
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIP_WEIGHT1: TcxDBPivotGridField]
@@ -2705,7 +3225,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=262
+AreaIndex=287
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIP_WEIGHT2: TcxDBPivotGridField]
@@ -2715,7 +3235,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=263
+AreaIndex=288
 Filter="Hex:0000000000"
 
 [Pivot/PivotOVERSIZED_ITEM: TcxDBPivotGridField]
@@ -2725,7 +3245,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=264
+AreaIndex=289
 Filter="Hex:0000000000"
 
 [Pivot/PivotSHIP_METHOD: TcxDBPivotGridField]
@@ -2735,7 +3255,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=265
+AreaIndex=290
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT1: TcxDBPivotGridField]
@@ -2745,7 +3265,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=266
+AreaIndex=291
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT2: TcxDBPivotGridField]
@@ -2755,7 +3275,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=267
+AreaIndex=292
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT3: TcxDBPivotGridField]
@@ -2765,7 +3285,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=268
+AreaIndex=293
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT4: TcxDBPivotGridField]
@@ -2775,7 +3295,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=269
+AreaIndex=294
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT5: TcxDBPivotGridField]
@@ -2785,7 +3305,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=270
+AreaIndex=295
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT6: TcxDBPivotGridField]
@@ -2795,7 +3315,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=271
+AreaIndex=297
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT7: TcxDBPivotGridField]
@@ -2805,7 +3325,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=272
+AreaIndex=298
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT8: TcxDBPivotGridField]
@@ -2815,7 +3335,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=273
+AreaIndex=300
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT9: TcxDBPivotGridField]
@@ -2825,7 +3345,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=274
+AreaIndex=301
 Filter="Hex:0000000000"
 
 [Pivot/PivotTEXT10: TcxDBPivotGridField]
@@ -2835,7 +3355,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=275
+AreaIndex=303
 Filter="Hex:0000000000"
 
 [Pivot/PivotFEATURED_FLAG: TcxDBPivotGridField]
@@ -2845,7 +3365,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=276
+AreaIndex=304
 Filter="Hex:0000000000"
 
 [Pivot/PivotNON_RETURN_FLAG: TcxDBPivotGridField]
@@ -2855,7 +3375,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=277
+AreaIndex=306
 Filter="Hex:0000000000"
 
 [Pivot/PivotUPC: TcxDBPivotGridField]
@@ -2865,7 +3385,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=278
+AreaIndex=307
 Filter="Hex:0000000000"
 
 [Pivot/PivotVEND_NAME: TcxDBPivotGridField]
@@ -2875,7 +3395,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=279
+AreaIndex=309
 Filter="Hex:0000000000"
 
 [Pivot/PivotD_NAME: TcxDBPivotGridField]
@@ -2885,7 +3405,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=280
+AreaIndex=310
 Filter="Hex:0000000000"
 
 [Pivot/PivotC_NAME: TcxDBPivotGridField]
@@ -2895,7 +3415,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=281
+AreaIndex=312
 Filter="Hex:0000000000"
 
 [Pivot/PivotS_NAME: TcxDBPivotGridField]
@@ -2905,7 +3425,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=282
+AreaIndex=313
 Filter="Hex:0000000000"
 
 [Pivot/PivotD_LONG_NAME: TcxDBPivotGridField]
@@ -2915,7 +3435,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=283
+AreaIndex=315
 Filter="Hex:0000000000"
 
 [Pivot/PivotC_LONG_NAME: TcxDBPivotGridField]
@@ -2925,7 +3445,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=284
+AreaIndex=316
 Filter="Hex:0000000000"
 
 [Pivot/PivotS_LONG_NAME: TcxDBPivotGridField]
@@ -2935,7 +3455,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=285
+AreaIndex=318
 Filter="Hex:0000000000"
 
 [Pivot/PivotDEPT: TcxDBPivotGridField]
@@ -2945,7 +3465,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=286
+AreaIndex=319
 Filter="Hex:0000000000"
 
 [Pivot/PivotCLASS: TcxDBPivotGridField]
@@ -2955,7 +3475,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=287
+AreaIndex=321
 Filter="Hex:0000000000"
 
 [Pivot/PivotSUB_CLASS: TcxDBPivotGridField]
@@ -2965,7 +3485,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=288
+AreaIndex=322
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_STORE_NO: TcxDBPivotGridField]
@@ -2975,7 +3495,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=289
+AreaIndex=324
 Filter="Hex:0000000000"
 
 [Pivot/PivotINVN_ONHAND_QTY: TcxDBPivotGridField]
@@ -2985,7 +3505,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=290
+AreaIndex=325
 Filter="Hex:0000000000"
 
 [Pivot/PivotMAX_QTY: TcxDBPivotGridField]
@@ -2995,7 +3515,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=291
+AreaIndex=327
 Filter="Hex:0000000000"
 
 [Pivot/PivotMIN_QTY: TcxDBPivotGridField]
@@ -3005,7 +3525,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=292
+AreaIndex=328
 Filter="Hex:0000000000"
 
 [Pivot/PivotSRO_SOLD_QTY: TcxDBPivotGridField]
@@ -3015,7 +3535,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=293
+AreaIndex=330
 Filter="Hex:0000000000"
 
 [Pivot/PivotSRO_RCVD_QTY: TcxDBPivotGridField]
@@ -3025,7 +3545,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=294
+AreaIndex=331
 Filter="Hex:0000000000"
 
 [Pivot/PivotSRO_ONORDER_QTY: TcxDBPivotGridField]
@@ -3035,7 +3555,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=295
+AreaIndex=333
 Filter="Hex:0000000000"
 
 [Pivot/PivotSRO_TRANSFER_IN_QTY: TcxDBPivotGridField]
@@ -3045,7 +3565,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=296
+AreaIndex=334
 Filter="Hex:0000000000"
 
 [Pivot/PivotSRO_TRANSFER_OUT_QTY: TcxDBPivotGridField]
@@ -3055,7 +3575,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=297
+AreaIndex=336
 Filter="Hex:0000000000"
 
 [Pivot/PivotMISC1: TcxDBPivotGridField]
@@ -3065,7 +3585,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=298
+AreaIndex=337
 Filter="Hex:0000000000"
 
 [Pivot/PivotMISC2: TcxDBPivotGridField]
@@ -3075,7 +3595,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=299
+AreaIndex=339
 Filter="Hex:0000000000"
 
 [Pivot/PivotMISC3: TcxDBPivotGridField]
@@ -3085,7 +3605,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=300
+AreaIndex=340
 Filter="Hex:0000000000"
 
 [Pivot/PivotMISC4: TcxDBPivotGridField]
@@ -3095,7 +3615,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=301
+AreaIndex=342
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX1: TcxDBPivotGridField]
@@ -3105,7 +3625,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=302
+AreaIndex=343
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX2: TcxDBPivotGridField]
@@ -3115,7 +3635,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=303
+AreaIndex=345
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX3: TcxDBPivotGridField]
@@ -3125,7 +3645,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=304
+AreaIndex=346
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX4: TcxDBPivotGridField]
@@ -3135,7 +3655,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=305
+AreaIndex=348
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX5: TcxDBPivotGridField]
@@ -3145,7 +3665,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=306
+AreaIndex=349
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX6: TcxDBPivotGridField]
@@ -3155,7 +3675,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=307
+AreaIndex=351
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX7: TcxDBPivotGridField]
@@ -3165,7 +3685,7 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=308
+AreaIndex=352
 Filter="Hex:0000000000"
 
 [Pivot/PivotAUX8: TcxDBPivotGridField]
@@ -3175,6 +3695,66 @@ GroupExpanded="True"
 Visible="False"
 Width=0
 Area="faFilter"
-AreaIndex=309
+AreaIndex=354
+Filter="Hex:0000000000"
+
+[Pivot/PivotLINE_COMM_AMT: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=363
+Filter="Hex:0000000000"
+
+[Pivot/PivotLINE_COMM_AMT2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=364
+Filter="Hex:0000000000"
+
+[Pivot/PivotLINE_COMM_AMT3: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=365
+Filter="Hex:0000000000"
+
+[Pivot/PivotLINE_COMM_AMT4: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=366
+Filter="Hex:0000000000"
+
+[Pivot/PivotLINE_COMM_AMT5: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=367
+Filter="Hex:0000000000"
+
+[Pivot/PivotTOTAL_COMM_SPIF: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=368
 Filter="Hex:0000000000"
 

@@ -76,7 +76,11 @@ type
     cxGrid2DBTableView1Time: TcxGridDBColumn;
     cxGrid2DBTableView1Prefilter_Prefix: TcxGridDBColumn;
     cxGrid2DBTableView1LastModified: TcxGridDBColumn;
+    cxbUpdateQVersion: TcxButton;
+    cxbUpdateAVersion: TcxButton;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
+    procedure ABSTable1BeforePost(DataSet: TDataSet);
+    procedure ABSTable2BeforePost(DataSet: TDataSet);
   private
     { Private declarations }
   public
@@ -89,6 +93,18 @@ var
 implementation
 
 {$R *.dfm}
+
+procedure TForm2.ABSTable1BeforePost(DataSet: TDataSet);
+begin
+  absTable1.FieldByName('LastModified').asDateTime := now;
+end;
+
+procedure TForm2.ABSTable2BeforePost(DataSet: TDataSet);
+begin
+   absTable2.FieldByName('LastModified').asDateTime := Date;
+
+   //showmessage(absTable2.FieldByName('LastModified').asString);
+end;
 
 procedure TForm2.cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
 begin

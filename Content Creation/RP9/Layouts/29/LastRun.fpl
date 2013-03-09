@@ -20,7 +20,7 @@ Filter="Hex:0000000000"
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
-Width=0
+Width=86
 Area="faColumn"
 AreaIndex=0
 Filter="Hex:0000000000"
@@ -291,8 +291,8 @@ SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
 Width=0
-Area="faData"
-AreaIndex=0
+Area="faFilter"
+AreaIndex=26
 Filter="Hex:0000000000"
 
 [Pivot/PivotD_NAME: TcxDBPivotGridField]
@@ -302,7 +302,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=26
+AreaIndex=69
 Filter="Hex:0000000000"
 
 [Pivot/PivotC_NAME: TcxDBPivotGridField]
@@ -412,7 +412,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=37
+AreaIndex=40
 Filter="Hex:0000000000"
 
 [Pivot/PivotEXTVENDLISTCOST: TcxDBPivotGridField]
@@ -422,7 +422,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=39
+AreaIndex=42
 Filter="Hex:0000000000"
 
 [Pivot/PivotUDF1_DATE: TcxDBPivotGridField]
@@ -432,7 +432,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=38
+AreaIndex=37
 Filter="Hex:0000000000"
 
 [Pivot/PivotUDF2_VALUE: TcxDBPivotGridField]
@@ -442,7 +442,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=40
+AreaIndex=38
 Filter="Hex:0000000000"
 
 [Pivot/PivotFST_RCVD_DATE: TcxDBPivotGridField]
@@ -452,7 +452,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=41
+AreaIndex=39
 Filter="Hex:0000000000"
 
 [Pivot/PivotLST_RCVD_DATE: TcxDBPivotGridField]
@@ -462,7 +462,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=42
+AreaIndex=41
 Filter="Hex:0000000000"
 
 [Pivot/PivotCREATED_DATE: TcxDBPivotGridField]
@@ -692,7 +692,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=65
+AreaIndex=67
 Filter="Hex:0000000000"
 
 [Pivot/PivotCURRENT_ONHAND_VALUE: TcxDBPivotGridField]
@@ -702,7 +702,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=66
+AreaIndex=65
 Filter="Hex:0000000000"
 
 [Pivot/PivotITEM_SID_1: TcxDBPivotGridField]
@@ -712,7 +712,7 @@ GroupExpanded="True"
 Visible="True"
 Width=0
 Area="faFilter"
-AreaIndex=67
+AreaIndex=66
 Filter="Hex:0000000000"
 
 [Pivot/PivotONHAND: TcxDBPivotGridField]
@@ -720,9 +720,9 @@ Filter="Hex:0000000000"
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
-Width=0
-Area="faFilter"
-AreaIndex=68
+Width=59
+Area="faData"
+AreaIndex=0
 Filter="Hex:0000000000"
 
 [Pivot/PivotAVG_ONHAND: TcxDBPivotGridField]
@@ -730,9 +730,9 @@ Filter="Hex:0000000000"
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
-Width=0
+Width=76
 Area="faFilter"
-AreaIndex=69
+AreaIndex=68
 Filter="Hex:0000000000"
 
 [Pivot/PivotEXT_VALUE: TcxDBPivotGridField]
@@ -740,8 +740,8 @@ Filter="Hex:0000000000"
 SortOrder="soNone"
 GroupExpanded="True"
 Visible="True"
-Width=0
-Area="faFilter"
-AreaIndex=70
+Width=68
+Area="faData"
+AreaIndex=1
 Filter="Hex:0000000000"
 

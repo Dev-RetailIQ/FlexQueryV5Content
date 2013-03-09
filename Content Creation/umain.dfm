@@ -57,6 +57,9 @@ object Form2: TForm2
     Align = alClient
     PanelStyle.Active = True
     TabOrder = 4
+    DesignSize = (
+      517
+      627)
     Height = 627
     Width = 517
     object cxGrid1: TcxGrid
@@ -269,6 +272,24 @@ object Form2: TForm2
       AlignSplitter = salTop
       Control = cxGrid1
     end
+    object cxbUpdateQVersion: TcxButton
+      Left = 368
+      Top = 359
+      Width = 121
+      Height = 25
+      Anchors = [akTop, akRight]
+      Caption = 'Update Query Version'
+      TabOrder = 4
+    end
+    object cxbUpdateAVersion: TcxButton
+      Left = 368
+      Top = 47
+      Width = 123
+      Height = 25
+      Anchors = [akTop, akRight]
+      Caption = 'Update Alias Version'
+      TabOrder = 5
+    end
   end
   object ABSDatabase1: TABSDatabase
     Connected = True
@@ -290,6 +311,7 @@ object Form2: TForm2
     InMemory = False
     ReadOnly = False
     Active = True
+    BeforePost = ABSTable1BeforePost
     TableName = 'AliasQueries'
     Exclusive = False
     Left = 400
@@ -301,6 +323,7 @@ object Form2: TForm2
     InMemory = False
     ReadOnly = False
     Active = True
+    BeforePost = ABSTable2BeforePost
     TableName = 'QueryRegister'
     Exclusive = False
     Left = 664
