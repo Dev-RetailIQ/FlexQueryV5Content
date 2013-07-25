@@ -1,0 +1,25 @@
+0
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"DESCRIPTION",giDefault,10,stSum,svNone,0
+"VEND_NAME",giDefault,10,stSum,svNone,0
+"TYPE",giDefault,10,stCount,svNone,0
+"TOTAL_QTY",giDefault,10,stSum,svNone,0
+"S0_QTY",giDefault,10,stSum,svNone,0
+"S1_QTY",giDefault,10,stSum,svNone,0
+"S2_QTY",giDefault,10,stSum,svNone,0
+"S3_QTY",giDefault,10,stSum,svNone,0
+"S4_QTY",giDefault,10,stSum,svNone,0
+"S5_QTY",giDefault,10,stSum,svNone,0
+"EXT COST",giDefault,10,stSum,svNone,0
+"EXTPRICE",giDefault,10,stSum,svNone,0
+"MARGIN_PC",giDefault,10,stSum,svNone,0
