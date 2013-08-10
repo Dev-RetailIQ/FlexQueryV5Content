@@ -1,0 +1,552 @@
+[Pivot: TcxDBPivotGrid]
+=
+
+[Pivot/Pivotslipsuid: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=0
+
+[Pivot/Pivotfrefdocsid: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=1
+
+[Pivot/Pivotfrefdocnum: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=2
+
+[Pivot/Pivotref_doc_type: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=3
+
+[Pivot/Pivotfdocsid: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=4
+
+[Pivot/Pivotfslipfromstore: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=5
+
+[Pivot/Pivotfsliptostore: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=6
+
+[Pivot/Pivotfslipconfirmation: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=7
+
+[Pivot/Pivotfslipcarrier: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=8
+
+[Pivot/Pivotfslipeta: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=9
+
+[Pivot/Pivotfsliptonum: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=10
+
+[Pivot/Pivotfslipnum: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=11
+
+[Pivot/Pivotfslipcarrier_1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=12
+
+[Pivot/Pivotfslipeta_1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=13
+
+[Pivot/Pivotfstore: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=14
+
+[Pivot/Pivotfstoreheading1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=15
+
+[Pivot/Pivotfsliptype: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=16
+
+[Pivot/Pivotslips_type: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=17
+
+[Pivot/Pivotfslipcomm1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=18
+
+[Pivot/Pivotfslipcomm2: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=19
+
+[Pivot/Pivotfslipcomm3: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=20
+
+[Pivot/Pivotfslipcomm4: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=21
+
+[Pivot/Pivotfslipcomm5: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=22
+
+[Pivot/Pivotfslipcomm6: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=23
+
+[Pivot/Pivotfslipcomm7: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=24
+
+[Pivot/Pivotfslipcomm8: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=25
+
+[Pivot/Pivotfslipcomm9: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=26
+
+[Pivot/Pivotfslipcomm10: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=27
+
+[Pivot/Pivotfslipstatus: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=28
+
+[Pivot/Pivotslip_status: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faColumn"
+AreaIndex=0
+
+[Pivot/Pivotfslipnum_1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=29
+
+[Pivot/Pivotfoutslipnum: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=30
+
+[Pivot/Pivotfmarked: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=31
+
+[Pivot/Pivotfsliptonum_1: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=32
+
+[Pivot/Pivotfmovnoteshipnum: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=33
+
+[Pivot/Pivotfslippackagenum: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=34
+
+[Pivot/Pivotfdataorigin: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=35
+
+[Pivot/Pivotfslipprice: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=36
+
+[Pivot/Pivotfslipcost: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=37
+
+[Pivot/Pivotfclerk: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=38
+
+[Pivot/Pivotfdocdate: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=39
+
+[Pivot/Pivotfdoctime: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=40
+
+[Pivot/Pivotfdocpostdate: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=41
+
+[Pivot/PivotYear: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=42
+
+[Pivot/PivotMnth: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=43
+
+[Pivot/PivotMonth: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=44
+
+[Pivot/PivotWeek: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=45
+
+[Pivot/PivotWeekday: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=46
+
+[Pivot/PivotDay: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=47
+
+[Pivot/Pivotfstation: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=48
+
+[Pivot/Pivotfworkstation: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=49
+
+[Pivot/Pivotfsliptargetupdated: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=50
+
+[Pivot/Pivotfslipfreight: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=51
+
+[Pivot/Pivotfgl: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=52
+
+[Pivot/Pivotftransmitted: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=53
+
+[Pivot/Pivotfaudited: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=54
+
+[Pivot/Pivotfdefsubloc: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=55
+
+[Pivot/Pivotdoc_total_qty: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=56
+
+[Pivot/Pivottotal_qty: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faData"
+AreaIndex=0
+
+[Pivot/Pivotdoc_no_items: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=0
+Area="faFilter"
+AreaIndex=57
+
+[Pivot/Pivotno_items: TcxDBPivotGridField]
+=
+SortOrder="soNone"
+GroupExpanded="True"
+Visible="True"
+Width=73
+Area="faData"
+AreaIndex=1
+

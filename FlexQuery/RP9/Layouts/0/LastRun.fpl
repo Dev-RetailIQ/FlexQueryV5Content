@@ -1,0 +1,10 @@
+﻿[Main]
+Version=2
+
+[Pivot: TcxDBPivotGrid]
+=
+Prefilter="Hex:FEFFFFFF0000000000"
+PrefilterActive="False"
+SummaryType="202"
+SummaryVariation="102"
+

@@ -1,0 +1,19 @@
+0
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"Avg OH",giDefault,10,stAverage,svNone,0
+"Qty Sold",giDefault,10,stSum,svNone,0
+"Stock Turn (Qty)",giDefault,10,stAverage,svNone,0
+"GMROI",giDefault,10,stAverage,svNone,0
+"SUB NAME",giDefault,10,stSum,svNone,0
+"VENDOR CODE",giDefault,10,stCount,svNone,0

@@ -1,0 +1,48 @@
+﻿[Main]
+Version=2
+
+[fmQueryShow.viewTable: TcxGridDBTableView]
+=
+Footer="True"
+GroupByBox="True"
+GroupFooters=2
+NewItemRow="False"
+FilterActive="True"
+Filter="Hex:FEFFFFFF0000000000"
+Version=1
+
+[fmQueryShow.viewTable/viewTableAPP_NAME: TcxGridDBColumn]
+=
+GroupIndex=0
+Width=184
+AlignmentHorz=0
+Index=0
+Visible="False"
+SortOrder="soAscending"
+SortIndex=0
+WasVisibleBeforeGrouping="True"
+
+[fmQueryShow.viewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
+=
+Column=""
+Format="COUNT=,0"
+Kind="skCount"
+Position="spFooter"
+Tag=0
+FieldName=""
+DisplayText=""
+Sorted="False"
+VisibleForCustomization="True"
+
+[fmQueryShow.viewTable/DefaultGroupSummaryItem0: TcxGridDBTableSummaryItem]
+=
+Column=""
+Format="COUNT=,0"
+Kind="skCount"
+Position="spFooter"
+Tag=0
+FieldName=""
+DisplayText=""
+Sorted="False"
+VisibleForCustomization="True"
+

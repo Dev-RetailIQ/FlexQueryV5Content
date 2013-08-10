@@ -1,0 +1,36 @@
+1
+2
+1
+1
+1
+1
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"LINE_QTY",giDefault,10,stSum,svNone,0
+"LINE_EXT_COST",giDefault,10,stSum,svNone,0
+"LINE_EXT_PRICE",giDefault,10,stSum,svNone,0
+"Desc",giDefault,10,stSum,svNone,0
+"Desc2",giDefault,10,stSum,svNone,0
+"Desc3",giDefault,10,stSum,svNone,0
+"Desc4",giDefault,10,stSum,svNone,0
+"ATTR",giDefault,10,stSum,svNone,0
+"SIZE",giDefault,10,stSum,svNone,0
+"D",giDefault,10,stSum,svNone,0
+"C",giDefault,10,stSum,svNone,0
+"S",giDefault,10,stSum,svNone,0
+"INVN Qty",giDefault,10,stSum,svNone,0
+"AUX1",giDefault,10,stSum,svNone,0
+"AUX2",giDefault,10,stSum,svNone,0
+"AUX3",giDefault,10,stSum,svNone,0
+"INVN_EXT_C$",giDefault,10,stSum,svNone,0
+"STD Qty",giDefault,10,stSum,svNone,0
+"STD EXT C$",giDefault,10,stSum,svNone,0
+"STD AVG C$",giDefault,10,stSum,svNone,0
+"STD_AVG_OP$",giDefault,10,stSum,svNone,0
+"STD Ext P$",giDefault,10,stSum,svNone,0
+"EXT_PL1",giDefault,10,stSum,svNone,0

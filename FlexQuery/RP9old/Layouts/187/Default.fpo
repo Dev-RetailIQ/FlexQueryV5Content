@@ -1,0 +1,28 @@
+1
+2
+1
+1
+1
+1
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"DCS",giDefault,10,stSum,svNone,0
+"DEPT NAME",giDefault,10,stSum,svNone,0
+"CLASS NAME",giDefault,10,stSum,svNone,0
+"SUBCLASS NAME",giDefault,10,stSum,svNone,0
+"EXT COST",giDefault,10,stSum,svNone,0
+"NET_SOLD_EXT_COST",giDefault,10,stSum,svNone,0
+"NET_VOUCHER_EXT_COST",giDefault,10,stSum,svNone,0
+"VOUCHER_INCOMING_EXT_COST",giDefault,10,stSum,svNone,0
+"VOUCHER_RETURNING_EXT_COST",giDefault,10,stSum,svNone,0
+"NET_SOLD_EXT_PRICE",giDefault,10,stSum,svNone,0
+"THREEMTH_POEXT_ORDCOST_OVERDUE",giDefault,10,stSum,svNone,0
+"CurrMnth_Ext_OrdCost",giDefault,10,stSum,svNone,0
+"1mnth_Ext_OrdCost",giDefault,10,stSum,svNone,0
+"2mnth_Ext_OrdCost",giDefault,10,stSum,svNone,0
+"3mnth_Ext_OrdCost",giDefault,10,stSum,svNone,0
