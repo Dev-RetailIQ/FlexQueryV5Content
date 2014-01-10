@@ -1,0 +1,17 @@
+0
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"LINE_ORD_QTY",giDefault,10,stSum,svNone,0
+"LINE_SENT_QTY",giDefault,10,stSum,svNone,0
+"LINE_DUE_QTY",giDefault,10,stSum,svNone,0
+"LINE_EXT_DUE_PRICE",giDefault,10,stSum,svNone,0
+"ITEM_DESC1",giDefault,10,stSum,svNone,0
