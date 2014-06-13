@@ -1,9 +1,9 @@
-object Form2: TForm2
+object frmMain: TfrmMain
   Left = 0
   Top = 0
   Caption = 'FlexQuery Content Creation Assistant'
-  ClientHeight = 627
-  ClientWidth = 1133
+  ClientHeight = 661
+  ClientWidth = 1128
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -22,50 +22,50 @@ object Form2: TForm2
     DataBinding.DataSource = DataSource1
     Properties.ScrollBars = ssBoth
     TabOrder = 0
-    Height = 627
-    Width = 300
+    Height = 661
+    Width = 265
   end
   object cxDBMemo2: TcxDBMemo
-    Left = 833
+    Left = 828
     Top = 0
     Align = alRight
     DataBinding.DataField = 'SQL'
-    DataBinding.DataSource = DataSource2
+    DataBinding.DataSource = dsSourceQueries
     Properties.ScrollBars = ssBoth
     TabOrder = 1
-    Height = 627
+    Height = 661
     Width = 300
   end
   object cxSplitter1: TcxSplitter
-    Left = 300
+    Left = 265
     Top = 0
     Width = 8
-    Height = 627
+    Height = 661
     Control = cxDBMemo1
   end
   object cxSplitter2: TcxSplitter
-    Left = 825
+    Left = 820
     Top = 0
     Width = 8
-    Height = 627
+    Height = 661
     AlignSplitter = salRight
     Control = cxDBMemo2
   end
   object cxGroupBox1: TcxGroupBox
-    Left = 308
+    Left = 273
     Top = 0
     Align = alClient
     PanelStyle.Active = True
     TabOrder = 4
     DesignSize = (
-      517
-      627)
-    Height = 627
-    Width = 517
+      547
+      661)
+    Height = 661
+    Width = 547
     object cxGrid1: TcxGrid
       Left = 2
       Top = 41
-      Width = 513
+      Width = 543
       Height = 304
       Align = alTop
       TabOrder = 0
@@ -121,15 +121,16 @@ object Form2: TForm2
     end
     object cxGrid2: TcxGrid
       Left = 2
-      Top = 353
-      Width = 513
-      Height = 272
+      Top = 385
+      Width = 543
+      Height = 274
       Align = alClient
       TabOrder = 1
       object cxGrid2DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
         Navigator.Visible = True
-        DataController.DataSource = DataSource2
+        OnFocusedRecordChanged = cxGrid2DBTableView1FocusedRecordChanged
+        DataController.DataSource = dsSourceQueries
         DataController.Summary.DefaultGroupSummaryItems = <
           item
             Kind = skCount
@@ -150,7 +151,7 @@ object Form2: TForm2
         end
         object cxGrid2DBTableView1SID: TcxGridDBColumn
           DataBinding.FieldName = 'SID'
-          Width = 79
+          Width = 39
         end
         object cxGrid2DBTableView1LastModified: TcxGridDBColumn
           DataBinding.FieldName = 'LastModified'
@@ -182,11 +183,17 @@ object Form2: TForm2
           SortIndex = 0
           SortOrder = soAscending
         end
+        object cxGrid2DBTableView1HighCapacity: TcxGridDBColumn
+          DataBinding.FieldName = 'HighCapacity'
+        end
+        object cxGrid2DBTableView1KeyFields: TcxGridDBColumn
+          DataBinding.FieldName = 'KeyFields'
+        end
         object cxGrid2DBTableView1DateRange: TcxGridDBColumn
-          DataBinding.FieldName = 'DateRange?'
+          DataBinding.FieldName = 'UsesDateRange'
         end
         object cxGrid2DBTableView1EndDate1: TcxGridDBColumn
-          DataBinding.FieldName = 'EndDate?'
+          DataBinding.FieldName = 'UsesEndDate'
         end
         object cxGrid2DBTableView1Active: TcxGridDBColumn
           DataBinding.FieldName = 'Active'
@@ -227,6 +234,24 @@ object Form2: TForm2
         object cxGrid2DBTableView1Prefilter_Prefix: TcxGridDBColumn
           DataBinding.FieldName = 'Prefilter_Prefix'
         end
+        object cxGrid2DBTableView1DynamicDate: TcxGridDBColumn
+          DataBinding.FieldName = 'DynamicDate'
+        end
+        object cxGrid2DBTableView1X: TcxGridDBColumn
+          DataBinding.FieldName = 'X'
+        end
+        object cxGrid2DBTableView1Y: TcxGridDBColumn
+          DataBinding.FieldName = 'Y'
+        end
+        object cxGrid2DBTableView1DMAType: TcxGridDBColumn
+          DataBinding.FieldName = 'DMAType'
+        end
+        object cxGrid2DBTableView1Info: TcxGridDBColumn
+          DataBinding.FieldName = 'Info'
+        end
+        object cxGrid2DBTableView1Source_UID: TcxGridDBColumn
+          DataBinding.FieldName = 'Source_UID'
+        end
       end
       object cxGrid2Level1: TcxGridLevel
         GridView = cxGrid2DBTableView1
@@ -239,10 +264,10 @@ object Form2: TForm2
       Style.Edges = [bBottom]
       TabOrder = 2
       DesignSize = (
-        513
+        543
         39)
       Height = 39
-      Width = 513
+      Width = 543
       object cxButton1: TcxButton
         Left = 7
         Top = 4
@@ -252,7 +277,7 @@ object Form2: TForm2
         TabOrder = 0
       end
       object cxShellComboBox1: TcxShellComboBox
-        Left = 172
+        Left = 202
         Top = 7
         Anchors = [akTop, akRight]
         Properties.FileMask = '*.abs'
@@ -267,33 +292,166 @@ object Form2: TForm2
     object cxSplitter3: TcxSplitter
       Left = 2
       Top = 345
-      Width = 513
+      Width = 543
       Height = 8
       AlignSplitter = salTop
       Control = cxGrid1
     end
-    object cxbUpdateQVersion: TcxButton
-      Left = 368
-      Top = 359
-      Width = 121
-      Height = 25
-      Anchors = [akTop, akRight]
-      Caption = 'Update Query Version'
-      TabOrder = 4
-    end
     object cxbUpdateAVersion: TcxButton
-      Left = 368
+      Left = 398
       Top = 47
       Width = 123
       Height = 25
       Anchors = [akTop, akRight]
       Caption = 'Update Alias Version'
+      TabOrder = 4
+    end
+    object cxGroupBox3: TcxGroupBox
+      Left = 2
+      Top = 353
+      Align = alTop
+      PanelStyle.Active = True
+      Style.BorderStyle = ebsNone
       TabOrder = 5
+      DesignSize = (
+        543
+        32)
+      Height = 32
+      Width = 543
+      object cxlcbAreas: TcxLookupComboBox
+        Left = 177
+        Top = 6
+        Anchors = [akTop, akRight]
+        ParentFont = False
+        Properties.DropDownAutoSize = True
+        Properties.DropDownListStyle = lsFixedList
+        Properties.KeyFieldNames = 'Area_Name'
+        Properties.ListColumns = <
+          item
+            FieldName = 'Area_Name'
+          end>
+        Properties.ListOptions.SyncMode = True
+        Properties.ListSource = dsAreas
+        Style.Font.Charset = DEFAULT_CHARSET
+        Style.Font.Color = clWindowText
+        Style.Font.Height = -11
+        Style.Font.Name = 'MS Sans Serif'
+        Style.Font.Style = []
+        Style.IsFontAssigned = True
+        TabOrder = 0
+        Width = 158
+      end
+      object cxbUpdateQVersion: TcxButton
+        Left = 386
+        Top = 1
+        Width = 112
+        Height = 25
+        Anchors = [akTop, akRight]
+        Caption = 'Update Query Version'
+        TabOrder = 1
+      end
+      object cxbDelete: TcxButton
+        Left = 359
+        Top = 6
+        Width = 21
+        Height = 21
+        Anchors = [akTop, akRight]
+        OptionsImage.Glyph.Data = {
+          36040000424D3604000000000000360000002800000010000000100000000100
+          2000000000000004000000000000000000000000000000000000000000000000
+          0000000000000000000100000007000000110000001A00000021000000220000
+          001C000000130000000900000002000000000000000000000000000000000000
+          00000000000300000010210F0157522603A57B3803D9994605F5984505F67C39
+          03DB522603AB220F015F00000015000000040000000000000000000000000000
+          000200000012421F038A975117E9C98446FFDEA56BFFEBBA85FFECBC87FFE0A9
+          73FFCD8A4EFF995419ED421E02940000001A0000000400000000000000010000
+          000D44210486B2692CF8DEA46FFFF3C491FFF1BC83FFEDB377FFEBAF72FFEBB0
+          76FFEBB67DFFDDA46BFFB16829FA421E02940000001500000001000000052312
+          034D9A581EE5E1AC78FFF7CEA2FFF7C999FFF4C592FFF2BE86FFEFB77BFFEDB1
+          73FFEBAE6FFFEBB173FFDC9F64FF985015ED220F015D000000080000000A5B31
+          0D98D2965CFFFCDCB4FFFBD6ADFFF9D1A5FFF8CD9EFFF5C997FFF3C28CFFF0BA
+          80FFEFB578FFECB072FFEDB478FFC77F3FFF522603A8000000120000000E9051
+          1BCFEAC398FFE5B98DFFCA874DFFBA6D2CFFC07333FFC07333FFC47A3BFFC47A
+          3BFFC77E3FFFD38D4FFFE2A468FFDB9B5DFF7B3903D90000001A0000000FBA70
+          2CF1F9E3C8FFC8874DFFF9F5F0FFF9F5F0FFFCF9F6FFFCF9F6FFFCFBF9FFFEFB
+          FAFFF9F5F0FFF9F5F0FFD28E51FFEBB378FF984706F50000001E0000000EC57C
+          3AF1FBEBD2FFC5854AFFF9F5F0FFF9F5F0FFF9F5EFFFF9F5F0FFFBF8F3FFFBF8
+          F5FFF9F5F0FFF9F5F0FFD28E52FFEDB980FF984807F40000001D0000000AA76F
+          3ACBF6E0C4FFE4C09AFFC5844AFFB56422FFB96B2AFFB96B2AFFBF7333FFBF73
+          33FFC37939FFD19055FFE8B37DFFE0A970FF7C3C06D500000016000000067450
+          2F8FF2CEA8FFFFF6E5FFFDEED1FFFDECCFFFFDEBCCFFFDE8C9FFFDE6C4FFFCE2
+          BFFFFBE0BAFFFBDDB5FFFBD8ADFFCD8C4EFF542A059F0000000E000000023123
+          1641CF9E6DE3FBEDDDFFFEF4E0FFFEEFD3FFFDEDD0FFFDEBCEFFFDEACBFFFDE8
+          C7FFFCE7C3FFFBE4C2FFE5B887FF9D5B1FE52311035100000006000000000000
+          000661472D74EBC295F8FDF3E5FFFFF9EDFFFEF4DFFFFDF0D6FFFDEED2FFFDEE
+          D6FFFEEED5FFEBC79EFFC07C3DF7482607820000000D00000001000000000000
+          00010000000761482E74D3A576E3F8DFC2FFFDF4E8FFFFFCF8FFFEF9F0FFF7E3
+          CBFFE6B888FFB17136E34E2B0C7F0000000E0000000200000000000000000000
+          000000000001000000053125183F7857378CB37D4AC9D89352F0D38B48F0A66A
+          33CB6C431E922B1A0A470000000A000000020000000000000000000000000000
+          000000000000000000000000000200000005000000080000000A0000000B0000
+          000A000000070000000300000001000000000000000000000000}
+        TabOrder = 2
+        OnClick = cxbDeleteClick
+      end
+      object cxbAdd: TcxButton
+        Left = 336
+        Top = 7
+        Width = 21
+        Height = 21
+        Anchors = [akTop, akRight]
+        OptionsImage.Glyph.Data = {
+          36040000424D3604000000000000360000002800000010000000100000000100
+          2000000000000004000000000000000000000000000000000000000000000000
+          0000000000000000000100000007000000110000001A00000021000000220000
+          001C000000130000000900000002000000000000000000000000000000000000
+          00000000000300000010210F0157522603A57B3803D9994605F5984505F67C39
+          03DB522603AB220F015F00000015000000040000000000000000000000000000
+          000200000012421F038A975117E9C98446FFDEA56BFFEBBA85FFECBC87FFE0A9
+          73FFCD8A4EFF995419ED421E02940000001A0000000400000000000000010000
+          000D44210486B2692CF8DEA46FFFF3C491FFE2A66BFFD08A4BFFD18B4CFFE0A0
+          64FFEBB67DFFDDA46BFFB16829FA421E02940000001500000001000000052312
+          034D9A581EE5E1AC78FFF7CEA2FFF7C999FFD18D50FFF9F5F0FFF9F5F0FFD28C
+          4DFFEBAE6FFFEBB173FFDC9F64FF985015ED220F015D000000080000000A5B31
+          0D98D2965CFFFCDCB4FFFBD6ADFFF9D1A5FFC47939FFF9F5F0FFF9F5F0FFC87F
+          40FFEFB578FFECB072FFEDB478FFC77F3FFF522603A8000000120000000E9051
+          1BCFEAC398FFE5B98DFFCA874DFFBA6D2CFFC07333FFF9F5F0FFF9F5F0FFC47A
+          3BFFC77E3FFFD38D4FFFE2A468FFDB9B5DFF7B3903D90000001A0000000FBA70
+          2CF1F9E3C8FFC8874DFFF9F5F0FFF9F5F0FFFCF9F6FFFCF9F6FFFCFBF9FFFEFB
+          FAFFF9F5F0FFF9F5F0FFD28E51FFEBB378FF984706F50000001E0000000EC57C
+          3AF1FBEBD2FFC5854AFFF9F5F0FFF9F5F0FFF9F5EFFFF9F5F0FFFBF8F3FFFBF8
+          F5FFF9F5F0FFF9F5F0FFD28E52FFEDB980FF984807F40000001D0000000AA76F
+          3ACBF6E0C4FFE4C09AFFC5844AFFB56422FFB96B2AFFF9F4EFFFF9F6F2FFBF73
+          33FFC37939FFD19055FFE8B37DFFE0A970FF7C3C06D500000016000000067450
+          2F8FF2CEA8FFFFF6E5FFFDEED1FFFDECCFFFB46421FFF9F5F0FFF9F5F0FFBA6C
+          2BFFFBE0BAFFFBDDB5FFFBD8ADFFCD8C4EFF542A059F0000000E000000023123
+          1641CF9E6DE3FBEDDDFFFEF4E0FFFEEFD3FFC5844BFFF9F5F0FFF9F5F0FFCA89
+          4FFFFCE7C3FFFBE4C2FFE5B887FF9D5B1FE52311035100000006000000000000
+          000661472D74EBC295F8FDF3E5FFFFF9EDFFE5C39FFFC5854CFFC8884FFFE6C1
+          9BFFFEEED5FFEBC79EFFC07C3DF7482607820000000D00000001000000000000
+          00010000000761482E74D3A576E3F8DFC2FFFDF4E8FFFFFCF8FFFEF9F0FFF7E3
+          CBFFE6B888FFB17136E34E2B0C7F0000000E0000000200000000000000000000
+          000000000001000000053125183F7857378CB37D4AC9D89352F0D38B48F0A66A
+          33CB6C431E922B1A0A470000000A000000020000000000000000000000000000
+          000000000000000000000000000200000005000000080000000A0000000B0000
+          000A000000070000000300000001000000000000000000000000}
+        TabOrder = 3
+        OnClick = cxbAddClick
+      end
+      object btnEditInfo: TcxButton
+        Left = 4
+        Top = 1
+        Width = 75
+        Height = 25
+        Caption = 'Edit Info'
+        TabOrder = 4
+        OnClick = btnEditInfoClick
+      end
     end
   end
   object ABSDatabase1: TABSDatabase
     Connected = True
-    CurrentVersion = '7.05 '
+    CurrentVersion = '7.30 '
     DatabaseFileName = 'D:\GIT Workspace\FlexQuery Content\Content Creation\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
@@ -306,7 +464,7 @@ object Form2: TForm2
     Top = 120
   end
   object ABSTable1: TABSTable
-    CurrentVersion = '7.05 '
+    CurrentVersion = '7.30 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -317,13 +475,207 @@ object Form2: TForm2
     Left = 400
     Top = 128
   end
-  object ABSTable2: TABSTable
-    CurrentVersion = '7.05 '
+  object tSourceQuery: TABSTable
+    CurrentVersion = '7.30 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
     Active = True
-    BeforePost = ABSTable2BeforePost
+    BeforePost = tSourceQueryBeforePost
+    StoreDefs = True
+    IndexDefs = <
+      item
+        Name = 'RECID'
+        DescFields = 'ID'
+        Fields = 'ID'
+        Options = [ixPrimary, ixDescending]
+      end
+      item
+        Name = 'Description'
+        DescFields = 'ID'
+        Fields = 'Description;Class;Subclass;ID'
+        Options = [ixUnique]
+      end
+      item
+        Name = 'Class'
+        Fields = 'Class;Subclass;Description;ID'
+        Options = [ixUnique]
+      end
+      item
+        Name = 'SID'
+        Fields = 'SID'
+      end
+      item
+        Name = 'UID'
+        Fields = 'Source_UID'
+      end>
+    FieldDefs = <
+      item
+        Name = 'ID'
+        DataType = ftAutoInc
+      end
+      item
+        Name = 'SID'
+        DataType = ftString
+        Size = 15
+      end
+      item
+        Name = 'Source_UID'
+        DataType = ftGuid
+        Size = 38
+      end
+      item
+        Name = 'Class'
+        DataType = ftWideString
+        Size = 50
+      end
+      item
+        Name = 'Subclass'
+        DataType = ftWideString
+        Size = 50
+      end
+      item
+        Name = 'Type'
+        DataType = ftWideString
+        Size = 5
+      end
+      item
+        Name = 'Description'
+        DataType = ftWideString
+        Size = 100
+      end
+      item
+        Name = 'Active'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'SQL'
+        DataType = ftMemo
+      end
+      item
+        Name = 'HighCapacity'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'Security_Level'
+        DataType = ftString
+        Size = 20
+      end
+      item
+        Name = 'KeyFields'
+        DataType = ftString
+        Size = 100
+      end
+      item
+        Name = 'Last_Run'
+        DataType = ftDateTime
+      end
+      item
+        Name = 'DynamicDate'
+        DataType = ftWideString
+        Size = 50
+      end
+      item
+        Name = 'X'
+        DataType = ftInteger
+      end
+      item
+        Name = 'Y'
+        DataType = ftInteger
+      end
+      item
+        Name = 'StartDate'
+        DataType = ftDateTime
+      end
+      item
+        Name = 'EndDate'
+        DataType = ftDateTime
+      end
+      item
+        Name = 'UsesDateRange'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'InvnSelection'
+        DataType = ftString
+        Size = 20
+      end
+      item
+        Name = 'UsesEndDate'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'Filter'
+        DataType = ftString
+        Size = 50
+      end
+      item
+        Name = 'Tag'
+        DataType = ftString
+        Size = 20
+      end
+      item
+        Name = 'App'
+        Attributes = [faRequired]
+        DataType = ftString
+        Size = 10
+      end
+      item
+        Name = 'UseLayout'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'Owner'
+        DataType = ftWideString
+        Size = 20
+      end
+      item
+        Name = 'Version'
+        DataType = ftString
+        Size = 10
+      end
+      item
+        Name = 'Fastload'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'Time'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'Prefilter_Prefix'
+        DataType = ftString
+        Size = 20
+      end
+      item
+        Name = 'LastModified'
+        DataType = ftDateTime
+      end
+      item
+        Name = 'QuerySettings'
+        DataType = ftMemo
+      end
+      item
+        Name = 'DMAType'
+        DataType = ftString
+        Size = 30
+      end
+      item
+        Name = 'Info'
+        DataType = ftWideMemo
+      end
+      item
+        Name = 'DateRange?'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'EndDate?'
+        DataType = ftBoolean
+      end
+      item
+        Name = 'ColumnNames'
+        DataType = ftMemo
+      end>
     TableName = 'QueryRegister'
     Exclusive = False
     Left = 664
@@ -334,9 +686,35 @@ object Form2: TForm2
     Left = 456
     Top = 128
   end
-  object DataSource2: TDataSource
-    DataSet = ABSTable2
+  object dsSourceQueries: TDataSource
+    DataSet = tSourceQuery
     Left = 720
     Top = 448
+  end
+  object tAreas: TABSTable
+    CurrentVersion = '7.30 '
+    DatabaseName = 'FQContent'
+    InMemory = False
+    ReadOnly = False
+    Active = True
+    TableName = 'Areas'
+    Exclusive = False
+    Left = 432
+    Top = 352
+  end
+  object dsAreas: TDataSource
+    DataSet = tAreas
+    Left = 408
+    Top = 352
+  end
+  object tAreaMembers: TABSTable
+    CurrentVersion = '7.30 '
+    DatabaseName = 'FQContent'
+    InMemory = False
+    ReadOnly = False
+    TableName = 'AreaMembers'
+    Exclusive = False
+    Left = 368
+    Top = 352
   end
 end

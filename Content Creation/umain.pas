@@ -21,10 +21,15 @@ uses
   cxShellCommon, cxMaskEdit, cxDropDownEdit, cxShellComboBox, cxGridLevel,
   cxClasses, cxGridCustomView, cxGridCustomTableView, cxGridTableView,
   cxGridDBTableView, cxGrid, cxGroupBox, cxSplitter, cxTextEdit, cxMemo,
-  cxDBEdit, Menus, StdCtrls, cxButtons, ABSMain, cxNavigator;
+  cxDBEdit, Menus, StdCtrls, cxButtons, ABSMain, cxNavigator,
+  dxSkinOffice2013White,
+   uVIQUtils, cxLookupEdit, cxDBLookupEdit, cxDBLookupComboBox, ufrminfo,
+  dxSkinMetropolis, dxSkinMetropolisDark, dxSkinOffice2013DarkGray,
+  dxSkinOffice2013LightGray;
+
 
 type
-  TForm2 = class(TForm)
+  TfrmMain = class(TForm)
     cxDBMemo1: TcxDBMemo;
     cxDBMemo2: TcxDBMemo;
     cxSplitter1: TcxSplitter;
@@ -42,9 +47,9 @@ type
     cxShellComboBox1: TcxShellComboBox;
     ABSDatabase1: TABSDatabase;
     ABSTable1: TABSTable;
-    ABSTable2: TABSTable;
+    tSourceQuery: TABSTable;
     DataSource1: TDataSource;
-    DataSource2: TDataSource;
+    dsSourceQueries: TDataSource;
     cxGrid1DBTableView1Aqs_Alias: TcxGridDBColumn;
     cxGrid1DBTableView1Alias_Type: TcxGridDBColumn;
     cxGrid1DBTableView1Aqs_Query: TcxGridDBColumn;
@@ -76,11 +81,34 @@ type
     cxGrid2DBTableView1Time: TcxGridDBColumn;
     cxGrid2DBTableView1Prefilter_Prefix: TcxGridDBColumn;
     cxGrid2DBTableView1LastModified: TcxGridDBColumn;
-    cxbUpdateQVersion: TcxButton;
     cxbUpdateAVersion: TcxButton;
+    cxGrid2DBTableView1Source_UID: TcxGridDBColumn;
+    cxGrid2DBTableView1HighCapacity: TcxGridDBColumn;
+    cxGrid2DBTableView1KeyFields: TcxGridDBColumn;
+    cxGrid2DBTableView1DynamicDate: TcxGridDBColumn;
+    cxGrid2DBTableView1X: TcxGridDBColumn;
+    cxGrid2DBTableView1Y: TcxGridDBColumn;
+    cxGrid2DBTableView1DMAType: TcxGridDBColumn;
+    cxGrid2DBTableView1Info: TcxGridDBColumn;
+    cxGroupBox3: TcxGroupBox;
+    cxlcbAreas: TcxLookupComboBox;
+    cxbUpdateQVersion: TcxButton;
+    cxbDelete: TcxButton;
+    cxbAdd: TcxButton;
+    tAreas: TABSTable;
+    dsAreas: TDataSource;
+    tAreaMembers: TABSTable;
+    btnEditInfo: TcxButton;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
-    procedure ABSTable2BeforePost(DataSet: TDataSet);
+    procedure tSourceQueryBeforePost(DataSet: TDataSet);
+    procedure cxGrid2DBTableView1FocusedRecordChanged(
+      Sender: TcxCustomGridTableView; APrevFocusedRecord,
+      AFocusedRecord: TcxCustomGridRecord;
+      ANewItemRecordFocusingChanged: Boolean);
+    procedure cxbAddClick(Sender: TObject);
+    procedure cxbDeleteClick(Sender: TObject);
+    procedure btnEditInfoClick(Sender: TObject);
   private
     { Private declarations }
   public
@@ -88,31 +116,111 @@ type
   end;
 
 var
-  Form2: TForm2;
+  frmMain: TfrmMain;
 
 implementation
 
 {$R *.dfm}
 
-procedure TForm2.ABSTable1BeforePost(DataSet: TDataSet);
+procedure TfrmMain.ABSTable1BeforePost(DataSet: TDataSet);
 begin
   absTable1.FieldByName('LastModified').asDateTime := now;
 end;
 
-procedure TForm2.ABSTable2BeforePost(DataSet: TDataSet);
+procedure TfrmMain.tSourceQueryBeforePost(DataSet: TDataSet);
 begin
-   absTable2.FieldByName('LastModified').asDateTime := Date;
+  if not tSourceQuery.Active then
+   tSourceQuery.Open;
+   tSourceQuery.FieldByName('LastModified').asDateTime := Date;
+   tSourceQuery.FieldByName('Source_UID').asString := GetGUID;
 
    //showmessage(absTable2.FieldByName('LastModified').asString);
 end;
 
-procedure TForm2.cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
+procedure TfrmMain.btnEditInfoClick(Sender: TObject);
+begin
+  frmInfo.ShowModal;
+
+end;
+
+procedure TfrmMain.cxbAddClick(Sender: TObject);
+var
+  msgString: String;
+begin
+  if not tAreaMembers.Active then tAreamembers.Open;
+  if (cxlcbAreas.ItemIndex <>-1) then
+  begin
+    msgString := 'Add ' + tSourceQuery.FieldByName('Description').AsString +   ' to '+ cxlcbAreas.Text +' area ('
+       + tAreas.FieldByName('Area_ID').AsString +')?';
+    if MessageDlg(msgString,mtConfirmation, mbOKCancel, 0) = mrok then
+    begin
+
+      if not tAreaMembers.Locate('Area_ID;Source_UID',
+        varArrayof([tAreas.FieldByName('Area_ID').AsInteger, tSourceQuery.FieldByName('Source_UID').AsString]), [])  then
+      begin
+        tAreaMembers.Append;
+        tAreaMembers.FieldbyName('Area_ID').asInteger := tAreas.FieldByName('Area_ID').AsInteger;
+        tAreaMembers.FieldbyName('Source_UID').asString := tSourceQuery.FieldByName('Source_UID').AsString;
+        tAreaMembers.Post;
+      end;
+
+    end;
+
+  end;
+
+end;
+
+procedure TfrmMain.cxbDeleteClick(Sender: TObject);
+var
+  msgString: String;
+begin
+  if not tAreaMembers.Active then tAreamembers.Open;
+  if (cxlcbAreas.ItemIndex <>-1) and
+    tAreaMembers.Locate('Area_ID;Source_UID',
+        varArrayof([tAreas.FieldByName('Area_ID').AsInteger, tSourceQuery.FieldByName('Source_UID').AsString]), []) then
+  begin
+    msgString := 'Delete ' + tSourceQuery.FieldByName('Description').AsString +   ' from '+ cxlcbAreas.Text +' area ('
+       + tAreas.FieldByName('Area_ID').AsString +')?';
+    if MessageDlg(msgString,mtConfirmation, mbOKCancel, 0) = mrok then
+    begin
+
+      if  tAreaMembers.Locate('Area_ID;Source_UID',
+        varArrayof([tAreas.FieldByName('Area_ID').AsInteger, tSourceQuery.FieldByName('Source_UID').AsString]), [])  then
+      begin
+        tAreaMembers.Delete;
+
+      end;
+
+    end;
+
+  end
+  else
+  begin
+    showmessage('Nothing to Delete');
+  end;
+end;
+
+procedure TfrmMain.cxGrid2DBTableView1FocusedRecordChanged(
+  Sender: TcxCustomGridTableView; APrevFocusedRecord,
+  AFocusedRecord: TcxCustomGridRecord; ANewItemRecordFocusingChanged: Boolean);
+begin
+  if (tSourceQuery.FieldByName('Source_UID').asString = '') and (tSourceQuery.Active) and (tSourceQuery.State <> dsEdit) then
+  begin
+   tSourceQuery.Edit;
+   tSourceQuery.FieldByName('Source_UID').asString := GetGUID;
+   tSourceQuery.Post;
+   tSourceQuery.Refresh;
+  end;
+end;
+
+procedure TfrmMain.cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
 begin
   //showmessage(cxShellCombobox1.AbsolutePath);
+  absDatabase1.Close;
   absDatabase1.DatabaseFileName := cxShellCombobox1.AbsolutePath;
   absDatabase1.Open;
   abstable1.Open;
-  absTable2.Open;
+  tSourceQuery.Open;
 end;
 
 end.
