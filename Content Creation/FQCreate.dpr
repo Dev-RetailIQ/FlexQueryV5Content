@@ -1,7 +1,6 @@
 program FQCreate;
 
 uses
-  ExceptionLog,
   Forms,
   umain in 'umain.pas' {frmMain},
   ufrmInfo in 'ufrmInfo.pas' {frmInfo};

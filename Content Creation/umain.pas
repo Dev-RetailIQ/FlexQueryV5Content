@@ -25,7 +25,7 @@ uses
   dxSkinOffice2013White,
    uVIQUtils, cxLookupEdit, cxDBLookupEdit, cxDBLookupComboBox, ufrminfo,
   dxSkinMetropolis, dxSkinMetropolisDark, dxSkinOffice2013DarkGray,
-  dxSkinOffice2013LightGray;
+  dxSkinOffice2013LightGray, strutils;
 
 
 type
@@ -99,6 +99,8 @@ type
     dsAreas: TDataSource;
     tAreaMembers: TABSTable;
     btnEditInfo: TcxButton;
+    cxGrid2DBTableView1Column1: TcxGridDBColumn;
+    cxGrid2DBTableView1Column2: TcxGridDBColumn;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);
@@ -109,6 +111,7 @@ type
     procedure cxbAddClick(Sender: TObject);
     procedure cxbDeleteClick(Sender: TObject);
     procedure btnEditInfoClick(Sender: TObject);
+    procedure FormShow(Sender: TObject);
   private
     { Private declarations }
   public
@@ -138,7 +141,15 @@ begin
 end;
 
 procedure TfrmMain.btnEditInfoClick(Sender: TObject);
+var
+  infoFilePath, infoFileName: String;
+
 begin
+  infoFilePath := IncludeTrailingPathDelimiter(ExtractFilePath(ABSDatabase1.DatabaseFileName));
+  infoFileName := rightStr(ABSDatabase1.DatabaseFileName, length(ABSDatabase1.DatabaseFileName)-length(InfoFilePath));
+  infoFileName := leftStr(infoFileName, length(infoFileName)-4) + 'info.abs';
+
+  frminfo.DBInfo.DatabaseFileName  := InfoFilePath + InfoFileName;
   frmInfo.ShowModal;
 
 end;
@@ -221,6 +232,14 @@ begin
   absDatabase1.Open;
   abstable1.Open;
   tSourceQuery.Open;
+end;
+
+procedure TfrmMain.FormShow(Sender: TObject);
+begin
+
+  absDatabase1.Open;
+ absTable1.Open;
+ tSourceQuery.Open;
 end;
 
 end.

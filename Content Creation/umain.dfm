@@ -12,6 +12,7 @@ object frmMain: TfrmMain
   Font.Style = []
   OldCreateOrder = False
   Position = poScreenCenter
+  OnShow = FormShow
   PixelsPerInch = 96
   TextHeight = 13
   object cxDBMemo1: TcxDBMemo
@@ -252,6 +253,14 @@ object frmMain: TfrmMain
         object cxGrid2DBTableView1Source_UID: TcxGridDBColumn
           DataBinding.FieldName = 'Source_UID'
         end
+        object cxGrid2DBTableView1Column1: TcxGridDBColumn
+          Caption = 'oldDateRange'
+          DataBinding.FieldName = 'Daterange?'
+        end
+        object cxGrid2DBTableView1Column2: TcxGridDBColumn
+          Caption = 'OldEndDate'
+          DataBinding.FieldName = 'EndDate?'
+        end
       end
       object cxGrid2Level1: TcxGridLevel
         GridView = cxGrid2DBTableView1
@@ -450,9 +459,8 @@ object frmMain: TfrmMain
     end
   end
   object ABSDatabase1: TABSDatabase
-    Connected = True
     CurrentVersion = '7.30 '
-    DatabaseFileName = 'D:\GIT Workspace\FlexQuery Content\Content Creation\RP9\RP9.abs'
+    DatabaseFileName = 'RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
     Password = 'Ja*He!54Af'
@@ -468,7 +476,6 @@ object frmMain: TfrmMain
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
-    Active = True
     BeforePost = ABSTable1BeforePost
     TableName = 'AliasQueries'
     Exclusive = False
@@ -480,7 +487,6 @@ object frmMain: TfrmMain
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
-    Active = True
     BeforePost = tSourceQueryBeforePost
     StoreDefs = True
     IndexDefs = <
@@ -696,7 +702,6 @@ object frmMain: TfrmMain
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
-    Active = True
     TableName = 'Areas'
     Exclusive = False
     Left = 432
