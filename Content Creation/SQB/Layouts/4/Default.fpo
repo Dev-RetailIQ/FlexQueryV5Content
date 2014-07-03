@@ -1,0 +1,16 @@
+1
+2
+1
+1
+0
+1
+0
+
+
+
+
+
+"invc_year",giDefault,10,stSum,svNone,0
+"invc_date",giDateQuarter,1,stSum,svNone,0
+"invc_net_value",giDefault,10,stSum,svNone,0
+"storedesc",giDefault,10,stSum,svNone,0

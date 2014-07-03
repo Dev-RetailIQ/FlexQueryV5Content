@@ -1,0 +1,134 @@
+﻿[Main]
+Version=2
+
+[fmQueryShow.viewTable: TcxGridDBTableView]
+=
+Footer="True"
+GroupByBox="True"
+GroupFooters=2
+NewItemRow="False"
+FilterActive="False"
+Filter="Hex:FEFFFFFF0000000000"
+Version=1
+
+[fmQueryShow.viewTable/viewTableBASE_CURRENCY_ID: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=0
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=40
+AlignmentHorz=0
+Index=1
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=364
+AlignmentHorz=0
+Index=2
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableCURRENCY_ID: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=3
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableCURRENCY_ABBR: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=40
+AlignmentHorz=0
+Index=4
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableCURRENCY_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=364
+AlignmentHorz=0
+Index=5
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableRATE_DATE: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=112
+AlignmentHorz=0
+Index=6
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableEXCHANGE_RATE_TAKEN: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=7
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableEXCHANGE_RATE_GIVEN: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=8
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_TAKEN: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=9
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_GIVEN: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=10
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
