@@ -1,7 +1,7 @@
 ﻿[Main]
 Version=2
 
-[fmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.viewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
@@ -11,7 +11,7 @@ FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[fmQueryShow.viewTable/viewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=137
@@ -22,7 +22,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=134
@@ -33,7 +33,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCURRENCY_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCURRENCY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=99
@@ -44,7 +44,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCURRENCY_ABBR: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCURRENCY_ABBR: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=97
@@ -55,7 +55,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableRATE_DATE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableRATE_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=69
@@ -66,7 +66,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableTAKE_RATE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableTAKE_RATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=68
@@ -77,7 +77,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableGIVE_RATE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableGIVE_RATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=65
@@ -88,7 +88,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCOST_RATE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCOST_RATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=69
@@ -99,7 +99,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableOFFICIAL_RATE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableOFFICIAL_RATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=86

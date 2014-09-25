@@ -1,7 +1,7 @@
 ﻿[Main]
 Version=2
 
-[fmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.viewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
@@ -11,7 +11,7 @@ FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[fmQueryShow.viewTable/viewTableUSER_GRP_ID: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableUSER_GRP_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=94
@@ -22,7 +22,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableUSER_GRP_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableUSER_GRP_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=364
@@ -33,7 +33,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableUSER_GRP_DESC: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableUSER_GRP_DESC: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=2404

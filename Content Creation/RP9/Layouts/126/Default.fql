@@ -1,7 +1,7 @@
 ﻿[Main]
 Version=2
 
-[fmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.viewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
@@ -11,7 +11,7 @@ FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[fmQueryShow.viewTable/viewTableBASE_CURRENCY_ID: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableBASE_CURRENCY_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=117
@@ -22,7 +22,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=134
@@ -33,7 +33,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=136
@@ -44,7 +44,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCURRENCY_ID: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCURRENCY_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=79
@@ -55,7 +55,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCURRENCY_ABBR: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCURRENCY_ABBR: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=97
@@ -66,7 +66,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCURRENCY_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCURRENCY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=99
@@ -77,7 +77,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableRATE_DATE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableRATE_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=69
@@ -88,7 +88,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableEXCHANGE_RATE_TAKEN: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableEXCHANGE_RATE_TAKEN: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=141
@@ -99,7 +99,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableEXCHANGE_RATE_GIVEN: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableEXCHANGE_RATE_GIVEN: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=138
@@ -110,7 +110,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_TAKEN: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_TAKEN: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=202
@@ -121,7 +121,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_GIVEN: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_GIVEN: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=199

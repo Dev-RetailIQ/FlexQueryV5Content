@@ -1,0 +1,22 @@
+1
+2
+1
+1
+1
+1
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"CREATED_DATE",giMonthAge,18,stSum,svNone,0
+"LINE_QTY",giDefault,10,stSum,svNone,0
+"LINE_EXT_PRICE",giDefault,10,stSum,svNone,0
+"DCS",giDefault,10,stSum,svNone,0
+"VENDOR CODE",giDefault,10,stCount,svNone,0
+"DESCRIPTION",giDefault,10,stSum,svNone,0
+"ITEM_NO",giDefault,10,stCount,svNone,0
+"INVN_ONHAND_QTY",giDefault,10,stSum,svNone,0
+"INVN_EXT_COST",giDefault,10,stSum,svNone,0

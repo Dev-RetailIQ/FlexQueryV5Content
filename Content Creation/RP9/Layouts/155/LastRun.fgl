@@ -1,7 +1,7 @@
 ﻿[Main]
 Version=2
 
-[frmGraph_2.GraphView: TcxGridDBChartView]
+[frmGraph.GraphView: TcxGridDBChartView]
 =
 ActiveDataLevel=0
 ActiveDiagram="Column Diagram"
@@ -20,12 +20,12 @@ Version=1
 Series0="LINE_EXT_PRICE"
 Category=""
 
-[frmGraph_2.GraphView/: TcxGridDBChartDataGroup]
+[frmGraph.GraphView/: TcxGridDBChartDataGroup]
 =
-Index=1
+Index=2
 Visible="True"
 
-[frmGraph_2.GraphView/: TcxGridDBChartSeries]
+[frmGraph.GraphView/: TcxGridDBChartSeries]
 =
 SortOrder="soNone"
 Index=0

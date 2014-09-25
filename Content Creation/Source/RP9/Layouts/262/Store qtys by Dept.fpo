@@ -1,0 +1,17 @@
+0
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"DEPT",giDefault,10,stSum,svNone,0
+"QTY",giDefault,10,stSum,svNone,0
+"SOLD QTY",giDefault,10,stSum,svNone,0
+"RCVD QTY",giDefault,10,stSum,svNone,0

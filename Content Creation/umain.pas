@@ -25,7 +25,7 @@ uses
   dxSkinOffice2013White,
    uVIQUtils, cxLookupEdit, cxDBLookupEdit, cxDBLookupComboBox, ufrminfo,
   dxSkinMetropolis, dxSkinMetropolisDark, dxSkinOffice2013DarkGray,
-  dxSkinOffice2013LightGray, strutils;
+  dxSkinOffice2013LightGray, strutils, cxLabel;
 
 
 type
@@ -101,6 +101,16 @@ type
     btnEditInfo: TcxButton;
     cxGrid2DBTableView1Column1: TcxGridDBColumn;
     cxGrid2DBTableView1Column2: TcxGridDBColumn;
+    qAreaListbyUID: TABSQuery;
+    cxGrid2DBTableView1UsesSubFilter: TcxGridDBColumn;
+    cxGrid2DBTableView1SubFilterName: TcxGridDBColumn;
+    cxGrid2DBTableView1UsesStoreFilter: TcxGridDBColumn;
+    cxGrid2DBTableView1StoreFilterName: TcxGridDBColumn;
+    cxGrid2DBTableView1ColumnNames: TcxGridDBColumn;
+    popupMemoEdit: TcxMemo;
+    cxteCurrentAreaNames: TcxTextEdit;
+    cxLabel1: TcxLabel;
+    cxLabel2: TcxLabel;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);
@@ -114,6 +124,8 @@ type
     procedure FormShow(Sender: TObject);
   private
     { Private declarations }
+
+    Function GetAssignedAreaNames(Src_UID: String): String;
   public
     { Public declarations }
   end;
@@ -135,7 +147,8 @@ begin
   if not tSourceQuery.Active then
    tSourceQuery.Open;
    tSourceQuery.FieldByName('LastModified').asDateTime := Date;
-   tSourceQuery.FieldByName('Source_UID').asString := GetGUID;
+   if tSourceQuery.FieldByName('Source_UID').asString = '' then
+     tSourceQuery.FieldByName('Source_UID').asString := GetGUID;
 
    //showmessage(absTable2.FieldByName('LastModified').asString);
 end;
@@ -222,6 +235,7 @@ begin
    tSourceQuery.Post;
    tSourceQuery.Refresh;
   end;
+  cxteCurrentAreaNames.Text :=  GetAssignedAreaNames(tSourceQuery.FieldByName('Source_UID').asString );
 end;
 
 procedure TfrmMain.cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
@@ -240,6 +254,39 @@ begin
   absDatabase1.Open;
  absTable1.Open;
  tSourceQuery.Open;
+ tareas.Open;
+ try
+   //cxShellCombobox1.AbsolutePath := includeTrailingPathDelimiter(extractFilePath(paramstr(0))) + AbsDatabase1.DatabaseFileName;
+ except on e: Exception do
+   //ShowMessage('Error setting initial Path: ' + e.Message);
+ end;
+
+
+end;
+
+function TfrmMain.GetAssignedAreaNames(Src_UID: String): String;
+var
+  AreaStringList: TStringList;
+begin
+  Result := '';
+  if (tSourceQuery.Active) and (Src_UID>'') then
+  begin
+
+    AreaStringList := tStringList.Create;
+    qAreaListbyUID.ParamByName('S_UID').AsString := tSourceQuery.FieldByName('Source_UID').AsString;
+    qAreaListbyUID.Open;
+    qAreaListbyUID.First;
+    while not qAreaListbyUID.Eof do
+    begin
+      if Result >'' then Result := Result + ',';
+
+      Result := Result + qAreaListbyUID.FieldByName('Area_Name').AsString;
+      qAreaListbyUID.Next;
+    end;
+  end;
+
+    FreeAndNil(AreaStringList);
+    qAreaListbyUID.Close;
 end;
 
 end.

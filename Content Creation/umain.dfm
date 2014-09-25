@@ -72,6 +72,7 @@ object frmMain: TfrmMain
       TabOrder = 0
       object cxGrid1DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
+        Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
         DataController.DataSource = DataSource1
         DataController.Summary.DefaultGroupSummaryItems = <
@@ -122,13 +123,14 @@ object frmMain: TfrmMain
     end
     object cxGrid2: TcxGrid
       Left = 2
-      Top = 385
+      Top = 413
       Width = 543
-      Height = 274
+      Height = 246
       Align = alClient
       TabOrder = 1
       object cxGrid2DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
+        Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
         OnFocusedRecordChanged = cxGrid2DBTableView1FocusedRecordChanged
         DataController.DataSource = dsSourceQueries
@@ -166,11 +168,6 @@ object frmMain: TfrmMain
           DataBinding.FieldName = 'Version'
           Width = 42
         end
-        object cxGrid2DBTableView1Class: TcxGridDBColumn
-          DataBinding.FieldName = 'Class'
-          Visible = False
-          GroupIndex = 0
-        end
         object cxGrid2DBTableView1Subclass: TcxGridDBColumn
           DataBinding.FieldName = 'Subclass'
           Visible = False
@@ -207,6 +204,11 @@ object frmMain: TfrmMain
         end
         object cxGrid2DBTableView1Last_Run: TcxGridDBColumn
           DataBinding.FieldName = 'Last_Run'
+        end
+        object cxGrid2DBTableView1Class: TcxGridDBColumn
+          DataBinding.FieldName = 'Class'
+          Visible = False
+          GroupIndex = 0
         end
         object cxGrid2DBTableView1StartDate: TcxGridDBColumn
           DataBinding.FieldName = 'StartDate'
@@ -261,6 +263,29 @@ object frmMain: TfrmMain
           Caption = 'OldEndDate'
           DataBinding.FieldName = 'EndDate?'
         end
+        object cxGrid2DBTableView1ColumnNames: TcxGridDBColumn
+          Caption = 'Column Names'
+          DataBinding.FieldName = 'ColumnNames'
+          PropertiesClassName = 'TcxPopupEditProperties'
+          Properties.LookupItemsSorted = True
+          Properties.PopupControl = popupMemoEdit
+          Properties.PopupSysPanelStyle = True
+        end
+        object cxGrid2DBTableView1UsesSubFilter: TcxGridDBColumn
+          Caption = 'Sub Filter'
+          DataBinding.FieldName = 'UsesSubFilter'
+        end
+        object cxGrid2DBTableView1SubFilterName: TcxGridDBColumn
+          Caption = 'Sub Filter Name'
+          DataBinding.FieldName = 'SubFilterName'
+        end
+        object cxGrid2DBTableView1UsesStoreFilter: TcxGridDBColumn
+          DataBinding.FieldName = 'UsesStoreFilter'
+        end
+        object cxGrid2DBTableView1StoreFilterName: TcxGridDBColumn
+          Caption = 'Store Filter Name'
+          DataBinding.FieldName = 'StoreFilterName'
+        end
       end
       object cxGrid2Level1: TcxGridLevel
         GridView = cxGrid2DBTableView1
@@ -286,21 +311,22 @@ object frmMain: TfrmMain
         TabOrder = 0
       end
       object cxShellComboBox1: TcxShellComboBox
-        Left = 202
-        Top = 7
+        Left = 103
+        Top = 3
         Anchors = [akTop, akRight]
+        Properties.DropDownWidth = 350
         Properties.FileMask = '*.abs'
         Properties.Root.BrowseFolder = bfDrives
         Properties.ShowFullPath = sfpAlways
         Properties.ViewOptions = [scvoShowFiles]
         Properties.OnEditValueChanged = cxShellComboBox1PropertiesEditValueChanged
         TabOrder = 1
-        Width = 329
+        Width = 436
       end
     end
     object cxSplitter3: TcxSplitter
       Left = 2
-      Top = 345
+      Top = 405
       Width = 543
       Height = 8
       AlignSplitter = salTop
@@ -317,15 +343,15 @@ object frmMain: TfrmMain
     end
     object cxGroupBox3: TcxGroupBox
       Left = 2
-      Top = 353
+      Top = 345
       Align = alTop
       PanelStyle.Active = True
       Style.BorderStyle = ebsNone
       TabOrder = 5
       DesignSize = (
         543
-        32)
-      Height = 32
+        60)
+      Height = 60
       Width = 543
       object cxlcbAreas: TcxLookupComboBox
         Left = 177
@@ -352,7 +378,7 @@ object frmMain: TfrmMain
       end
       object cxbUpdateQVersion: TcxButton
         Left = 386
-        Top = 1
+        Top = 6
         Width = 112
         Height = 25
         Anchors = [akTop, akRight]
@@ -361,7 +387,7 @@ object frmMain: TfrmMain
       end
       object cxbDelete: TcxButton
         Left = 359
-        Top = 6
+        Top = 5
         Width = 21
         Height = 21
         Anchors = [akTop, akRight]
@@ -404,8 +430,8 @@ object frmMain: TfrmMain
         OnClick = cxbDeleteClick
       end
       object cxbAdd: TcxButton
-        Left = 336
-        Top = 7
+        Left = 337
+        Top = 5
         Width = 21
         Height = 21
         Anchors = [akTop, akRight]
@@ -456,11 +482,42 @@ object frmMain: TfrmMain
         TabOrder = 4
         OnClick = btnEditInfoClick
       end
+      object cxteCurrentAreaNames: TcxTextEdit
+        Left = 177
+        Top = 37
+        Anchors = [akTop, akRight]
+        TabOrder = 5
+        Text = 'cxteCurrentAreaNames'
+        Width = 321
+      end
+      object cxLabel1: TcxLabel
+        Left = 98
+        Top = 6
+        Anchors = [akTop, akRight]
+        Caption = 'Area Selection'
+        Transparent = True
+      end
+      object cxLabel2: TcxLabel
+        Left = 62
+        Top = 40
+        Anchors = [akTop, akRight]
+        Caption = 'Current Record Areas'
+        Transparent = True
+      end
     end
   end
+  object popupMemoEdit: TcxMemo
+    Left = 880
+    Top = 224
+    Properties.ScrollBars = ssBoth
+    TabOrder = 5
+    Visible = False
+    Height = 147
+    Width = 185
+  end
   object ABSDatabase1: TABSDatabase
-    CurrentVersion = '7.30 '
-    DatabaseFileName = 'RP9\RP9.abs'
+    CurrentVersion = '7.40 '
+    DatabaseFileName = 'Source\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
     Password = 'Ja*He!54Af'
@@ -472,7 +529,7 @@ object frmMain: TfrmMain
     Top = 120
   end
   object ABSTable1: TABSTable
-    CurrentVersion = '7.30 '
+    CurrentVersion = '7.40 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -483,7 +540,7 @@ object frmMain: TfrmMain
     Top = 128
   end
   object tSourceQuery: TABSTable
-    CurrentVersion = '7.30 '
+    CurrentVersion = '7.40 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -698,28 +755,55 @@ object frmMain: TfrmMain
     Top = 448
   end
   object tAreas: TABSTable
-    CurrentVersion = '7.30 '
+    CurrentVersion = '7.40 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
     TableName = 'Areas'
     Exclusive = False
-    Left = 432
-    Top = 352
+    Left = 440
+    Top = 248
   end
   object dsAreas: TDataSource
     DataSet = tAreas
-    Left = 408
-    Top = 352
+    Left = 336
+    Top = 416
   end
   object tAreaMembers: TABSTable
-    CurrentVersion = '7.30 '
+    CurrentVersion = '7.40 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
     TableName = 'AreaMembers'
     Exclusive = False
-    Left = 368
-    Top = 352
+    Left = 400
+    Top = 448
+  end
+  object qAreaListbyUID: TABSQuery
+    CurrentVersion = '7.40 '
+    DatabaseName = 'FQContent'
+    InMemory = False
+    ReadOnly = False
+    SQL.Strings = (
+      'SELECT '
+      '  Area_Name'
+      'FROM '
+      '  AreaMembers'
+      'LEFT JOIN'
+      '  Areas'
+      'ON '
+      '  AreaMembers.Area_ID = Areas.Area_ID'
+      'WHERE AreaMembers.Source_UID=:S_UID'
+      '  '
+      'ORDER BY '
+      '  Area_Name')
+    Left = 328
+    Top = 528
+    ParamData = <
+      item
+        DataType = ftUnknown
+        Name = 'S_UID'
+        ParamType = ptUnknown
+      end>
   end
 end

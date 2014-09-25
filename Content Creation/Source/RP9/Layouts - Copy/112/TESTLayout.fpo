@@ -1,0 +1,18 @@
+1
+2
+1
+1
+1
+1
+0
+
+
+
+
+
+"DCS",giDefault,10,stSum,svNone,0
+"INVN_EXT_COST",giDefault,10,stSum,svNone,0
+"SUB NAME",giDefault,10,stSum,svNone,0
+"STORE NAME",giDefault,10,stCount,svNone,0
+"EXT_PL1",giDefault,10,stSum,svNone,0
+"EXT_PL2",giDefault,10,stSum,svNone,0
