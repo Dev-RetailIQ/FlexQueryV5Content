@@ -326,11 +326,12 @@ object frmMain: TfrmMain
     end
     object cxSplitter3: TcxSplitter
       Left = 2
-      Top = 405
+      Top = 345
       Width = 543
       Height = 8
       AlignSplitter = salTop
       Control = cxGrid1
+      ExplicitTop = 344
     end
     object cxbUpdateAVersion: TcxButton
       Left = 398
@@ -343,11 +344,12 @@ object frmMain: TfrmMain
     end
     object cxGroupBox3: TcxGroupBox
       Left = 2
-      Top = 345
+      Top = 353
       Align = alTop
       PanelStyle.Active = True
       Style.BorderStyle = ebsNone
       TabOrder = 5
+      ExplicitTop = 345
       DesignSize = (
         543
         60)
@@ -517,7 +519,7 @@ object frmMain: TfrmMain
   end
   object ABSDatabase1: TABSDatabase
     CurrentVersion = '7.40 '
-    DatabaseFileName = 'Source\RP9\RP9.abs'
+    DatabaseFileName = 'Source\RP9\ERT.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
     Password = 'Ja*He!54Af'

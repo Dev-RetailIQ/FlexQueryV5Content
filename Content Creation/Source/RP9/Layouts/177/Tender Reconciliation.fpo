@@ -1,0 +1,17 @@
+1
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"INVOICE_DATE",giDefault,10,stSum,svNone,0
+"TENDER",giDefault,10,stSum,svNone,0
+"TENDER_NAME",giDefault,10,stSum,svNone,0
+"AMT",giDefault,10,stSum,svNone,0

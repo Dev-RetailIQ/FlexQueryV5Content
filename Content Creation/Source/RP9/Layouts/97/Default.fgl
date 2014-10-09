@@ -1,0 +1,33 @@
+﻿[Main]
+Version=2
+
+[frmQueryShow.GraphView: TcxGridDBChartView]
+=
+ActiveDataLevel=0
+ActiveDiagram="Column Diagram"
+Legend.Alignment=0
+Legend.Border=0
+Legend.KeyBorder=0
+Legend.Orientation=0
+Legend.Position=0
+OptionsBehavior.ValueHints="True"
+Title.Alignment=0
+Title.Position=0
+ToolBox.Border=1
+ToolBox.DiagramSelector="True"
+ToolBox.Position=0
+Version=1
+
+[frmQueryShow.GraphView/GraphViewDataGroupSTORE_NAME: TcxGridDBChartDataGroup]
+=
+Index=0
+Visible="True"
+FieldName="STORE_NAME"
+
+[frmQueryShow.GraphView/GraphViewSeriesLINE_EXT_PRICE: TcxGridDBChartSeries]
+=
+SortOrder="soNone"
+Index=0
+Visible="True"
+FieldName="LINE_EXT_PRICE"
+

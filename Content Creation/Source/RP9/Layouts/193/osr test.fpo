@@ -1,0 +1,20 @@
+1
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"DEPT",giDefault,10,stSum,svNone,0
+"CLASS",giDefault,10,stSum,svNone,0
+"INVN_ONHAND_QTY",giDefault,10,stSum,svNone,0
+"EXT COST",giDefault,10,stSum,svNone,0
+"NET_SOLD_QTY",giDefault,10,stSum,svNone,0
+"NET_SOLD_EXT_PRICE",giDefault,10,stSum,svNone,0
+"P1_SALES_SOLD_QTY",giDefault,10,stSum,svNone,0
+"P1_SALES_EXT_PRICE",giDefault,10,stSum,svNone,0
