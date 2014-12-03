@@ -8,53 +8,54 @@
   resources were bound to the produced executable.
 */
 
-#define Soap_SOAPConst_SInvalidMillisecond 64528
-#define Soap_SOAPConst_SInvalidFractionalSecond 64529
-#define Soap_SOAPConst_SInvalidHourOffset 64530
-#define Soap_SOAPConst_SInvalidDuration 64531
-#define Soap_SOAPConst_SInvalidTimeOffset 64532
-#define Soap_SOAPConst_SInvalidDecimalString 64533
-#define Soap_SOAPConst_SNoSciNotation 64534
-#define Soap_SOAPConst_SNoNAN 64535
-#define Soap_SOAPConst_SInvalidBcd 64536
-#define Soap_SOAPConst_SBcdStringTooBig 64537
-#define Soap_SOAPConst_SInvalidHexValue 64538
-#define Soap_SOAPConst_SUnsupportedVariant 64539
-#define Soap_SOAPConst_SNoVarDispatch 64540
-#define Soap_SOAPConst_SNoErrorDispatch 64541
-#define Vcl_OleConst_SPropDlgCaption 64542
-#define Xml_XMLConst_SMismatchedRegItems 64544
-#define Xml_XMLConst_SNotSingleTextNode 64545
-#define Xml_XMLConst_SNoDOMParseOptions 64546
-#define Xml_XMLConst_SMissingItemTag 64547
-#define Xml_XMLConst_SNodeReadOnly 64548
-#define Xml_XMLConst_SNoRefresh 64549
-#define Xml_XMLConst_SMissingFileName 64550
-#define Xml_XMLConst_SLine 64551
-#define Soap_SOAPConst_SUnexpectedDataType 64552
-#define Soap_SOAPConst_SNoInterfacesInClass 64553
-#define Soap_SOAPConst_SVariantCastNotSupported 64554
-#define Soap_SOAPConst_SNoRTTI 64555
-#define Soap_SOAPConst_SNoRTTIParam 64556
-#define Soap_SOAPConst_SInvalidDateString 64557
-#define Soap_SOAPConst_SInvalidTimeString 64558
-#define Soap_SOAPConst_SInvalidMinute 64559
-#define ABSDecConst2_sFMT_MIME64 64560
-#define ABSDecConst2_sFMT_UU 64561
-#define ABSDecConst2_sFMT_XX 64562
-#define ABSDecConst2_sInvalidKeySize 64563
-#define ABSDecConst2_sNotInitialized 64564
-#define Xml_XMLConst_SDuplicateRegistration 64565
-#define Xml_XMLConst_SNoMatchingDOMVendor 64566
-#define Xml_XMLConst_SNoDOMNodeEx 64567
-#define Xml_XMLConst_SDOMNotSupported 64568
-#define Xml_XMLConst_SNodeExpected 64569
-#define Xml_XMLConst_SMSDOMNotInstalled 64570
-#define Xml_XMLConst_SNotActive 64571
-#define Xml_XMLConst_SNodeNotFound 64572
-#define Xml_XMLConst_SMissingNode 64573
-#define Xml_XMLConst_SNoAttributes 64574
-#define Xml_XMLConst_SInvalidNodeType 64575
+#define Soap_SOAPConst_SInvalidMinute 64528
+#define Soap_SOAPConst_SInvalidMillisecond 64529
+#define Soap_SOAPConst_SInvalidFractionalSecond 64530
+#define Soap_SOAPConst_SInvalidHourOffset 64531
+#define Soap_SOAPConst_SInvalidDuration 64532
+#define Soap_SOAPConst_SInvalidTimeOffset 64533
+#define Soap_SOAPConst_SInvalidDecimalString 64534
+#define Soap_SOAPConst_SNoSciNotation 64535
+#define Soap_SOAPConst_SNoNAN 64536
+#define Soap_SOAPConst_SInvalidBcd 64537
+#define Soap_SOAPConst_SBcdStringTooBig 64538
+#define Soap_SOAPConst_SInvalidHexValue 64539
+#define Soap_SOAPConst_SUnsupportedVariant 64540
+#define Soap_SOAPConst_SNoVarDispatch 64541
+#define Soap_SOAPConst_SNoErrorDispatch 64542
+#define Vcl_OleConst_SPropDlgCaption 64543
+#define Xml_XMLConst_SInvalidNodeType 64544
+#define Xml_XMLConst_SMismatchedRegItems 64545
+#define Xml_XMLConst_SNotSingleTextNode 64546
+#define Xml_XMLConst_SNoDOMParseOptions 64547
+#define Xml_XMLConst_SMissingItemTag 64548
+#define Xml_XMLConst_SNodeReadOnly 64549
+#define Xml_XMLConst_SNoRefresh 64550
+#define Xml_XMLConst_SMissingFileName 64551
+#define Xml_XMLConst_SLine 64552
+#define Soap_SOAPConst_SUnexpectedDataType 64553
+#define Soap_SOAPConst_SNoInterfacesInClass 64554
+#define Soap_SOAPConst_SVariantCastNotSupported 64555
+#define Soap_SOAPConst_SNoRTTI 64556
+#define Soap_SOAPConst_SNoRTTIParam 64557
+#define Soap_SOAPConst_SInvalidDateString 64558
+#define Soap_SOAPConst_SInvalidTimeString 64559
+#define ABSDecConst2_sFMT_HEXL 64560
+#define ABSDecConst2_sFMT_MIME64 64561
+#define ABSDecConst2_sFMT_UU 64562
+#define ABSDecConst2_sFMT_XX 64563
+#define ABSDecConst2_sInvalidKeySize 64564
+#define ABSDecConst2_sNotInitialized 64565
+#define Xml_XMLConst_SDuplicateRegistration 64566
+#define Xml_XMLConst_SNoMatchingDOMVendor 64567
+#define Xml_XMLConst_SNoDOMNodeEx 64568
+#define Xml_XMLConst_SDOMNotSupported 64569
+#define Xml_XMLConst_SNodeExpected 64570
+#define Xml_XMLConst_SMSDOMNotInstalled 64571
+#define Xml_XMLConst_SNotActive 64572
+#define Xml_XMLConst_SNodeNotFound 64573
+#define Xml_XMLConst_SMissingNode 64574
+#define Xml_XMLConst_SNoAttributes 64575
 #define dxLayoutStrs_sdxLayoutControlCustomizeFormGroupExpandButton 64576
 #define dxLayoutStrs_sdxLayoutControlCustomizeFormGroup 64577
 #define dxLayoutStrs_sdxLayoutControlCustomizeFormUngroup 64578
@@ -62,15 +63,15 @@
 #define dxLayoutStrs_sdxLayoutControlEditFormCancel 64580
 #define dxLayoutStrs_sdxLayoutControlCollapseButtonHint 64581
 #define dxLayoutStrs_sdxLayoutControlExpandButtonHint 64582
-#define dxLayoutStrs_sdxLayoutControlDesignerCaptionFormat 64583
-#define dxLayoutStrs_sdxLayoutControlCustomizeFormShowBorder 64584
-#define ABSDecConst2_sProtectionCircular 64585
-#define ABSDecConst2_sStringFormatExists 64586
-#define ABSDecConst2_sInvalidStringFormat 64587
-#define ABSDecConst2_sInvalidFormatString 64588
-#define ABSDecConst2_sFMT_COPY 64589
-#define ABSDecConst2_sFMT_HEX 64590
-#define ABSDecConst2_sFMT_HEXL 64591
+#define dxLayoutStrs_sdxLayoutControlHomeButtonHint 64583
+#define dxLayoutStrs_sdxLayoutControlDesignerCaptionFormat 64584
+#define dxLayoutStrs_sdxLayoutControlCustomizeFormShowBorder 64585
+#define ABSDecConst2_sProtectionCircular 64586
+#define ABSDecConst2_sStringFormatExists 64587
+#define ABSDecConst2_sInvalidStringFormat 64588
+#define ABSDecConst2_sInvalidFormatString 64589
+#define ABSDecConst2_sFMT_COPY 64590
+#define ABSDecConst2_sFMT_HEX 64591
 #define dxLayoutStrs_sdxLayoutControlCustomizeFormDirectionTabbed 64592
 #define dxLayoutStrs_sdxLayoutControlCustomizeFormTextPosition 64593
 #define dxLayoutStrs_sdxLayoutControlCustomizeFormTextPositionLeft 64594
@@ -1017,6 +1018,7 @@
 #define System_SysConst_SEndOfFile 65535
 STRINGTABLE
 BEGIN
+	Soap_SOAPConst_SInvalidMinute,	L"Invalid minute: %d"
 	Soap_SOAPConst_SInvalidMillisecond,	L"Invalid millisecond: %d"
 	Soap_SOAPConst_SInvalidFractionalSecond,	L"Invalid fractional second: %f"
 	Soap_SOAPConst_SInvalidHourOffset,	L"Invalid hour offset: %d"
@@ -1032,6 +1034,7 @@ BEGIN
 	Soap_SOAPConst_SNoVarDispatch,	L"varDispatch type not supported"
 	Soap_SOAPConst_SNoErrorDispatch,	L"varError type not supported"
 	Vcl_OleConst_SPropDlgCaption,	L"%s Properties"
+	Xml_XMLConst_SInvalidNodeType,	L"Invalid node type"
 	Xml_XMLConst_SMismatchedRegItems,	L"Mismatched paramaters to RegisterChildNodes"
 	Xml_XMLConst_SNotSingleTextNode,	L"Element \"%s\" does not contain a single text node"
 	Xml_XMLConst_SNoDOMParseOptions,	L"DOM Implementation does not support IDOMParseOptions"
@@ -1047,7 +1050,7 @@ BEGIN
 	Soap_SOAPConst_SNoRTTIParam,	L"Parameter %s on Method %s of Interface %s has no RTTI"
 	Soap_SOAPConst_SInvalidDateString,	L"Invalid date string: %s"
 	Soap_SOAPConst_SInvalidTimeString,	L"Invalid time string: %s"
-	Soap_SOAPConst_SInvalidMinute,	L"Invalid minute: %d"
+	ABSDecConst2_sFMT_HEXL,	L"Hexadecimal lowercase"
 	ABSDecConst2_sFMT_MIME64,	L"MIME Base 64"
 	ABSDecConst2_sFMT_UU,	L"UU Coding"
 	ABSDecConst2_sFMT_XX,	L"XX Coding"
@@ -1063,7 +1066,6 @@ BEGIN
 	Xml_XMLConst_SNodeNotFound,	L"Node \"%s\" not found"
 	Xml_XMLConst_SMissingNode,	L"IDOMNode required"
 	Xml_XMLConst_SNoAttributes,	L"Attributes are not supported on this node type"
-	Xml_XMLConst_SInvalidNodeType,	L"Invalid node type"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormGroupExpandButton,	L"Expand Button"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormGroup,	L"Group"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormUngroup,	L"Ungroup"
@@ -1071,6 +1073,7 @@ BEGIN
 	dxLayoutStrs_sdxLayoutControlEditFormCancel,	L"Cancel"
 	dxLayoutStrs_sdxLayoutControlCollapseButtonHint,	L"Click to expand"
 	dxLayoutStrs_sdxLayoutControlExpandButtonHint,	L"Click to collapse"
+	dxLayoutStrs_sdxLayoutControlHomeButtonHint,	L"Stop Float"
 	dxLayoutStrs_sdxLayoutControlDesignerCaptionFormat,	L"%s - Designer"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormShowBorder,	L"Show Border"
 	ABSDecConst2_sProtectionCircular,	L"Circular Protection detected, Protection Object is invalid."
@@ -1079,7 +1082,6 @@ BEGIN
 	ABSDecConst2_sInvalidFormatString,	L"Input can not be convert to %s Format."
 	ABSDecConst2_sFMT_COPY,	L"copy Input to Output"
 	ABSDecConst2_sFMT_HEX,	L"Hexadecimal"
-	ABSDecConst2_sFMT_HEXL,	L"Hexadecimal lowercase"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormDirectionTabbed,	L"Tabbed"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormTextPosition,	L"Caption Position"
 	dxLayoutStrs_sdxLayoutControlCustomizeFormTextPositionLeft,	L"Left"

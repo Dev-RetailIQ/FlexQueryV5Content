@@ -1,20 +1,23 @@
 ﻿[Main]
 Version=2
 
-[frmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.ViewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
 GroupFooters=2
 NewItemRow="False"
+DataRowHeight=0
+GroupRowHeight=0
+EditFormUseDefaultLayout="True"
 FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[frmQueryShow.viewTable/viewTableBASE_CURRENCY_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableBASE_CURRENCY_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=117
+Width=116
 AlignmentHorz=1
 Index=0
 Visible="True"
@@ -22,10 +25,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableBASE_CURRENCY_ABBR: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=134
+Width=129
 AlignmentHorz=0
 Index=1
 Visible="True"
@@ -33,10 +36,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableBASE_CURRENCY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=136
+Width=132
 AlignmentHorz=0
 Index=2
 Visible="True"
@@ -44,10 +47,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableCURRENCY_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableCURRENCY_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=79
+Width=84
 AlignmentHorz=1
 Index=3
 Visible="True"
@@ -55,7 +58,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableCURRENCY_ABBR: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableCURRENCY_ABBR: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=97
@@ -66,10 +69,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableCURRENCY_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableCURRENCY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=99
+Width=100
 AlignmentHorz=0
 Index=5
 Visible="True"
@@ -77,10 +80,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableRATE_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableRATE_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=69
+Width=72
 AlignmentHorz=0
 Index=6
 Visible="True"
@@ -88,10 +91,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEXCHANGE_RATE_TAKEN: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEXCHANGE_RATE_TAKEN: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=141
+Width=137
 AlignmentHorz=1
 Index=7
 Visible="True"
@@ -99,10 +102,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEXCHANGE_RATE_GIVEN: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEXCHANGE_RATE_GIVEN: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=138
+Width=137
 AlignmentHorz=1
 Index=8
 Visible="True"
@@ -110,10 +113,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_TAKEN: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableFOREIGN_CURRENCY_VALUE_TAKEN: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=202
+Width=195
 AlignmentHorz=1
 Index=9
 Visible="True"
@@ -121,14 +124,38 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableFOREIGN_CURRENCY_VALUE_GIVEN: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableFOREIGN_CURRENCY_VALUE_GIVEN: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=199
+Width=195
 AlignmentHorz=1
 Index=10
 Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
+=
+Column=""
+Format=""
+Kind="skCount"
+Position="spFooter"
+Tag=0
+FieldName=""
+DisplayText=""
+Sorted="False"
+VisibleForCustomization="True"
+
+[frmQueryShow.ViewTable/DefaultGroupSummaryItem0: TcxGridDBTableSummaryItem]
+=
+Column=""
+Format=""
+Kind="skCount"
+Position="spFooter"
+Tag=0
+FieldName=""
+DisplayText=""
+Sorted="False"
+VisibleForCustomization="True"
 

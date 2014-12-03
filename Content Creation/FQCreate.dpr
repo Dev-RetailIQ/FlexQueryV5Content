@@ -1,6 +1,7 @@
 program FQCreate;
 
 uses
+  EMemLeaks,
   Forms,
   umain in 'umain.pas' {frmMain},
   ufrmInfo in 'ufrmInfo.pas' {frmInfo};

@@ -23,6 +23,7 @@ object frmMain: TfrmMain
     DataBinding.DataSource = DataSource1
     Properties.ScrollBars = ssBoth
     TabOrder = 0
+    ExplicitLeft = 2
     Height = 661
     Width = 265
   end
@@ -349,7 +350,6 @@ object frmMain: TfrmMain
       PanelStyle.Active = True
       Style.BorderStyle = ebsNone
       TabOrder = 5
-      ExplicitTop = 345
       DesignSize = (
         543
         60)
@@ -519,7 +519,7 @@ object frmMain: TfrmMain
   end
   object ABSDatabase1: TABSDatabase
     CurrentVersion = '7.40 '
-    DatabaseFileName = 'Source\RP9\ERT.abs'
+    DatabaseFileName = 'Source\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
     Password = 'Ja*He!54Af'
