@@ -1,7 +1,7 @@
 ﻿[Main]
 Version=2
 
-[fmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.viewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
@@ -11,7 +11,7 @@ FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[fmQueryShow.viewTable/viewTableSBS_NO: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSBS_NO: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=38
@@ -22,7 +22,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableSBS_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSBS_NAME: TcxGridDBColumn]
 =
 GroupIndex=0
 Width=85
@@ -33,7 +33,7 @@ SortOrder="soAscending"
 SortIndex=-1
 WasVisibleBeforeGrouping="True"
 
-[fmQueryShow.viewTable/viewTablePREF_ID: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTablePREF_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=109
@@ -44,7 +44,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTablePREF_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTablePREF_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=366
@@ -55,7 +55,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTablePREF_VALUE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTablePREF_VALUE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=186
@@ -66,7 +66,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableVALUE_MANAGED_BY: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableVALUE_MANAGED_BY: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=120
@@ -77,7 +77,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableDEFAULT_VALUE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableDEFAULT_VALUE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=183
@@ -88,7 +88,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTablePREF_TYPE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTablePREF_TYPE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=67
@@ -99,7 +99,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTablePREF_SIZE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTablePREF_SIZE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=63
@@ -110,7 +110,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableTABLE_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableTABLE_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=76
@@ -121,7 +121,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTablePREF_MANAGED_BY: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTablePREF_MANAGED_BY: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=113
@@ -132,7 +132,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/DefaultGroupSummaryItem0: TcxGridDBTableSummaryItem]
+[frmQueryShow.viewTable/DefaultGroupSummaryItem0: TcxGridDBTableSummaryItem]
 =
 Column="viewTablePREF_ID"
 Format="COUNT=,0"

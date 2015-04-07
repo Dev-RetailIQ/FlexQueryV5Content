@@ -1,20 +1,23 @@
 ﻿[Main]
 Version=2
 
-[frmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.ViewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
 GroupFooters=2
 NewItemRow="False"
+DataRowHeight=0
+GroupRowHeight=0
+EditFormUseDefaultLayout="True"
 FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[frmQueryShow.viewTable/viewTableEC_CUST_HOME_SBS_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_HOME_SBS_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=85
+Width=35
 AlignmentHorz=0
 Index=0
 Visible="False"
@@ -22,7 +25,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_STORE_NO: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_STORE_NO: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -33,7 +36,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_REGION_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_REGION_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -44,10 +47,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_REGION_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_REGION_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=55
+Width=20
 AlignmentHorz=0
 Index=3
 Visible="False"
@@ -55,7 +58,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_SECTOR_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_SECTOR_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -66,10 +69,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_SID: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=71
+Width=124
 AlignmentHorz=1
 Index=5
 Visible="True"
@@ -77,131 +80,131 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_EXTERNAL_CUST_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
-AlignmentHorz=0
+Width=60
+AlignmentHorz=1
 Index=6
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_CLASS: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_UDF7: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
-AlignmentHorz=1
+Width=30
+AlignmentHorz=0
 Index=7
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_CLASS_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_UDF8: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=73
+Width=65
 AlignmentHorz=0
 Index=8
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_COMPANY_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_EXTERNAL_CUST_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
-AlignmentHorz=1
+AlignmentHorz=0
 Index=9
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_COMPANY_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_CLASS: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=160
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=10
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_TITLE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_CLASS_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=20
+AlignmentHorz=0
+Index=11
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_COMPANY_ID: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=20
+AlignmentHorz=1
+Index=12
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_COMPANY_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=70
+AlignmentHorz=0
+Index=13
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_TITLE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=67
 AlignmentHorz=0
-Index=11
-Visible="True"
-SortOrder="soNone"
-SortIndex=-1
-WasVisibleBeforeGrouping="False"
-
-[frmQueryShow.viewTable/viewTableEC_FIRST_NAME: TcxGridDBColumn]
-=
-GroupIndex=-1
-Width=129
-AlignmentHorz=0
-Index=12
-Visible="True"
-SortOrder="soNone"
-SortIndex=-1
-WasVisibleBeforeGrouping="False"
-
-[frmQueryShow.viewTable/viewTableEC_LAST_NAME: TcxGridDBColumn]
-=
-GroupIndex=-1
-Width=178
-AlignmentHorz=0
-Index=13
-Visible="True"
-SortOrder="soNone"
-SortIndex=-1
-WasVisibleBeforeGrouping="False"
-
-[frmQueryShow.viewTable/viewTableEC_FULL_NAME: TcxGridDBColumn]
-=
-GroupIndex=-1
-Width=233
-AlignmentHorz=0
 Index=14
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LAST_FIRST_NAME: TcxGridDBColumn]
-=
-GroupIndex=-1
-Width=233
-AlignmentHorz=0
-Index=15
-Visible="False"
-SortOrder="soNone"
-SortIndex=-1
-WasVisibleBeforeGrouping="False"
-
-[frmQueryShow.viewTable/viewTableEC_INFO1: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_FIRST_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=86
 AlignmentHorz=0
-Index=16
-Visible="False"
+Index=15
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_INFO2: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LAST_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=68
+Width=80
+AlignmentHorz=0
+Index=16
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_FULL_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=158
 AlignmentHorz=0
 Index=17
 Visible="False"
@@ -209,43 +212,43 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_PRICE_LEVEL: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LAST_FIRST_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
-AlignmentHorz=1
+Width=158
+AlignmentHorz=0
 Index=18
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CREDIT_LIMIT: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_INFO1: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=30
-AlignmentHorz=1
+Width=20
+AlignmentHorz=0
 Index=19
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CREDIT_USED: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_INFO2: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=24
-AlignmentHorz=1
+Width=38
+AlignmentHorz=0
 Index=20
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_STORE_CREDIT: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_PRICE_LEVEL: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=33
+Width=20
 AlignmentHorz=1
 Index=21
 Visible="False"
@@ -253,10 +256,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_DETAX: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CREDIT_LIMIT: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=24
 AlignmentHorz=1
 Index=22
 Visible="False"
@@ -264,7 +267,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_OPT_IN: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CREDIT_USED: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -275,18 +278,18 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_ENROLL_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_STORE_CREDIT: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
-AlignmentHorz=0
+Width=40
+AlignmentHorz=1
 Index=24
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_BALANCE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_DETAX: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -297,7 +300,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_ACCUMULATED: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_OPT_IN: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -308,18 +311,18 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_LVL_SID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_ENROLL_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
-AlignmentHorz=1
+AlignmentHorz=0
 Index=27
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_LVL_LOCKED: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_BALANCE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -330,7 +333,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_CENTRAL_STATUS: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_ACCUMULATED: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -341,7 +344,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LTY_OPT_IN_MANUAL: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_LVL_SID: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -352,7 +355,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ALLOW_POST: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_LVL_LOCKED: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -363,7 +366,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDR_NO: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_CENTRAL_STATUS: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -374,43 +377,43 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS1: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LTY_OPT_IN_MANUAL: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=225
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=33
-Visible="True"
+Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS2: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ALLOW_POST: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=160
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=34
-Visible="True"
+Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS3: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDR_NO: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=154
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=35
-Visible="True"
+Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS4: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS1: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=83
+Width=150
 AlignmentHorz=0
 Index=36
 Visible="True"
@@ -418,32 +421,32 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS5: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS2: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=197
 AlignmentHorz=0
 Index=37
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS6: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS3: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=127
 AlignmentHorz=0
 Index=38
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ZIP: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS4: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=63
+Width=37
 AlignmentHorz=0
 Index=39
 Visible="True"
@@ -451,65 +454,65 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_COUNTRY_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS5: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=214
+Width=20
 AlignmentHorz=0
 Index=40
-Visible="True"
+Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ALLOW_PHONE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS6: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
-AlignmentHorz=1
+AlignmentHorz=0
 Index=41
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_PHONE1: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ZIP: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=135
+Width=63
 AlignmentHorz=0
 Index=42
-Visible="False"
-SortOrder="soNone"
-SortIndex=-1
-WasVisibleBeforeGrouping="False"
-
-[frmQueryShow.viewTable/viewTableEC_PHONE2: TcxGridDBColumn]
-=
-GroupIndex=-1
-Width=199
-AlignmentHorz=0
-Index=43
-Visible="False"
-SortOrder="soNone"
-SortIndex=-1
-WasVisibleBeforeGrouping="False"
-
-[frmQueryShow.viewTable/viewTableEC_ALLOW_EMAIL: TcxGridDBColumn]
-=
-GroupIndex=-1
-Width=101
-AlignmentHorz=1
-Index=44
 Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_EMAIL_ADDR: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_COUNTRY_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=227
+Width=80
+AlignmentHorz=0
+Index=43
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_ALLOW_PHONE: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=20
+AlignmentHorz=1
+Index=44
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_PHONE1: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=81
 AlignmentHorz=0
 Index=45
 Visible="False"
@@ -517,10 +520,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_ADDRESS_EMAIL_ADDR: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_PHONE2: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=72
 AlignmentHorz=0
 Index=46
 Visible="False"
@@ -528,21 +531,21 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_MARK1: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ALLOW_EMAIL: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=31
-AlignmentHorz=0
+Width=108
+AlignmentHorz=1
 Index=47
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_MARK2: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_EMAIL_ADDR: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=32
+Width=208
 AlignmentHorz=0
 Index=48
 Visible="False"
@@ -550,51 +553,51 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_AR_FLAG: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_ADDRESS_EMAIL_ADDR: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
-AlignmentHorz=1
+AlignmentHorz=0
 Index=49
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_SEC_LVL: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_MARK1: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
-AlignmentHorz=1
+AlignmentHorz=0
 Index=50
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_TAX_AREA_ID: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_MARK2: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
-AlignmentHorz=1
+AlignmentHorz=0
 Index=51
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_CREATED_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_AR_FLAG: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=146
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=52
-Visible="True"
+Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_CMS: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_SEC_LVL: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -605,43 +608,43 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_CMS_POST_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_TAX_AREA_ID: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=132
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=54
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_FST_SALE_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_CREATED_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=132
+Width=138
 AlignmentHorz=0
 Index=55
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LST_SALE_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_CMS: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=132
-AlignmentHorz=0
+Width=20
+AlignmentHorz=1
 Index=56
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LST_RETURN_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_CMS_POST_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=132
+Width=138
 AlignmentHorz=0
 Index=57
 Visible="False"
@@ -649,32 +652,32 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_LST_SALE_AMT: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_FST_SALE_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=45
-AlignmentHorz=1
+Width=138
+AlignmentHorz=0
 Index=58
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_MODIFIED_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LST_SALE_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=132
 AlignmentHorz=0
 Index=59
-Visible="True"
+Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_UDF1_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LST_RETURN_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=64
+Width=132
 AlignmentHorz=0
 Index=60
 Visible="False"
@@ -682,32 +685,32 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_UDF2_DATE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_LST_SALE_AMT: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=64
-AlignmentHorz=0
+Width=46
+AlignmentHorz=1
 Index=61
 Visible="False"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_UDF3: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_MODIFIED_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=63
+Width=138
 AlignmentHorz=0
 Index=62
-Visible="False"
+Visible="True"
 SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_UDF4: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_UDF1_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=27
+Width=20
 AlignmentHorz=0
 Index=63
 Visible="False"
@@ -715,10 +718,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_UDF5: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_UDF2_DATE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=24
+Width=20
 AlignmentHorz=0
 Index=64
 Visible="False"
@@ -726,10 +729,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_UDF6: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_UDF3: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=27
+Width=28
 AlignmentHorz=0
 Index=65
 Visible="False"
@@ -737,10 +740,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_UDF7: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_UDF4: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=59
 AlignmentHorz=0
 Index=66
 Visible="False"
@@ -748,10 +751,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_UDF8: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_UDF5: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=68
 AlignmentHorz=0
 Index=67
 Visible="False"
@@ -759,10 +762,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX1: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_UDF6: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=54
+Width=65
 AlignmentHorz=0
 Index=68
 Visible="False"
@@ -770,10 +773,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX2: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX1: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=20
+Width=51
 AlignmentHorz=0
 Index=69
 Visible="False"
@@ -781,7 +784,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX3: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX2: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -792,7 +795,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX4: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX3: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -803,7 +806,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX5: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX4: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -814,7 +817,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX6: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX5: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -825,7 +828,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX7: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX6: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -836,7 +839,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX8: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX7: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -847,7 +850,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX9: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX8: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -858,7 +861,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX10: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX9: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -869,7 +872,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX11: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX10: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -880,7 +883,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_AUX12: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX11: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -891,10 +894,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_STORE_NAME: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_AUX12: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=111
+Width=20
 AlignmentHorz=0
 Index=80
 Visible="False"
@@ -902,10 +905,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_STORE_CODE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_STORE_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=24
+Width=72
 AlignmentHorz=0
 Index=81
 Visible="False"
@@ -913,10 +916,10 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/viewTableEC_CUST_GLOB_STORE_CODE: TcxGridDBColumn]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_STORE_CODE: TcxGridDBColumn]
 =
 GroupIndex=-1
-Width=54
+Width=24
 AlignmentHorz=0
 Index=82
 Visible="False"
@@ -924,7 +927,29 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[frmQueryShow.viewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
+[frmQueryShow.ViewTable/ViewTableEC_CUST_GLOB_STORE_CODE: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=20
+AlignmentHorz=0
+Index=83
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/ViewTableEC_CUST_ACTIVE: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=20
+AlignmentHorz=1
+Index=84
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[frmQueryShow.ViewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
 =
 Column=""
 Format=""
@@ -936,7 +961,7 @@ DisplayText=""
 Sorted="False"
 VisibleForCustomization="True"
 
-[frmQueryShow.viewTable/DefaultGroupSummaryItem0: TcxGridDBTableSummaryItem]
+[frmQueryShow.ViewTable/DefaultGroupSummaryItem0: TcxGridDBTableSummaryItem]
 =
 Column=""
 Format=""

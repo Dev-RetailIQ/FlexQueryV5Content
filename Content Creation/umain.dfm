@@ -23,7 +23,6 @@ object frmMain: TfrmMain
     DataBinding.DataSource = DataSource1
     Properties.ScrollBars = ssBoth
     TabOrder = 0
-    ExplicitLeft = 2
     Height = 661
     Width = 265
   end
@@ -157,6 +156,12 @@ object frmMain: TfrmMain
           DataBinding.FieldName = 'SID'
           Width = 39
         end
+        object cxGrid2DBTableView1Source_UID: TcxGridDBColumn
+          DataBinding.FieldName = 'Source_UID'
+        end
+        object cxGrid2DBTableView1BaseUID: TcxGridDBColumn
+          DataBinding.FieldName = 'Base_UID'
+        end
         object cxGrid2DBTableView1LastModified: TcxGridDBColumn
           DataBinding.FieldName = 'LastModified'
           Width = 84
@@ -253,9 +258,6 @@ object frmMain: TfrmMain
         object cxGrid2DBTableView1Info: TcxGridDBColumn
           DataBinding.FieldName = 'Info'
         end
-        object cxGrid2DBTableView1Source_UID: TcxGridDBColumn
-          DataBinding.FieldName = 'Source_UID'
-        end
         object cxGrid2DBTableView1Column1: TcxGridDBColumn
           Caption = 'oldDateRange'
           DataBinding.FieldName = 'Daterange?'
@@ -332,7 +334,6 @@ object frmMain: TfrmMain
       Height = 8
       AlignSplitter = salTop
       Control = cxGrid1
-      ExplicitTop = 344
     end
     object cxbUpdateAVersion: TcxButton
       Left = 398

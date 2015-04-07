@@ -1,7 +1,7 @@
 [Main]
 Version=1
 
-[fmQueryShow.viewTable: TcxGridDBTableView]
+[frmQueryShow.viewTable: TcxGridDBTableView]
 =
 Footer="True"
 GroupByBox="True"
@@ -11,7 +11,7 @@ FilterActive="False"
 Filter="Hex:FEFFFFFF0000000000"
 Version=1
 
-[fmQueryShow.viewTable/viewTableSBS_NO: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSBS_NO: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -22,7 +22,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableSTORE_NO: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSTORE_NO: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -33,7 +33,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableSTORE_CODE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSTORE_CODE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=32
@@ -44,7 +44,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableGLOB_STORE_CODE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableGLOB_STORE_CODE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -55,7 +55,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableVEND_CODE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableVEND_CODE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=103
@@ -66,7 +66,7 @@ SortOrder="soAscending"
 SortIndex=0
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableVEND_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableVEND_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=114
@@ -77,7 +77,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableSBS_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSBS_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=85
@@ -88,7 +88,7 @@ SortOrder="soAscending"
 SortIndex=1
 WasVisibleBeforeGrouping="True"
 
-[fmQueryShow.viewTable/viewTableSTORE_NAME: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSTORE_NAME: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=107
@@ -99,7 +99,7 @@ SortOrder="soAscending"
 SortIndex=2
 WasVisibleBeforeGrouping="True"
 
-[fmQueryShow.viewTable/viewTableACTIVE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableACTIVE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=20
@@ -110,7 +110,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableCOGS: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableCOGS: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=54
@@ -121,7 +121,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtOrigPrice: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtOrigPrice: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=69
@@ -132,7 +132,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtPrice: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtPrice: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=54
@@ -143,7 +143,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtOrigPWT: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtOrigPWT: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=70
@@ -154,7 +154,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtPWT: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtPWT: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=54
@@ -165,7 +165,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtTax: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtTax: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=45
@@ -176,7 +176,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableOrigMargin: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableOrigMargin: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=59
@@ -187,7 +187,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableMargin: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableMargin: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=48
@@ -198,7 +198,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableDisc: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableDisc: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=45
@@ -209,7 +209,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableQtySold: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableQtySold: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=45
@@ -220,7 +220,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAvgOH: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAvgOH: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=43
@@ -231,7 +231,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableOH_CMP_VALUE: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableOH_CMP_VALUE: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=54
@@ -242,7 +242,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAvgCMPOH: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAvgCMPOH: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=42
@@ -253,7 +253,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAvgPrice: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAvgPrice: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=45
@@ -264,7 +264,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAvgPWT: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAvgPWT: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=45
@@ -275,7 +275,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAVGCOGS: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAVGCOGS: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=99
@@ -286,7 +286,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAVGOrigMargin: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAVGOrigMargin: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=99
@@ -297,7 +297,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableAVGMargin: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableAVGMargin: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=99
@@ -308,7 +308,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtendedPrice: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtendedPrice: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=57
@@ -319,7 +319,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtendedTax: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtendedTax: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=51
@@ -330,7 +330,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableExtendedPricewithTax: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableExtendedPricewithTax: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=51
@@ -341,7 +341,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableMAX_ONHAND: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableMAX_ONHAND: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=39
@@ -352,7 +352,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/viewTableSALE_DAYS: TcxGridDBColumn]
+[frmQueryShow.viewTable/viewTableSALE_DAYS: TcxGridDBColumn]
 =
 GroupIndex=-1
 Width=39
@@ -363,7 +363,7 @@ SortOrder="soNone"
 SortIndex=-1
 WasVisibleBeforeGrouping="False"
 
-[fmQueryShow.viewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
+[frmQueryShow.viewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
 =
 Column="viewTableSBS_NAME"
 Format=""
