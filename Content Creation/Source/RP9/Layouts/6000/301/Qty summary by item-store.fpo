@@ -1,0 +1,21 @@
+1
+2
+0
+1
+1
+1
+0
+
+
+
+
+
+"STORE NAME",giDefault,10,stCount,svNone,0
+"Qty Sold",giDefault,10,stSum,svNone,0
+"ALU",giDefault,10,stCount,svNone,0
+"DESCRIPTION",giDefault,10,stSum,svNone,0
+"DESCRIPTION2",giDefault,10,stSum,svNone,0
+"ATTR",giDefault,10,stSum,svNone,0
+"SIZE",giDefault,10,stSum,svNone,0
+"MISC4",giDefault,10,stSum,svNone,0
+"INVN_ONHAND_QTY",giDefault,10,stSum,svNone,0

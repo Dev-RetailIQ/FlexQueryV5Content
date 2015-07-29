@@ -1,0 +1,124 @@
+﻿[Main]
+Version=2
+
+[fmQueryShow.viewTable: TcxGridDBTableView]
+=
+Footer="True"
+GroupByBox="True"
+GroupFooters=2
+NewItemRow="False"
+FilterActive="False"
+Filter="Hex:FEFFFFFF0000000000"
+Version=1
+
+[fmQueryShow.viewTable/viewTablebilltocustsid: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=0
+Index=0
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltocustnumber: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=156
+AlignmentHorz=0
+Index=1
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltocustcompany: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=0
+Index=2
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltofname: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=0
+Index=3
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltolname: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=0
+Index=4
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltotitle: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=0
+Index=5
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltofullname: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=203
+AlignmentHorz=0
+Index=6
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablebilltolastfirstname: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=203
+AlignmentHorz=0
+Index=7
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablecustsales: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=98
+AlignmentHorz=0
+Index=8
+Visible="True"
+SortOrder="soDescending"
+SortIndex=0
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/FooterSummaryItem0: TcxGridDBTableSummaryItem]
+=
+Column="viewTablecustsales"
+Format="$,0.00;-$,0.00"
+Kind="skSum"
+Position="spFooter"
+Tag=0
+FieldName=""
+DisplayText=""
+Sorted="False"
+VisibleForCustomization="True"
+

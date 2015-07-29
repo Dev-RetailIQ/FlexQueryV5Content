@@ -1,0 +1,17 @@
+0
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"SUB NAME",giDefault,10,stSum,svNone,0
+"STORE NAME",giDefault,10,stCount,svNone,0
+"INVOICE_DATE",giDefault,10,stSum,svNone,0
+"ASSOCIATE",giDefault,10,stSum,svNone,0
+"INV_EXT_NETT_PRICE",giDefault,10,stSum,svNone,0

@@ -112,6 +112,7 @@ type
     cxLabel1: TcxLabel;
     cxLabel2: TcxLabel;
     cxGrid2DBTableView1BaseUID: TcxGridDBColumn;
+    cxGrid1DBTableView1Alias_Group: TcxGridDBColumn;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);

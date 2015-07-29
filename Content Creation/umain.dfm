@@ -89,6 +89,10 @@ object frmMain: TfrmMain
         DataController.Summary.SummaryGroups = <>
         FilterRow.Visible = True
         OptionsView.Footer = True
+        object cxGrid1DBTableView1Alias_Group: TcxGridDBColumn
+          DataBinding.FieldName = 'Alias_Group'
+          Width = 62
+        end
         object cxGrid1DBTableView1Aqs_Alias: TcxGridDBColumn
           DataBinding.FieldName = 'Aqs_Alias'
           SortIndex = 0
@@ -519,7 +523,8 @@ object frmMain: TfrmMain
     Width = 185
   end
   object ABSDatabase1: TABSDatabase
-    CurrentVersion = '7.40 '
+    Connected = True
+    CurrentVersion = '7.50 '
     DatabaseFileName = 'Source\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
@@ -532,7 +537,7 @@ object frmMain: TfrmMain
     Top = 120
   end
   object ABSTable1: TABSTable
-    CurrentVersion = '7.40 '
+    CurrentVersion = '7.50 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -543,7 +548,7 @@ object frmMain: TfrmMain
     Top = 128
   end
   object tSourceQuery: TABSTable
-    CurrentVersion = '7.40 '
+    CurrentVersion = '7.50 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -758,7 +763,7 @@ object frmMain: TfrmMain
     Top = 448
   end
   object tAreas: TABSTable
-    CurrentVersion = '7.40 '
+    CurrentVersion = '7.50 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -773,7 +778,7 @@ object frmMain: TfrmMain
     Top = 416
   end
   object tAreaMembers: TABSTable
-    CurrentVersion = '7.40 '
+    CurrentVersion = '7.50 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -783,7 +788,7 @@ object frmMain: TfrmMain
     Top = 448
   end
   object qAreaListbyUID: TABSQuery
-    CurrentVersion = '7.40 '
+    CurrentVersion = '7.50 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False

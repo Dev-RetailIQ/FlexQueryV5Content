@@ -1,0 +1,16 @@
+0
+2
+1
+1
+1
+0
+0
+
+
+
+
+
+"INVOICE_DATE",giDateMonth,1,stSum,svNone,0
+"YEAR",giDefault,10,stSum,svNone,0
+"COMM_AMT",giDefault,10,stSum,svNone,0
+"COMM_CLERK_NAME",giDefault,10,stSum,svNone,0
