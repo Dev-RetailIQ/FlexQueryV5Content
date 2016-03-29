@@ -65,7 +65,7 @@ object frmMain: TfrmMain
     Width = 547
     object cxGrid1: TcxGrid
       Left = 2
-      Top = 41
+      Top = 65
       Width = 543
       Height = 304
       Align = alTop
@@ -127,9 +127,9 @@ object frmMain: TfrmMain
     end
     object cxGrid2: TcxGrid
       Left = 2
-      Top = 413
+      Top = 437
       Width = 543
-      Height = 246
+      Height = 222
       Align = alClient
       TabOrder = 1
       object cxGrid2DBTableView1: TcxGridDBTableView
@@ -304,10 +304,12 @@ object frmMain: TfrmMain
       Align = alTop
       Style.Edges = [bBottom]
       TabOrder = 2
+      ExplicitLeft = 6
+      ExplicitTop = -4
       DesignSize = (
         543
-        39)
-      Height = 39
+        63)
+      Height = 63
       Width = 543
       object cxButton1: TcxButton
         Left = 7
@@ -330,18 +332,37 @@ object frmMain: TfrmMain
         TabOrder = 1
         Width = 436
       end
+      object cxLabel3: TcxLabel
+        Left = 196
+        Top = 40
+        Caption = 'Release Date'
+      end
+      object cxDBTextEdit1: TcxDBTextEdit
+        Left = 69
+        Top = 36
+        DataBinding.DataField = 'Version'
+        DataBinding.DataSource = dsVersion
+        Properties.OnEditValueChanged = cxDBTextEdit1PropertiesEditValueChanged
+        TabOrder = 3
+        Width = 121
+      end
+      object Version: TcxLabel
+        Left = 4
+        Top = 40
+        Caption = 'Version'
+      end
     end
     object cxSplitter3: TcxSplitter
       Left = 2
-      Top = 345
+      Top = 369
       Width = 543
       Height = 8
       AlignSplitter = salTop
       Control = cxGrid1
     end
     object cxbUpdateAVersion: TcxButton
-      Left = 398
-      Top = 47
+      Left = 418
+      Top = 32
       Width = 123
       Height = 25
       Anchors = [akTop, akRight]
@@ -350,7 +371,7 @@ object frmMain: TfrmMain
     end
     object cxGroupBox3: TcxGroupBox
       Left = 2
-      Top = 353
+      Top = 377
       Align = alTop
       PanelStyle.Active = True
       Style.BorderStyle = ebsNone
@@ -482,7 +503,7 @@ object frmMain: TfrmMain
       end
       object btnEditInfo: TcxButton
         Left = 4
-        Top = 1
+        Top = 2
         Width = 75
         Height = 25
         Caption = 'Edit Info'
@@ -512,6 +533,15 @@ object frmMain: TfrmMain
         Transparent = True
       end
     end
+    object cxDBDateEdit1: TcxDBDateEdit
+      Left = 272
+      Top = 38
+      DataBinding.DataField = 'Released'
+      DataBinding.DataSource = dsVersion
+      Properties.ImmediatePost = True
+      TabOrder = 6
+      Width = 121
+    end
   end
   object popupMemoEdit: TcxMemo
     Left = 880
@@ -523,7 +553,6 @@ object frmMain: TfrmMain
     Width = 185
   end
   object ABSDatabase1: TABSDatabase
-    Connected = True
     CurrentVersion = '7.50 '
     DatabaseFileName = 'Source\RP9\RP9.abs'
     DatabaseName = 'FQContent'
@@ -749,8 +778,8 @@ object frmMain: TfrmMain
       end>
     TableName = 'QueryRegister'
     Exclusive = False
-    Left = 664
-    Top = 456
+    Left = 624
+    Top = 440
   end
   object DataSource1: TDataSource
     DataSet = ABSTable1
@@ -813,5 +842,21 @@ object frmMain: TfrmMain
         Name = 'S_UID'
         ParamType = ptUnknown
       end>
+  end
+  object tVersion: TABSTable
+    CurrentVersion = '7.50 '
+    DatabaseName = 'FQContent'
+    InMemory = False
+    ReadOnly = False
+    BeforePost = ABSTable1BeforePost
+    TableName = 'Version'
+    Exclusive = False
+    Left = 552
+    Top = 152
+  end
+  object dsVersion: TDataSource
+    DataSet = tVersion
+    Left = 616
+    Top = 160
   end
 end

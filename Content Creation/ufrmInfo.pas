@@ -22,7 +22,9 @@ uses
   cxMemo, cxRichEdit, cxDBRichEdit, cxGridLevel, cxGridCustomTableView,
   cxGridTableView, cxGridDBTableView, cxClasses, cxGridCustomView, cxGrid,
   Vcl.StdCtrls, cxButtons, cxSplitter, strutils, dxSkinMetropolis,
-  dxSkinMetropolisDark, dxSkinOffice2013DarkGray, dxSkinOffice2013LightGray;
+  dxSkinMetropolisDark, dxSkinOffice2013DarkGray, dxSkinOffice2013LightGray,
+  dxSkinOffice2016Colorful, dxSkinOffice2016Dark, dxSkinVisualStudio2013Blue,
+  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light, cxLabel;
 
 type
   TfrmInfo = class(TForm)
@@ -73,6 +75,7 @@ type
     dbimageScreenshot: TcxDBImage;
     DBMemoFieldNames: TcxDBMemo;
     dsfieldnames: TDataSource;
+    labScreenshot: TcxLabel;
     procedure cxButton1Click(Sender: TObject);
     procedure cxGrid2DBTableView1FocusedRecordChanged(
       Sender: TcxCustomGridTableView; APrevFocusedRecord,

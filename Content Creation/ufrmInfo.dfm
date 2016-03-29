@@ -192,6 +192,8 @@ object frmInfo: TfrmInfo
     Align = alClient
     Caption = 'Query Information'
     TabOrder = 3
+    ExplicitLeft = 535
+    ExplicitTop = -6
     Height = 615
     Width = 585
     object dbricheditInfo: TcxDBRichEdit
@@ -204,17 +206,16 @@ object frmInfo: TfrmInfo
       Properties.HideSelection = False
       Properties.ScrollBars = ssBoth
       TabOrder = 0
-      ExplicitLeft = 6
       Height = 353
       Width = 581
     end
     object dbimageScreenshot: TcxDBImage
       Left = 6
-      Top = 377
+      Top = 384
       DataBinding.DataField = 'Screenshot'
       DataBinding.DataSource = dsInfo
       TabOrder = 1
-      Height = 232
+      Height = 225
       Width = 355
     end
     object DBMemoFieldNames: TcxDBMemo
@@ -227,13 +228,19 @@ object frmInfo: TfrmInfo
       Height = 232
       Width = 215
     end
+    object labScreenshot: TcxLabel
+      Left = 7
+      Top = 368
+      Caption = 'Screenshot'
+      Transparent = True
+    end
   end
   object DBInfo: TABSDatabase
     Connected = True
-    CurrentVersion = '7.30 '
+    CurrentVersion = '7.50 '
     DatabaseFileName = 
-      'D:\GIT Workspace\FlexQuery Content\Content Creation\RP9\RP9Info.' +
-      'ABS'
+      'D:\GIT Workspace\FlexQuery Content\Content Creation\Source\RP9\R' +
+      'P9Info.ABS'
     DatabaseName = 'DBSourceInfo'
     Exclusive = False
     Password = 'Ja*He!54Af'
@@ -245,7 +252,7 @@ object frmInfo: TfrmInfo
     Top = 72
   end
   object tInfo: TABSTable
-    CurrentVersion = '7.30 '
+    CurrentVersion = '7.50 '
     DatabaseName = 'DBSourceInfo'
     InMemory = False
     ReadOnly = False
@@ -264,10 +271,6 @@ object frmInfo: TfrmInfo
       item
         Name = 'Screenshot'
         DataType = ftGraphic
-      end
-      item
-        Name = 'FieldList'
-        DataType = ftWideMemo
       end>
     TableName = 'QueryInfo'
     Exclusive = False

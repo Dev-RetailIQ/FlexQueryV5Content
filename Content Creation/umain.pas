@@ -25,7 +25,9 @@ uses
   dxSkinOffice2013White,
    uVIQUtils, cxLookupEdit, cxDBLookupEdit, cxDBLookupComboBox, ufrminfo,
   dxSkinMetropolis, dxSkinMetropolisDark, dxSkinOffice2013DarkGray,
-  dxSkinOffice2013LightGray, strutils, cxLabel;
+  dxSkinOffice2013LightGray, strutils, cxLabel, cxCalendar,
+  dxSkinOffice2016Colorful, dxSkinOffice2016Dark, dxSkinVisualStudio2013Blue,
+  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light;
 
 
 type
@@ -113,6 +115,12 @@ type
     cxLabel2: TcxLabel;
     cxGrid2DBTableView1BaseUID: TcxGridDBColumn;
     cxGrid1DBTableView1Alias_Group: TcxGridDBColumn;
+    tVersion: TABSTable;
+    dsVersion: TDataSource;
+    cxLabel3: TcxLabel;
+    cxDBDateEdit1: TcxDBDateEdit;
+    cxDBTextEdit1: TcxDBTextEdit;
+    Version: TcxLabel;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);
@@ -124,6 +132,7 @@ type
     procedure cxbDeleteClick(Sender: TObject);
     procedure btnEditInfoClick(Sender: TObject);
     procedure FormShow(Sender: TObject);
+    procedure cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
   private
     { Private declarations }
 
@@ -142,13 +151,15 @@ implementation
 procedure TfrmMain.ABSTable1BeforePost(DataSet: TDataSet);
 begin
   absTable1.FieldByName('LastModified').asDateTime := now;
+  absTable1.FieldByName('Version').asString :=  tVersion.FieldByName('Version').AsString;
 end;
 
 procedure TfrmMain.tSourceQueryBeforePost(DataSet: TDataSet);
 begin
   if not tSourceQuery.Active then
    tSourceQuery.Open;
-   tSourceQuery.FieldByName('LastModified').asDateTime := Date;
+   tSourceQuery.FieldByName('LastModified').asDateTime := now;
+   tSourceQuery.FieldByName('Version').asString :=  tVersion.FieldByName('Version').AsString;
    if tSourceQuery.FieldByName('Source_UID').asString = '' then
      tSourceQuery.FieldByName('Source_UID').asString := GetGUID;
 
@@ -226,6 +237,16 @@ begin
   end;
 end;
 
+procedure TfrmMain.cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
+begin
+  if cxDBTextEdit1.Text <> tVersion.FieldByName('Version').AsString then
+  begin
+    tVersion.Edit;
+    tVersion.FieldByName('Version').AsString := cxDBTextEdit1.Text;
+    tVersion.Post;
+  end;
+end;
+
 procedure TfrmMain.cxGrid2DBTableView1FocusedRecordChanged(
   Sender: TcxCustomGridTableView; APrevFocusedRecord,
   AFocusedRecord: TcxCustomGridRecord; ANewItemRecordFocusingChanged: Boolean);
@@ -243,11 +264,26 @@ end;
 procedure TfrmMain.cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
 begin
   //showmessage(cxShellCombobox1.AbsolutePath);
-  absDatabase1.Close;
+   abstable1.Close;
+   try
+     tSourceQuery.Close;
+   except on e: Exception do
+    showmessage('Error Closing SourceQueryTable: ' + e.Message);
+  end;
+    tAreas.Close;
+    tVersion.Close;
+  try
+
+    absDatabase1.Close;
+  except on e: Exception do
+    showmessage('Error Closing database: ' + e.Message);
+  end;
   absDatabase1.DatabaseFileName := cxShellCombobox1.AbsolutePath;
   absDatabase1.Open;
   abstable1.Open;
   tSourceQuery.Open;
+  tAreas.Open;
+  tVersion.Open;
 end;
 
 procedure TfrmMain.FormShow(Sender: TObject);
@@ -257,6 +293,7 @@ begin
  absTable1.Open;
  tSourceQuery.Open;
  tareas.Open;
+ tVersion.Open;
  try
    //cxShellCombobox1.AbsolutePath := includeTrailingPathDelimiter(extractFilePath(paramstr(0))) + AbsDatabase1.DatabaseFileName;
  except on e: Exception do
