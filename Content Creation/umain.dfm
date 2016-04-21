@@ -12,6 +12,7 @@ object frmMain: TfrmMain
   Font.Style = []
   OldCreateOrder = False
   Position = poScreenCenter
+  OnCreate = FormCreate
   OnShow = FormShow
   PixelsPerInch = 96
   TextHeight = 13
@@ -132,11 +133,12 @@ object frmMain: TfrmMain
       Height = 222
       Align = alClient
       TabOrder = 1
+      ExplicitLeft = 6
+      ExplicitTop = 436
       object cxGrid2DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
         Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
-        OnFocusedRecordChanged = cxGrid2DBTableView1FocusedRecordChanged
         DataController.DataSource = dsSourceQueries
         DataController.Summary.DefaultGroupSummaryItems = <
           item
@@ -304,8 +306,6 @@ object frmMain: TfrmMain
       Align = alTop
       Style.Edges = [bBottom]
       TabOrder = 2
-      ExplicitLeft = 6
-      ExplicitTop = -4
       DesignSize = (
         543
         63)
@@ -327,6 +327,7 @@ object frmMain: TfrmMain
         Properties.FileMask = '*.abs'
         Properties.Root.BrowseFolder = bfDrives
         Properties.ShowFullPath = sfpAlways
+        Properties.StoreRelativePath = False
         Properties.ViewOptions = [scvoShowFiles]
         Properties.OnEditValueChanged = cxShellComboBox1PropertiesEditValueChanged
         TabOrder = 1

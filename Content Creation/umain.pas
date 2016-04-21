@@ -133,6 +133,7 @@ type
     procedure btnEditInfoClick(Sender: TObject);
     procedure FormShow(Sender: TObject);
     procedure cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
   private
     { Private declarations }
 
@@ -156,6 +157,8 @@ end;
 
 procedure TfrmMain.tSourceQueryBeforePost(DataSet: TDataSet);
 begin
+  if not Tversion.Active then
+    tVersion.Open;
   if not tSourceQuery.Active then
    tSourceQuery.Open;
    tSourceQuery.FieldByName('LastModified').asDateTime := now;
@@ -264,6 +267,9 @@ end;
 procedure TfrmMain.cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
 begin
   //showmessage(cxShellCombobox1.AbsolutePath);
+  if not fileExists(cxShellComboBox1.AbsolutePath) then
+    Exit;
+
    abstable1.Close;
    try
      tSourceQuery.Close;
@@ -272,6 +278,7 @@ begin
   end;
     tAreas.Close;
     tVersion.Close;
+    qAreaListbyUID.Close;
   try
 
     absDatabase1.Close;
@@ -280,10 +287,17 @@ begin
   end;
   absDatabase1.DatabaseFileName := cxShellCombobox1.AbsolutePath;
   absDatabase1.Open;
+
   abstable1.Open;
   tSourceQuery.Open;
   tAreas.Open;
   tVersion.Open;
+  qAreaListbyUID.Open;
+end;
+
+procedure TfrmMain.FormCreate(Sender: TObject);
+begin
+  cxShellComboBox1.AbsolutePath := includeTrailingPathDelimiter(extractFilePath(paramstr(0)))+ 'Source\RP9\RP9.abs';
 end;
 
 procedure TfrmMain.FormShow(Sender: TObject);

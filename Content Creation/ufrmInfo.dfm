@@ -192,8 +192,6 @@ object frmInfo: TfrmInfo
     Align = alClient
     Caption = 'Query Information'
     TabOrder = 3
-    ExplicitLeft = 535
-    ExplicitTop = -6
     Height = 615
     Width = 585
     object dbricheditInfo: TcxDBRichEdit
@@ -236,11 +234,8 @@ object frmInfo: TfrmInfo
     end
   end
   object DBInfo: TABSDatabase
-    Connected = True
     CurrentVersion = '7.50 '
-    DatabaseFileName = 
-      'D:\GIT Workspace\FlexQuery Content\Content Creation\Source\RP9\R' +
-      'P9Info.ABS'
+    DatabaseFileName = 'Source\RP9\RP9Info.ABS'
     DatabaseName = 'DBSourceInfo'
     Exclusive = False
     Password = 'Ja*He!54Af'
@@ -256,7 +251,6 @@ object frmInfo: TfrmInfo
     DatabaseName = 'DBSourceInfo'
     InMemory = False
     ReadOnly = False
-    Active = True
     StoreDefs = True
     FieldDefs = <
       item
