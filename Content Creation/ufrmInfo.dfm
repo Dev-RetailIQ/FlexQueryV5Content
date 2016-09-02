@@ -234,6 +234,7 @@ object frmInfo: TfrmInfo
     end
   end
   object DBInfo: TABSDatabase
+    Connected = True
     CurrentVersion = '7.50 '
     DatabaseFileName = 'Source\RP9\RP9Info.ABS'
     DatabaseName = 'DBSourceInfo'

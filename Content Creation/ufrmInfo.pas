@@ -107,6 +107,9 @@ procedure TfrmInfo.cxGrid2DBTableView1FocusedRecordChanged(
   Sender: TcxCustomGridTableView; APrevFocusedRecord,
   AFocusedRecord: TcxCustomGridRecord; ANewItemRecordFocusingChanged: Boolean);
 begin
+ if not tInfo.Active then
+   tInfo.Open;
+
  if not tInfo.Locate('Source_UID', frmMain.tSourceQuery.FieldbyName('Source_UID').asString, []) then
  begin
    tInfo.Append;

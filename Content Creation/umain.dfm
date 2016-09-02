@@ -75,6 +75,7 @@ object frmMain: TfrmMain
         Navigator.Buttons.CustomButtons = <>
         Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
+        FindPanel.DisplayMode = fpdmManual
         DataController.DataSource = DataSource1
         DataController.Summary.DefaultGroupSummaryItems = <
           item
@@ -133,12 +134,11 @@ object frmMain: TfrmMain
       Height = 222
       Align = alClient
       TabOrder = 1
-      ExplicitLeft = 6
-      ExplicitTop = 436
       object cxGrid2DBTableView1: TcxGridDBTableView
         Navigator.Buttons.CustomButtons = <>
         Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
+        FindPanel.DisplayMode = fpdmManual
         DataController.DataSource = dsSourceQueries
         DataController.Summary.DefaultGroupSummaryItems = <
           item
