@@ -27,7 +27,8 @@ uses
   dxSkinMetropolis, dxSkinMetropolisDark, dxSkinOffice2013DarkGray,
   dxSkinOffice2013LightGray, strutils, cxLabel, cxCalendar,
   dxSkinOffice2016Colorful, dxSkinOffice2016Dark, dxSkinVisualStudio2013Blue,
-  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light;
+  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light, sSkinProvider,
+  sSkinManager, dxSkinsdxStatusBarPainter, dxStatusBar;
 
 
 type
@@ -121,6 +122,12 @@ type
     cxDBDateEdit1: TcxDBDateEdit;
     cxDBTextEdit1: TcxDBTextEdit;
     Version: TcxLabel;
+    cxButton2: TcxButton;
+    cxButton3: TcxButton;
+    cbSkinSelector: TcxComboBox;
+    sSkinManager1: TsSkinManager;
+    sSkinProvider1: TsSkinProvider;
+    dxStatusBar1: TdxStatusBar;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);
@@ -134,6 +141,7 @@ type
     procedure FormShow(Sender: TObject);
     procedure cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
     procedure FormCreate(Sender: TObject);
+    procedure cxButton3Click(Sender: TObject);
   private
     { Private declarations }
 
@@ -240,14 +248,16 @@ begin
   end;
 end;
 
+procedure TfrmMain.cxButton3Click(Sender: TObject);
+begin
+
+   cxdbtextEdit1.PostEditValue;
+
+end;
+
 procedure TfrmMain.cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
 begin
-  if cxDBTextEdit1.Text <> tVersion.FieldByName('Version').AsString then
-  begin
-    tVersion.Edit;
-    tVersion.FieldByName('Version').AsString := cxDBTextEdit1.Text;
-    tVersion.Post;
-  end;
+  cxdbtextEdit1.PostEditValue;
 end;
 
 procedure TfrmMain.cxGrid2DBTableView1FocusedRecordChanged(
@@ -302,7 +312,7 @@ end;
 
 procedure TfrmMain.FormShow(Sender: TObject);
 begin
-
+  //cbSkinSelector.Properties.Items.Text := SkinProvider1.
   absDatabase1.Open;
  absTable1.Open;
  tSourceQuery.Open;
