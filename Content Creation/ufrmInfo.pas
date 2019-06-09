@@ -24,7 +24,9 @@ uses
   Vcl.StdCtrls, cxButtons, cxSplitter, strutils, dxSkinMetropolis,
   dxSkinMetropolisDark, dxSkinOffice2013DarkGray, dxSkinOffice2013LightGray,
   dxSkinOffice2016Colorful, dxSkinOffice2016Dark, dxSkinVisualStudio2013Blue,
-  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light, cxLabel;
+  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light, cxLabel,
+  dxSkinTheBezier, dxDateRanges,
+  cxDataControllerConditionalFormattingRulesManagerDialog;
 
 type
   TfrmInfo = class(TForm)
@@ -72,10 +74,7 @@ type
     DBInfo: TABSDatabase;
     tInfo: TABSTable;
     dsInfo: TDataSource;
-    dbimageScreenshot: TcxDBImage;
-    DBMemoFieldNames: TcxDBMemo;
     dsfieldnames: TDataSource;
-    labScreenshot: TcxLabel;
     procedure cxButton1Click(Sender: TObject);
     procedure cxGrid2DBTableView1FocusedRecordChanged(
       Sender: TcxCustomGridTableView; APrevFocusedRecord,

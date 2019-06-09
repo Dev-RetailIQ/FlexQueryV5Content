@@ -27,14 +27,15 @@ uses
   dxSkinMetropolis, dxSkinMetropolisDark, dxSkinOffice2013DarkGray,
   dxSkinOffice2013LightGray, strutils, cxLabel, cxCalendar,
   dxSkinOffice2016Colorful, dxSkinOffice2016Dark, dxSkinVisualStudio2013Blue,
-  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light, sSkinProvider,
-  sSkinManager, dxSkinsdxStatusBarPainter, dxStatusBar;
+  dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light,
+   dxSkinsdxStatusBarPainter, dxStatusBar,
+  cxDataControllerConditionalFormattingRulesManagerDialog, dxSkinTheBezier,
+  dxSkinsForm, dxDateRanges;
 
 
 type
   TfrmMain = class(TForm)
     cxDBMemo1: TcxDBMemo;
-    cxDBMemo2: TcxDBMemo;
     cxSplitter1: TcxSplitter;
     cxSplitter2: TcxSplitter;
     cxGroupBox1: TcxGroupBox;
@@ -53,13 +54,6 @@ type
     tSourceQuery: TABSTable;
     DataSource1: TDataSource;
     dsSourceQueries: TDataSource;
-    cxGrid1DBTableView1Aqs_Alias: TcxGridDBColumn;
-    cxGrid1DBTableView1Alias_Type: TcxGridDBColumn;
-    cxGrid1DBTableView1Aqs_Query: TcxGridDBColumn;
-    cxGrid1DBTableView1App: TcxGridDBColumn;
-    cxGrid1DBTableView1Owner: TcxGridDBColumn;
-    cxGrid1DBTableView1Version: TcxGridDBColumn;
-    cxGrid1DBTableView1Prefilter_Prefix: TcxGridDBColumn;
     cxGrid2DBTableView1ID: TcxGridDBColumn;
     cxGrid2DBTableView1SID: TcxGridDBColumn;
     cxGrid2DBTableView1Class: TcxGridDBColumn;
@@ -115,7 +109,6 @@ type
     cxLabel1: TcxLabel;
     cxLabel2: TcxLabel;
     cxGrid2DBTableView1BaseUID: TcxGridDBColumn;
-    cxGrid1DBTableView1Alias_Group: TcxGridDBColumn;
     tVersion: TABSTable;
     dsVersion: TDataSource;
     cxLabel3: TcxLabel;
@@ -125,9 +118,20 @@ type
     cxButton2: TcxButton;
     cxButton3: TcxButton;
     cbSkinSelector: TcxComboBox;
-    sSkinManager1: TsSkinManager;
-    sSkinProvider1: TsSkinProvider;
     dxStatusBar1: TdxStatusBar;
+    dxSkinController1: TdxSkinController;
+    cxGrid1DBTableView1Alias_Group: TcxGridDBColumn;
+    cxGrid1DBTableView1Aqs_Alias: TcxGridDBColumn;
+    cxGrid1DBTableView1Alias_Type: TcxGridDBColumn;
+    cxGrid1DBTableView1Aqs_Query: TcxGridDBColumn;
+    cxGrid1DBTableView1App: TcxGridDBColumn;
+    cxGrid1DBTableView1Owner: TcxGridDBColumn;
+    cxGrid1DBTableView1Version: TcxGridDBColumn;
+    cxGrid1DBTableView1Prefilter_Prefix: TcxGridDBColumn;
+    cxGrid1DBTableView1LastModified: TcxGridDBColumn;
+    cxGrid1DBTableView1Info: TcxGridDBColumn;
+    cxDBMemo2: TcxDBMemo;
+    cxGrid1DBTableView1SQLType: TcxGridDBColumn;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);
@@ -142,6 +146,8 @@ type
     procedure cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
     procedure FormCreate(Sender: TObject);
     procedure cxButton3Click(Sender: TObject);
+    procedure cxGrid1DBTableView1InfoPropertiesInitPopup(Sender: TObject);
+    procedure cxGrid1DBTableView1InfoPropertiesCloseUp(Sender: TObject);
   private
     { Private declarations }
 
@@ -257,7 +263,27 @@ end;
 
 procedure TfrmMain.cxDBTextEdit1PropertiesEditValueChanged(Sender: TObject);
 begin
-  cxdbtextEdit1.PostEditValue;
+  //cxdbtextEdit1.PostEditValue;
+  if tVersion.State = dsEdit then
+    tversion.Post;
+end;
+
+procedure TfrmMain.cxGrid1DBTableView1InfoPropertiesCloseUp(Sender: TObject);
+begin
+  if ABSTable1.FieldByName('Info').AsString <> popupMemoEdit.Lines.Text then
+  begin
+    if messagedlg('Save?',mtConfirmation, mbOKCancel, 0) = mrOK then
+    begin
+      ABSTable1.Edit;
+      ABSTable1.FieldByName('Info').AsString := popupMemoEdit.Lines.Text;
+      ABSTable1.Post;
+    end;
+  end;
+end;
+
+procedure TfrmMain.cxGrid1DBTableView1InfoPropertiesInitPopup(Sender: TObject);
+begin
+  popupMemoEdit.Lines.Text := absTable1.FieldByName('Info').AsString;
 end;
 
 procedure TfrmMain.cxGrid2DBTableView1FocusedRecordChanged(
@@ -307,7 +333,9 @@ end;
 
 procedure TfrmMain.FormCreate(Sender: TObject);
 begin
-  cxShellComboBox1.AbsolutePath := includeTrailingPathDelimiter(extractFilePath(paramstr(0)))+ 'Source\RP9\RP9.abs';
+  cxShellComboBox1.AbsolutePath := includeTrailingPathDelimiter(extractFilePath(paramstr(0)))+ 'Source\RP9\rp9.abs';
+  cxdbTextEdit1.Properties.ImmediatePost := True;
+
 end;
 
 procedure TfrmMain.FormShow(Sender: TObject);
@@ -336,7 +364,9 @@ begin
   begin
 
     AreaStringList := tStringList.Create;
-    qAreaListbyUID.ParamByName('S_UID').AsString := tSourceQuery.FieldByName('Source_UID').AsString;
+    //qAreaListbyUID.ParamByName('S_UID').AsString := tSourceQuery.FieldByName('Source_UID').AsString;
+    qAreaListbyUID.Close;
+    qAreaListbyUID.SQL[8] := 'WHERE AreaMembers.Source_UID=' + #39 + tSourceQuery.FieldByName('Source_UID').AsString + #39;
     qAreaListbyUID.Open;
     qAreaListbyUID.First;
     while not qAreaListbyUID.Eof do

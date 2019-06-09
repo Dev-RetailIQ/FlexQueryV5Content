@@ -41,10 +41,10 @@ object frmInfo: TfrmInfo
     Height = 615
     Width = 529
     object cxGrid2: TcxGrid
-      Left = 2
-      Top = 18
-      Width = 525
-      Height = 595
+      Left = 4
+      Top = 16
+      Width = 521
+      Height = 583
       Align = alClient
       TabOrder = 0
       object cxGrid2DBTableView1: TcxGridDBTableView
@@ -182,60 +182,39 @@ object frmInfo: TfrmInfo
   object cxSplitter1: TcxSplitter
     Left = 529
     Top = 0
-    Width = 8
+    Width = 10
     Height = 615
     Control = cxGroupBox2
   end
   object cxGroupBox3: TcxGroupBox
-    Left = 537
+    Left = 539
     Top = 0
     Align = alClient
     Caption = 'Query Information'
     TabOrder = 3
+    ExplicitLeft = 545
+    ExplicitTop = -6
     Height = 615
-    Width = 585
+    Width = 583
     object dbricheditInfo: TcxDBRichEdit
-      Left = 2
-      Top = 18
-      Align = alTop
+      Left = 4
+      Top = 16
+      Align = alClient
       DataBinding.DataField = 'QueryInfo'
       DataBinding.DataSource = dsInfo
+      Properties.AllowObjects = True
       Properties.HideScrollBars = False
       Properties.HideSelection = False
       Properties.ScrollBars = ssBoth
+      Properties.SelectionBar = True
       TabOrder = 0
-      Height = 353
-      Width = 581
-    end
-    object dbimageScreenshot: TcxDBImage
-      Left = 6
-      Top = 384
-      DataBinding.DataField = 'Screenshot'
-      DataBinding.DataSource = dsInfo
-      TabOrder = 1
-      Height = 225
-      Width = 355
-    end
-    object DBMemoFieldNames: TcxDBMemo
-      Left = 367
-      Top = 377
-      DataBinding.DataField = 'ColumnNames'
-      DataBinding.DataSource = dsfieldnames
-      Properties.ScrollBars = ssBoth
-      TabOrder = 2
-      Height = 232
-      Width = 215
-    end
-    object labScreenshot: TcxLabel
-      Left = 7
-      Top = 368
-      Caption = 'Screenshot'
-      Transparent = True
+      ExplicitHeight = 353
+      Height = 583
+      Width = 575
     end
   end
   object DBInfo: TABSDatabase
-    Connected = True
-    CurrentVersion = '7.50 '
+    CurrentVersion = '7.90 '
     DatabaseFileName = 'Source\RP9\RP9Info.ABS'
     DatabaseName = 'DBSourceInfo'
     Exclusive = False
@@ -248,7 +227,7 @@ object frmInfo: TfrmInfo
     Top = 72
   end
   object tInfo: TABSTable
-    CurrentVersion = '7.50 '
+    CurrentVersion = '7.90 '
     DatabaseName = 'DBSourceInfo'
     InMemory = False
     ReadOnly = False
