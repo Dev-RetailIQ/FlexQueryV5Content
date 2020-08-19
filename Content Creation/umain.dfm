@@ -2,7 +2,7 @@ object frmMain: TfrmMain
   Left = 0
   Top = 0
   Caption = 'FlexQuery Content Creation Assistant'
-  ClientHeight = 661
+  ClientHeight = 754
   ClientWidth = 1484
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -12,6 +12,8 @@ object frmMain: TfrmMain
   Font.Style = []
   OldCreateOrder = False
   Position = poScreenCenter
+  ShowHint = True
+  WindowState = wsMaximized
   OnCreate = FormCreate
   OnShow = FormShow
   PixelsPerInch = 96
@@ -28,38 +30,29 @@ object frmMain: TfrmMain
     StyleFocused.LookAndFeel.NativeStyle = False
     StyleHot.LookAndFeel.NativeStyle = False
     TabOrder = 0
-    Height = 641
+    Height = 689
     Width = 265
   end
   object cxSplitter1: TcxSplitter
     Left = 265
     Top = 0
     Width = 10
-    Height = 641
-    NativeBackground = False
+    Height = 689
     Control = cxDBMemo1
   end
-  object cxSplitter2: TcxSplitter
-    Left = 1174
-    Top = 0
-    Width = 10
-    Height = 641
-    AlignSplitter = salRight
-    NativeBackground = False
-  end
-  object cxGroupBox1: TcxGroupBox
+  object gbMain: TcxGroupBox
     Left = 275
     Top = 0
     Align = alClient
     PanelStyle.Active = True
-    TabOrder = 3
-    Height = 641
-    Width = 899
+    TabOrder = 2
+    Height = 689
+    Width = 683
     object cxGrid1: TcxGrid
-      Left = 4
-      Top = 91
-      Width = 891
-      Height = 304
+      Left = 2
+      Top = 89
+      Width = 679
+      Height = 348
       Align = alTop
       TabOrder = 0
       LookAndFeel.NativeStyle = False
@@ -67,7 +60,11 @@ object frmMain: TfrmMain
         Navigator.Buttons.CustomButtons = <>
         Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
-        FindPanel.DisplayMode = fpdmManual
+        FindPanel.Behavior = fcbFilter
+        FindPanel.DisplayMode = fpdmAlways
+        FindPanel.Location = fplGroupByBox
+        ScrollbarAnnotations.Active = True
+        ScrollbarAnnotations.CustomAnnotations = <>
         DataController.DataSource = DataSource1
         DataController.Filter.Options = [fcoCaseInsensitive]
         DataController.Filter.PercentWildcard = '*'
@@ -82,14 +79,20 @@ object frmMain: TfrmMain
             Kind = skCount
           end>
         DataController.Summary.SummaryGroups = <>
+        Filtering.ExpressionEditing = True
+        Filtering.ColumnFilteredItemsListShowFilteredItemsOnly = False
         FilterRow.Visible = True
         FilterRow.OperatorCustomization = True
+        OptionsBehavior.NavigatorHints = True
         OptionsView.Footer = True
         object cxGrid1DBTableView1Alias_Group: TcxGridDBColumn
           DataBinding.FieldName = 'Alias_Group'
         end
         object cxGrid1DBTableView1Aqs_Alias: TcxGridDBColumn
           DataBinding.FieldName = 'Aqs_Alias'
+          Options.FilterRowOperator = foContains
+          SortIndex = 0
+          SortOrder = soAscending
           Width = 275
         end
         object cxGrid1DBTableView1Alias_Type: TcxGridDBColumn
@@ -159,10 +162,10 @@ object frmMain: TfrmMain
       end
     end
     object cxGrid2: TcxGrid
-      Left = 4
-      Top = 465
-      Width = 891
-      Height = 172
+      Left = 2
+      Top = 507
+      Width = 679
+      Height = 180
       Align = alClient
       TabOrder = 1
       LookAndFeel.NativeStyle = False
@@ -170,7 +173,11 @@ object frmMain: TfrmMain
         Navigator.Buttons.CustomButtons = <>
         Navigator.InfoPanel.Visible = True
         Navigator.Visible = True
-        FindPanel.DisplayMode = fpdmManual
+        FindPanel.Behavior = fcbFilter
+        FindPanel.DisplayMode = fpdmAlways
+        FindPanel.Location = fplGroupByBox
+        ScrollbarAnnotations.Active = True
+        ScrollbarAnnotations.CustomAnnotations = <>
         OnFocusedRecordChanged = cxGrid2DBTableView1FocusedRecordChanged
         DataController.DataSource = dsSourceQueries
         DataController.Filter.Options = [fcoCaseInsensitive]
@@ -188,8 +195,11 @@ object frmMain: TfrmMain
             Column = cxGrid2DBTableView1ID
           end>
         DataController.Summary.SummaryGroups = <>
+        Filtering.ExpressionEditing = True
+        Filtering.ColumnFilteredItemsListShowFilteredItemsOnly = False
         FilterRow.Visible = True
         FilterRow.OperatorCustomization = True
+        OptionsBehavior.NavigatorHints = True
         OptionsView.Footer = True
         object cxGrid2DBTableView1ID: TcxGridDBColumn
           DataBinding.FieldName = 'ID'
@@ -227,8 +237,10 @@ object frmMain: TfrmMain
         end
         object cxGrid2DBTableView1Description: TcxGridDBColumn
           DataBinding.FieldName = 'Description'
+          Options.FilterRowOperator = foContains
           SortIndex = 0
           SortOrder = soAscending
+          Width = 275
         end
         object cxGrid2DBTableView1HighCapacity: TcxGridDBColumn
           DataBinding.FieldName = 'HighCapacity'
@@ -338,18 +350,18 @@ object frmMain: TfrmMain
       end
     end
     object cxGroupBox2: TcxGroupBox
-      Left = 4
-      Top = 4
+      Left = 2
+      Top = 2
       Align = alTop
       Style.Edges = [bBottom]
       Style.LookAndFeel.NativeStyle = False
       StyleDisabled.LookAndFeel.NativeStyle = False
       TabOrder = 2
       DesignSize = (
-        891
+        679
         87)
       Height = 87
-      Width = 891
+      Width = 679
       object cxButton1: TcxButton
         Left = 7
         Top = 4
@@ -360,7 +372,7 @@ object frmMain: TfrmMain
         TabOrder = 0
       end
       object cxShellComboBox1: TcxShellComboBox
-        Left = 451
+        Left = 239
         Top = 3
         Anchors = [akTop, akRight]
         Properties.DropDownWidth = 350
@@ -413,7 +425,7 @@ object frmMain: TfrmMain
         Transparent = True
       end
       object cxButton2: TcxButton
-        Left = 744
+        Left = 534
         Top = 30
         Width = 123
         Height = 25
@@ -434,9 +446,9 @@ object frmMain: TfrmMain
       end
     end
     object cxSplitter3: TcxSplitter
-      Left = 4
-      Top = 395
-      Width = 891
+      Left = 2
+      Top = 437
+      Width = 679
       Height = 10
       AlignSplitter = salTop
       Control = cxGrid1
@@ -451,8 +463,8 @@ object frmMain: TfrmMain
       TabOrder = 5
     end
     object cxGroupBox3: TcxGroupBox
-      Left = 4
-      Top = 405
+      Left = 2
+      Top = 447
       Align = alTop
       PanelStyle.Active = True
       Style.BorderStyle = ebsNone
@@ -460,12 +472,12 @@ object frmMain: TfrmMain
       StyleDisabled.LookAndFeel.NativeStyle = False
       TabOrder = 6
       DesignSize = (
-        891
+        679
         60)
       Height = 60
-      Width = 891
+      Width = 679
       object cxlcbAreas: TcxLookupComboBox
-        Left = 518
+        Left = 308
         Top = 6
         Anchors = [akTop, akRight]
         ParentFont = False
@@ -492,7 +504,7 @@ object frmMain: TfrmMain
         Width = 158
       end
       object cxbUpdateQVersion: TcxButton
-        Left = 731
+        Left = 521
         Top = 6
         Width = 137
         Height = 25
@@ -502,7 +514,7 @@ object frmMain: TfrmMain
         TabOrder = 1
       end
       object cxbDelete: TcxButton
-        Left = 704
+        Left = 494
         Top = 5
         Width = 21
         Height = 21
@@ -548,7 +560,7 @@ object frmMain: TfrmMain
         OnClick = cxbDeleteClick
       end
       object cxbAdd: TcxButton
-        Left = 682
+        Left = 472
         Top = 5
         Width = 21
         Height = 21
@@ -604,7 +616,7 @@ object frmMain: TfrmMain
         OnClick = btnEditInfoClick
       end
       object cxteCurrentAreaNames: TcxTextEdit
-        Left = 505
+        Left = 295
         Top = 37
         Anchors = [akTop, akRight]
         Style.LookAndFeel.NativeStyle = False
@@ -616,14 +628,14 @@ object frmMain: TfrmMain
         Width = 321
       end
       object cxLabel1: TcxLabel
-        Left = 439
+        Left = 229
         Top = 6
         Anchors = [akTop, akRight]
         Caption = 'Area Selection'
         Transparent = True
       end
       object cxLabel2: TcxLabel
-        Left = 390
+        Left = 180
         Top = 40
         Anchors = [akTop, akRight]
         Caption = 'Current Record Areas'
@@ -655,17 +667,17 @@ object frmMain: TfrmMain
     end
   end
   object popupMemoEdit: TcxMemo
-    Left = 629
-    Top = 178
+    Left = 430
+    Top = 162
     Properties.ScrollBars = ssBoth
-    TabOrder = 4
+    TabOrder = 3
     Visible = False
     Height = 181
     Width = 288
   end
   object dxStatusBar1: TdxStatusBar
     Left = 0
-    Top = 641
+    Top = 689
     Width = 1484
     Height = 20
     Panels = <>
@@ -677,24 +689,71 @@ object frmMain: TfrmMain
     Font.Name = 'Tahoma'
     Font.Style = []
   end
-  object cxDBMemo2: TcxDBMemo
-    Left = 1184
+  object gbSQL: TcxGroupBox
+    Left = 968
     Top = 0
     Align = alRight
-    DataBinding.DataField = 'SQL'
-    DataBinding.DataSource = dsSourceQueries
-    Properties.ScrollBars = ssBoth
-    Style.LookAndFeel.NativeStyle = False
-    StyleDisabled.LookAndFeel.NativeStyle = False
-    StyleFocused.LookAndFeel.NativeStyle = False
-    StyleHot.LookAndFeel.NativeStyle = False
-    TabOrder = 6
-    Height = 641
-    Width = 300
+    PanelStyle.Active = True
+    TabOrder = 5
+    Height = 689
+    Width = 516
+    object cxDBMemo2: TcxDBMemo
+      Left = 257
+      Top = 2
+      Hint = 'Select SQL'
+      Align = alClient
+      DataBinding.DataField = 'SQL'
+      DataBinding.DataSource = dsSourceQueries
+      Properties.ScrollBars = ssBoth
+      Style.LookAndFeel.NativeStyle = False
+      StyleDisabled.LookAndFeel.NativeStyle = False
+      StyleFocused.LookAndFeel.NativeStyle = False
+      StyleHot.LookAndFeel.NativeStyle = False
+      TabOrder = 0
+      Height = 685
+      Width = 257
+    end
+    object cxDBMemo3: TcxDBMemo
+      Left = 2
+      Top = 2
+      Hint = 'SQL for Execution'
+      Align = alLeft
+      DataBinding.DataField = 'EXECSQL'
+      DataBinding.DataSource = dsSourceQueries
+      Properties.ScrollBars = ssBoth
+      Style.LookAndFeel.NativeStyle = False
+      StyleDisabled.LookAndFeel.NativeStyle = False
+      StyleFocused.LookAndFeel.NativeStyle = False
+      StyleHot.LookAndFeel.NativeStyle = False
+      TabOrder = 1
+      Height = 685
+      Width = 245
+    end
+    object cxSplitter4: TcxSplitter
+      Left = 247
+      Top = 2
+      Width = 10
+      Height = 685
+    end
+  end
+  object cxSplitter2: TcxSplitter
+    Left = 958
+    Top = 0
+    Width = 10
+    Height = 689
+    AlignSplitter = salRight
+  end
+  object cxGroupBox1: TcxGroupBox
+    Left = 0
+    Top = 709
+    Align = alBottom
+    PanelStyle.Active = True
+    TabOrder = 7
+    Height = 45
+    Width = 1484
   end
   object ABSDatabase1: TABSDatabase
-    Connected = True
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseFileName = 'Source\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
@@ -704,10 +763,10 @@ object frmMain: TfrmMain
     MultiUser = True
     SessionName = 'Default'
     Left = 336
-    Top = 120
+    Top = 88
   end
   object ABSTable1: TABSTable
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -715,10 +774,10 @@ object frmMain: TfrmMain
     TableName = 'AliasQueries'
     Exclusive = False
     Left = 400
-    Top = 128
+    Top = 88
   end
   object tSourceQuery: TABSTable
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -925,7 +984,7 @@ object frmMain: TfrmMain
   object DataSource1: TDataSource
     DataSet = ABSTable1
     Left = 456
-    Top = 128
+    Top = 80
   end
   object dsSourceQueries: TDataSource
     DataSet = tSourceQuery
@@ -933,7 +992,7 @@ object frmMain: TfrmMain
     Top = 448
   end
   object tAreas: TABSTable
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -948,7 +1007,7 @@ object frmMain: TfrmMain
     Top = 288
   end
   object tAreaMembers: TABSTable
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -958,7 +1017,7 @@ object frmMain: TfrmMain
     Top = 448
   end
   object qAreaListbyUID: TABSQuery
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -985,7 +1044,7 @@ object frmMain: TfrmMain
       end>
   end
   object tVersion: TABSTable
-    CurrentVersion = '7.90 '
+    CurrentVersion = '7.91 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -1000,9 +1059,9 @@ object frmMain: TfrmMain
     Top = 160
   end
   object dxSkinController1: TdxSkinController
+    NativeStyle = True
     ScrollbarMode = sbmHybrid
-    SkinName = 'TheBezier'
-    SkinPaletteName = 'Grasshopper'
+    SkinName = 'UserSkin'
     Left = 184
     Top = 192
   end

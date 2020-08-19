@@ -30,15 +30,15 @@ uses
   dxSkinVisualStudio2013Dark, dxSkinVisualStudio2013Light,
    dxSkinsdxStatusBarPainter, dxStatusBar,
   cxDataControllerConditionalFormattingRulesManagerDialog, dxSkinTheBezier,
-  dxSkinsForm, dxDateRanges;
+  dxSkinsForm, dxDateRanges, dxSkinOffice2019Colorful, dxScrollbarAnnotations,
+  dxSkinBasic, dxSkinOffice2019White;
 
 
 type
   TfrmMain = class(TForm)
     cxDBMemo1: TcxDBMemo;
     cxSplitter1: TcxSplitter;
-    cxSplitter2: TcxSplitter;
-    cxGroupBox1: TcxGroupBox;
+    gbMain: TcxGroupBox;
     cxGrid1DBTableView1: TcxGridDBTableView;
     cxGrid1Level1: TcxGridLevel;
     cxGrid1: TcxGrid;
@@ -130,8 +130,13 @@ type
     cxGrid1DBTableView1Prefilter_Prefix: TcxGridDBColumn;
     cxGrid1DBTableView1LastModified: TcxGridDBColumn;
     cxGrid1DBTableView1Info: TcxGridDBColumn;
-    cxDBMemo2: TcxDBMemo;
     cxGrid1DBTableView1SQLType: TcxGridDBColumn;
+    gbSQL: TcxGroupBox;
+    cxDBMemo2: TcxDBMemo;
+    cxDBMemo3: TcxDBMemo;
+    cxSplitter2: TcxSplitter;
+    cxSplitter4: TcxSplitter;
+    cxGroupBox1: TcxGroupBox;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);
@@ -351,7 +356,10 @@ begin
  except on e: Exception do
    //ShowMessage('Error setting initial Path: ' + e.Message);
  end;
-
+ tversion.Open;
+  tVersion.Edit;
+  tVersion.FieldByName('Version').AsString := FormatDatetime('yyyymm', now);
+  tVersion.Post;
 
 end;
 
