@@ -1,0 +1,123 @@
+﻿[Main]
+Version=2
+
+[fmQueryShow.viewTable: TcxGridDBTableView]
+=
+Footer="True"
+GroupByBox="True"
+GroupFooters=2
+NewItemRow="False"
+FilterActive="False"
+Filter="Hex:FEFFFFFF0000000000"
+Version=1
+
+[fmQueryShow.viewTable/viewTableSBS_NO: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=0
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableSBS_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=184
+AlignmentHorz=0
+Index=1
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableSCALE_NO: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=94
+AlignmentHorz=1
+Index=2
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableSCALE_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=148
+AlignmentHorz=0
+Index=3
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableACTIVE: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=4
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableATTR: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=100
+AlignmentHorz=0
+Index=5
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableATTR_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=364
+AlignmentHorz=0
+Index=6
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableSIZ: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=100
+AlignmentHorz=0
+Index=7
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTableSIZE_NAME: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=364
+AlignmentHorz=0
+Index=8
+Visible="True"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
+[fmQueryShow.viewTable/viewTablePLACEHOLDER: TcxGridDBColumn]
+=
+GroupIndex=-1
+Width=64
+AlignmentHorz=1
+Index=9
+Visible="False"
+SortOrder="soNone"
+SortIndex=-1
+WasVisibleBeforeGrouping="False"
+
