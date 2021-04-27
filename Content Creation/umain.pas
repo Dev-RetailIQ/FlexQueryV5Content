@@ -137,6 +137,9 @@ type
     cxSplitter2: TcxSplitter;
     cxSplitter4: TcxSplitter;
     cxGroupBox1: TcxGroupBox;
+    cxGrid1DBTableView1QueryType: TcxGridDBColumn;
+    cxGrid1DBTableView1Detail: TcxGridDBColumn;
+    cxGrid2DBTableView1Column3: TcxGridDBColumn;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);

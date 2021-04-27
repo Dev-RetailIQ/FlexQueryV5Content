@@ -79,12 +79,19 @@ object frmMain: TfrmMain
             Kind = skCount
           end>
         DataController.Summary.SummaryGroups = <>
+        DateTimeHandling.Filters = [dtfRelativeDays, dtfRelativeDayPeriods, dtfRelativeWeeks, dtfRelativeMonths, dtfRelativeYears, dtfPastFuture, dtfMonths, dtfYears]
+        DateTimeHandling.IgnoreTimeForFiltering = True
+        DateTimeHandling.Grouping = dtgByDate
         Filtering.ExpressionEditing = True
+        Filtering.ColumnFilteredItemsList = True
         Filtering.ColumnFilteredItemsListShowFilteredItemsOnly = False
         FilterRow.Visible = True
         FilterRow.OperatorCustomization = True
         OptionsBehavior.NavigatorHints = True
+        OptionsSelection.MultiSelect = True
         OptionsView.Footer = True
+        OptionsView.Indicator = True
+        OptionsView.ShowColumnFilterButtons = sfbAlways
         object cxGrid1DBTableView1Alias_Group: TcxGridDBColumn
           DataBinding.FieldName = 'Alias_Group'
         end
@@ -128,6 +135,12 @@ object frmMain: TfrmMain
             'MongoDB'
             'TeraData')
           Width = 71
+        end
+        object cxGrid1DBTableView1QueryType: TcxGridDBColumn
+          DataBinding.FieldName = 'QueryType'
+        end
+        object cxGrid1DBTableView1Detail: TcxGridDBColumn
+          DataBinding.FieldName = 'Detail'
         end
         object cxGrid1DBTableView1App: TcxGridDBColumn
           DataBinding.FieldName = 'App'
@@ -196,11 +209,15 @@ object frmMain: TfrmMain
           end>
         DataController.Summary.SummaryGroups = <>
         Filtering.ExpressionEditing = True
+        Filtering.ColumnFilteredItemsList = True
         Filtering.ColumnFilteredItemsListShowFilteredItemsOnly = False
         FilterRow.Visible = True
         FilterRow.OperatorCustomization = True
         OptionsBehavior.NavigatorHints = True
+        OptionsSelection.MultiSelect = True
         OptionsView.Footer = True
+        OptionsView.Indicator = True
+        OptionsView.ShowColumnFilterButtons = sfbAlways
         object cxGrid2DBTableView1ID: TcxGridDBColumn
           DataBinding.FieldName = 'ID'
           Width = 32
@@ -343,6 +360,9 @@ object frmMain: TfrmMain
         object cxGrid2DBTableView1StoreFilterName: TcxGridDBColumn
           Caption = 'Store Filter Name'
           DataBinding.FieldName = 'StoreFilterName'
+        end
+        object cxGrid2DBTableView1Column3: TcxGridDBColumn
+          DataBinding.FieldName = 'EXECSQL'
         end
       end
       object cxGrid2Level1: TcxGridLevel
