@@ -9,6 +9,7 @@ GroupByBox="True"
 GroupFooters=0
 NewItemRow="False"
 EditFormUseDefaultLayout="True"
+RowUseDefaultLayout="True"
 ColumnsQuickCustomizationSorted="False"
 FilterActive="False"
 Filter="Hex:FCFFFFFF0000000000"
