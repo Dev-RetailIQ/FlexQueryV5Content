@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Devart (www.devart.com), SQL document design file -->
+<!-- Modifying this generated file will probably render it invalid -->
+<Document>
+  <Properties>
+    <Type>SQL Document Design</Type>
+    <DatabaseProvider>a8c9171f-1f52-4698-85d8-8f58f0b59e75</DatabaseProvider>
+    <ProviderVersion>4.3.34.0</ProviderVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+  </Properties>
+  <Connection Name="reportuser@RIQTest:rproods">
+    <Category>00000000-0000-0000-0000-000000000000</Category>
+    <ConnectionString>User Id=reportuser;Server=RIQTest;Unicode=True;Direct=True;Service Name=rproods</ConnectionString>
+    <Database />
+  </Connection>
+  <Views ShowAdditionalViews="False" IsLayoutActiveAttribute="False" MainViewAttribute="Design" MainViewScale="50">
+    <View Name="Design" Visible="True">
+      <Data>
+        <StatementType>Select</StatementType>
+        <ActiveQuery>0</ActiveQuery>
+        <SubQuery Id="0" Open="0" LocationX="-816" LocationY="-74" Scale="1">
+          <PageOptions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <HorizontalOverlap>0</HorizontalOverlap>
+            <VerticalOverlap>0</VerticalOverlap>
+            <TopLeftMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </TopLeftMargins>
+            <BottomRightMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </BottomRightMargins>
+            <PaperSize>
+              <Width>210 mm</Width>
+              <Height>297 mm</Height>
+            </PaperSize>
+          </PageOptions>
+          <Tables>
+            <Table Name="ADJUSTMENT" Left="-90" Top="-75" Width="317.4197" Height="206" Collapsed="False" />
+            <Table Name="CONTROLLER" Left="386" Top="-119" Width="300.1866" Height="206" Collapsed="False" />
+            <Table Name="ORIG_STORE" Left="-456" Top="-240" Width="279.6723" Height="206" Collapsed="False" />
+            <Table Name="EMPL_CLERK" Left="-800" Top="-160" Width="307.1658" Height="206" Collapsed="False" />
+            <Table Name="PRICE_LEVEL" Left="464" Top="104" Width="274.6397" Height="206" Collapsed="False" />
+            <Table Name="WS" Left="-456" Top="32" Width="252.2504" Height="170" Collapsed="False" />
+            <Table Name="TAX_AREA" Left="-784" Top="72" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="TAX_AREA2" Left="-800" Top="216" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="SUBLOCATION" Left="-528" Top="184" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="EMPL_CREATEDBY" Left="-208" Top="216" Width="307.1658" Height="206" Collapsed="False" />
+            <Table Name="EMPL_MODIFIEDBY" Left="-232" Top="296" Width="307.1658" Height="206" Collapsed="False" />
+            <Table Name="SEASON" Left="488" Top="192" Width="252.6085" Height="206" Collapsed="False" />
+          </Tables>
+        </SubQuery>
+        <SubQuery Id="1" Open="1" LocationX="-10.3448275295081" LocationY="-10.3448275295081" Scale="0.87">
+          <PageOptions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <HorizontalOverlap>0</HorizontalOverlap>
+            <VerticalOverlap>0</VerticalOverlap>
+            <TopLeftMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </TopLeftMargins>
+            <BottomRightMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </BottomRightMargins>
+            <PaperSize>
+              <Width>210 mm</Width>
+              <Height>297 mm</Height>
+            </PaperSize>
+          </PageOptions>
+          <Tables>
+            <Table Name="WORKSTATION" Left="40" Top="40" Width="290.1736" Height="206" Collapsed="False" />
+            <Table Name="PRISM_PROXY" Left="463.2184" Top="48.27586" Width="252.6085" Height="206" Collapsed="False" />
+          </Tables>
+        </SubQuery>
+      </Data>
+    </View>
+    <View Name="Code" Visible="True">
+      <Data />
+    </View>
+    <View Name="Data" Active="True" Visible="True" />
+    <View Name="Profiler" Visible="False" />
+    <View Name="PivotGrid" Visible="False" />
+  </Views>
+</Document>

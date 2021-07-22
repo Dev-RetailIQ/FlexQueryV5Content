@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Devart (www.devart.com), SQL document design file -->
+<!-- Modifying this generated file will probably render it invalid -->
+<Document>
+  <Properties>
+    <Type>SQL Document Design</Type>
+    <DatabaseProvider>a8c9171f-1f52-4698-85d8-8f58f0b59e75</DatabaseProvider>
+    <ProviderVersion>4.3.34.0</ProviderVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+  </Properties>
+  <Connection Name="reportuser@riqtest:rproods1">
+    <Category>00000000-0000-0000-0000-000000000000</Category>
+    <ConnectionString>User Id=reportuser;Server=riqtest;Unicode=True;Direct=True;Service Name=rproods</ConnectionString>
+    <Database />
+  </Connection>
+  <Views ShowAdditionalViews="False" IsLayoutActiveAttribute="False" MainViewAttribute="Design" MainViewScale="50">
+    <View Name="Design" Visible="True">
+      <Data>
+        <StatementType>Select</StatementType>
+        <ActiveQuery>0</ActiveQuery>
+        <SubQuery Id="0" Open="0" LocationX="-775" LocationY="-220" Scale="1">
+          <PageOptions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <HorizontalOverlap>0</HorizontalOverlap>
+            <VerticalOverlap>0</VerticalOverlap>
+            <TopLeftMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </TopLeftMargins>
+            <BottomRightMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </BottomRightMargins>
+            <PaperSize>
+              <Width>210 mm</Width>
+              <Height>297 mm</Height>
+            </PaperSize>
+          </PageOptions>
+          <Tables>
+            <Table Name="CUSTOMER_LIST_V" Left="-216" Top="-296" Width="280.4861" Height="370" Collapsed="False" />
+            <Table Name="TAX_AREA" Left="279" Top="-216" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="TAX_AREA2" Left="-536" Top="-312" Width="222.0551" Height="98" Collapsed="False" />
+            <Table Name="DISTRICT" Left="-536" Top="-184" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="REGION" Left="-800" Top="-168" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="COUNTRY" Left="216" Top="-80" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="LTY_LEVEL" Left="-464" Top="-72" Width="252.6085" Height="206" Collapsed="False" />
+            <Table Name="PRICE_LEVEL" Left="520" Top="-64" Width="274.6397" Height="206" Collapsed="False" />
+            <Table Name="CUSTOMER_CLASS" Left="80" Top="-80" Width="252.6085" Height="242" Collapsed="False" />
+          </Tables>
+        </SubQuery>
+        <SubQuery Id="1" Open="1" LocationX="-10.3448275295081" LocationY="-10.3448275295081" Scale="0.87">
+          <PageOptions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <HorizontalOverlap>0</HorizontalOverlap>
+            <VerticalOverlap>0</VerticalOverlap>
+            <TopLeftMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </TopLeftMargins>
+            <BottomRightMargins>
+              <Width>10 mm</Width>
+              <Height>10 mm</Height>
+            </BottomRightMargins>
+            <PaperSize>
+              <Width>210 mm</Width>
+              <Height>297 mm</Height>
+            </PaperSize>
+          </PageOptions>
+          <Tables>
+            <Table Name="TAX_AREA" Left="326.4368" Top="58.62069" Width="252.6085" Height="206" Collapsed="False" />
+          </Tables>
+        </SubQuery>
+      </Data>
+    </View>
+    <View Name="Code" Active="True" Visible="True">
+      <Data />
+    </View>
+    <View Name="Data" Visible="True" />
+    <View Name="Profiler" Visible="False" />
+    <View Name="PivotGrid" Visible="False" />
+  </Views>
+</Document>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2021/03/29 13:50:40.000.767,D:\GIT Workspace\FlexQuery Content\Content Creation\umain.dfm=D:\GIT Workspace\FlexQuery Content\Content Creation\umainRPS.dfm</Transaction>
+    <Transaction>2021/03/29 13:50:40.000.767,D:\GIT Workspace\FlexQuery Content\Content Creation\umain.pas=D:\GIT Workspace\FlexQuery Content\Content Creation\umainRPS.pas</Transaction>
+    <Transaction>2021/03/29 13:51:18.000.958,D:\GIT Workspace\FlexQuery Content\Content Creation\FQCreate.dproj=D:\GIT Workspace\FlexQuery Content\Content Creation\FQCreateRPS.dproj</Transaction>
+    <Transaction>2021/03/29 13:52:33.000.428,D:\GIT Workspace\FlexQuery Content\Content Creation\ufrmInfoRPS.pas=D:\GIT Workspace\FlexQuery Content\Content Creation\ufrmInfo.pas</Transaction>
+    <Transaction>2021/03/29 13:52:33.000.428,D:\GIT Workspace\FlexQuery Content\Content Creation\ufrmInfoRPS.dfm=D:\GIT Workspace\FlexQuery Content\Content Creation\ufrmInfo.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
