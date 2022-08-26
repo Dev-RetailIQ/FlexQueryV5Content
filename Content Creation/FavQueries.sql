@@ -184,7 +184,7 @@ right join
   Groups
 on Groups.Group_UID=GroupQuerySettings.Group_UID
 
-
+where (Group_Owner = '' or Group_Owner='DEVELOPMENT2\JEFF')
 
 ) GrpDetails
  right join 
@@ -206,7 +206,7 @@ where
 
 
 
-
+and (Owner = '' or Owner='DEVELOPMENT2\JEFF')
 
 
 
