@@ -364,8 +364,7 @@ FROM
 WHERE   
   VOU_FEE.VOU_SID = VOUCHER.VOU_SID
   AND 
-  VOUCHER.CREATED_DATE >= TO_DATE('30/12/1899 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND 
-      VOUCHER.CREATED_DATE <= TO_DATE('31/12/2030 23:59:59', 'DD/MM/YYYY HH24:MI:SS'))FEE_SHIP,
+  VOUCHER.CREATED_DATE  BETWEEN TO_DATE('01/02/2020 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND TO_DATE('30/04/2020 23:59:59', 'DD/MM/YYYY HH24:MI:SS') )FEE_SHIP,
   PURCH_FEE_TYPE
 WHERE
   FEE_SHIP.SBS_NO = PURCH_FEE_TYPE.SBS_NO (+)AND
@@ -397,13 +396,12 @@ VOUCHER.SBS_NO=VOU_FEE_SHIP.SBS_NO (+) and
 AND
   VOUCHER. HELD = 0
 AND 
-  VOUCHER.SLIP_FLAG = 1 
+  VOUCHER.SLIP_FLAG = 0
 AND BITAND(VOUCHER.Status, 64) = 0 --not cancelled
 
 AND
    
-VOUCHER.CREATED_DATE >= TO_DATE('30/12/2000 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND 
-      VOUCHER.CREATED_DATE <= TO_DATE('31/12/2030 23:59:59', 'DD/MM/YYYY HH24:MI:SS')),
+VOUCHER.CREATED_DATE BETWEEN TO_DATE('01/02/2020 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND TO_DATE('30/04/2020 23:59:59', 'DD/MM/YYYY HH24:MI:SS') ),
 BASE_ITEM_DATA AS
 (SELECT 
    
@@ -452,6 +450,7 @@ end as DOC_STATUS,
    
    VOU_ITEM_V.ITEM_SID, 
    (SELECT UPC FROM INVENTORY_V IV WHERE IV.SBS_NO = VOUCHER_V.SBS_NO AND IV.ITEM_SID = VOU_ITEM_V.ITEM_SID) UPC,
+  (SELECT ALU FROM INVENTORY_V IV WHERE IV.SBS_NO = VOUCHER_V.SBS_NO AND IV.ITEM_SID = VOU_ITEM_V.ITEM_SID) ALU,
    VOU_ITEM_V.ITEM_POS,
  
 
@@ -491,13 +490,13 @@ AND
      CMS.VOUCHER_V.HELD =0 AND
      VOUCHER_V.VOU_CLASS =0 AND
      VOUCHER_V.ACTIVE=1 AND
-     VOUCHER_V.SLIP_FLAG =1 
+     VOUCHER_V.SLIP_FLAG =0 
   AND BITAND(VOUCHER_V.Status, 64) = 0 --not cancelled
 AND
 
  
-   CMS.VOUCHER_V.CREATED_DATE BETWEEN  TO_DATE('30/12/1899 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND 
-  TO_DATE('31/12/2030 23:59:59', 'DD/MM/YYYY HH24:MI:SS')),
+   CMS.VOUCHER_V.CREATED_DATE BETWEEN  TO_DATE('01/02/2020 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND 
+  TO_DATE('30/04/2020 23:59:59', 'DD/MM/YYYY HH24:MI:SS')),
 FLIN AS
 (SELECT
   SBS_NO,
@@ -525,16 +524,44 @@ FROM
 AND
   VOUCHER_V. HELD = 0
 AND 
-  VOUCHER_V.SLIP_FLAG = 1 
+  VOUCHER_V.SLIP_FLAG = 0
 AND BITAND(VOUCHER_V.Status, 64) = 0 --not cancelled
         
         
-        AND VOUCHER_V.CREATED_DATE BETWEEN TO_DATE('30/12/1899 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND TO_DATE('31/12/2030 23:59:59', 'DD/MM/YYYY HH24:MI:SS')) LATEST_DOC_NO
+        AND VOUCHER_V.CREATED_DATE BETWEEN TO_DATE('01/02/2020 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND TO_DATE('30/04/2020 23:59:59', 'DD/MM/YYYY HH24:MI:SS')) LATEST_DOC_NO
   GROUP BY LATEST_DOC_NO.SBS_NO,
            LATEST_DOC_NO.STORE_NO,
            LATEST_DOC_NO.DOC_DATE))
 
-SELECT * FROM
+Select
+ DENSE_RANK() OVER (PARTITION BY FISCAL_CODE ORDER BY FISCAL_CODE, TRUNC(DOC_DATE)) as SEQ_ID,
+ MN.*
+
+
+
+FROM
+
+
+(SELECT 
+(SELECT EXPORT_BATCH_ID FROM REPORTUSER.EXPORT_BATCH
+      WHERE 
+          EXPORT_BATCH.EXPORT_DATE = TRUNC(SYSDATE)
+        AND
+          REFERENCE = '1.ZLOI002') EXPORT_BATCH_ID,
+(SELECT SBS_NO from VOUCHER_V IV WHERE IV.VOU_SID = MAIN.VOU_SID) SBS_NO,
+ (SELECT FISCAL_CODE FROM STORE_V 
+      WHERE STORE_V.STORE_NO = (SELECT STORE_NO from VOUCHER_V IV WHERE IV.VOU_SID = MAIN.VOU_SID) 
+      AND  STORE_V.SBS_NO = (SELECT SBS_NO from VOUCHER_V IV WHERE IV.VOU_SID = MAIN.VOU_SID)
+  ) FISCAL_CODE,
+ (SELECT FISCAL_CODE FROM STORE_V 
+      WHERE STORE_V.STORE_NO = (SELECT OUT_STORE_NO from SLIP_V IV WHERE IV.VOU_SID = MAIN.VOU_SID) 
+      AND  STORE_V.SBS_NO = (SELECT SBS_NO from SLIP_V IV WHERE IV.VOU_SID = MAIN.VOU_SID)
+  ) FROM_FISCAL_CODE,
+  (SELECT TRUNC(CREATED_DATE) FROM VOUCHER_V IV WHERE IV.VOU_SID = MAIN.VOU_SID) as DOC_DATE,
+
+
+MAIN.*
+ FROM
 (
 (
 
@@ -570,11 +597,11 @@ VOUCHER_V.VOU_CLASS =0
 AND
   VOUCHER_V. HELD = 0
 AND 
-  VOUCHER_V.SLIP_FLAG = 1 
+  VOUCHER_V.SLIP_FLAG = 0
 AND BITAND(VOUCHER_V.Status, 64) = 0 --not cancelled
 
 AND
-  CREATED_DATE BETWEEN TO_DATE('30/12/1899 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND TO_DATE('31/12/2030 23:59:59', 'DD/MM/YYYY HH24:MI:SS') 
+  CREATED_DATE BETWEEN TO_DATE('01/02/2020 00:00:00', 'DD/MM/YYYY HH24:MI:SS') AND TO_DATE('30/04/2020 23:59:59', 'DD/MM/YYYY HH24:MI:SS') 
 )
 UNION
 (SELECT 
@@ -582,13 +609,15 @@ UNION
    0 AS DETAIL_SEQ,
    VOU_NO,
    VOU_SID,
-  CUST_FLD,
+   CUST_FLD,
 CAST(  
-  RPAD('E1BP2017_GM_HEAD_01',30)                       ||-- IDOC HEADER
-  TO_CHAR(POST_DATE, 'YYYYMMDD')                       ||-- PSTNG_DATE
-  TO_CHAR(CREATED_DATE, 'YYYYMMDD')                    ||-- DOC Created Date 
-  RPAD(VOU_NO,25)                                      ||-- HEADER_TXT
-  RPAD(VOU_NO,35)                                        -- REF_DOC_NO_LONG
+  RPAD(' E1EDL20',30)                                  ||-- IDOC HEADER
+  RPAD(VOU_NO,10)                                      ||-- VBELN  
+  RPAD(' ',4)                                          ||-- VSTEL  
+  TO_CHAR(CREATED_DATE, 'YYYYMMDD')                    ||-- PODAT 
+  TO_CHAR(CREATED_DATE, 'hhmmss')                      ||-- POTIM 
+  RPAD(' ',1)                                          ||-- HOLD
+  RPAD(' ',35)                                           -- LIFEX
  as NVARCHAR2(200))
 
   AS DATA_EXPORT
@@ -604,9 +633,10 @@ UNION
    VOU_SID,
   CUST_FLD,
 CAST(
-  RPAD('E1BP2017_GM_CODE',30)                       ||-- IDOC HEADER
+  RPAD('E1ADRM1',30)                       ||-- IDOC HEADER
   
-  RPAD('01',2)                                        -- GM_CODE
+  RPAD('WE',3)                             ||-- PARTNER_Q
+  RPAD(FISCAL_CODE,17)                       --PARTNET_ID
  as NVARCHAR2(200))
   AS DATA_EXPORT
 
@@ -616,24 +646,20 @@ FROM
 UNION
 (SELECT 
    3 AS IDOC_SEQ,
-   0 AS DETAIL_SEQ,
+   ITEM_POS AS DETAIL_SEQ,
    VOU_NO,
    VOU_SID,
   CUST_FLD,
 CAST(
-  RPAD('E1BP2017_GM_ITEM_CREATE',30)                ||-- IDOC HEADER
-  LPAD(UPC, 18,'0')                          ||-- MATERIAL
-  RPAD(' ',50)                                      ||-- ITEM_TEXT
+  RPAD('E1EDL24 ',30)                               ||-- IDOC HEADER
+  LPAD(ITEM_POS,5,0)                                ||-- POSNR
+  LPAD(ALU, 18,'0')                                 ||-- MATNR
+  RPAD(' ',1)                                       ||-- WERKS
+  LPAD(UPC, 18)                                     ||-- EAN11
   RPAD(FISCAL_CODE,4)                               ||-- PLANT
-  '0001'                                            ||-- STGE_LOC
-  '101'                                             ||-- MOVE_TYPE
-  RPAD(TO_CHAR(RCVD_QTY, 'fm999D0000'), 15)         ||-- ENTRY_QNT
-  RPAD(' ',3)                                       ||-- ORDERPR_UN
-  RPAD(' ',10)                                      ||-- COSTCENTER 
-  RPAD(' ',23)                                      ||-- AMOUNT_SV 
-  '0001'                                            ||-- MOVE_REASON
-  RPAD(' ',1 )                                      ||-- SPEC_STOCK
-  RPAD('',10)                                         -- VENDOR
+  '0001'                                            ||-- LGCORT
+  RPAD(TO_CHAR(RCVD_QTY, 'fm999D0000'), 15)         ||-- LFIMG
+  RPAD('PC',3)                                        -- VFKME
  as NVARCHAR2(200))
 
   AS DATA_EXPORT
@@ -641,8 +667,8 @@ CAST(
 FROM 
  
  BASE_ITEM_DATA)
-)
+) MAIN
 
 
 ORDER BY
-  VOU_SID, IDOC_SEQ, DETAIL_SEQ
+  VOU_SID, IDOC_SEQ, DETAIL_SEQ) MN
