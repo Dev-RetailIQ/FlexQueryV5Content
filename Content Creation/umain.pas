@@ -31,7 +31,7 @@ uses
    dxSkinsdxStatusBarPainter, dxStatusBar,
   cxDataControllerConditionalFormattingRulesManagerDialog, dxSkinTheBezier,
   dxSkinsForm, dxDateRanges, dxSkinOffice2019Colorful, dxScrollbarAnnotations,
-  dxSkinBasic, dxSkinOffice2019White;
+  dxSkinBasic, dxSkinOffice2019White, dxCore;
 
 
 type
@@ -140,6 +140,8 @@ type
     cxGrid1DBTableView1QueryType: TcxGridDBColumn;
     cxGrid1DBTableView1Detail: TcxGridDBColumn;
     cxGrid2DBTableView1Column3: TcxGridDBColumn;
+    cxStyleRepository1: TcxStyleRepository;
+    cxStyle1: TcxStyle;
     procedure cxShellComboBox1PropertiesEditValueChanged(Sender: TObject);
     procedure ABSTable1BeforePost(DataSet: TDataSet);
     procedure tSourceQueryBeforePost(DataSet: TDataSet);

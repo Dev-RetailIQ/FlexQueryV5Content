@@ -10,13 +10,11 @@ object frmMain: TfrmMain
   Font.Height = -11
   Font.Name = 'Tahoma'
   Font.Style = []
-  OldCreateOrder = False
   Position = poScreenCenter
   ShowHint = True
   WindowState = wsMaximized
   OnCreate = FormCreate
   OnShow = FormShow
-  PixelsPerInch = 96
   TextHeight = 13
   object cxDBMemo1: TcxDBMemo
     Left = 0
@@ -24,8 +22,15 @@ object frmMain: TfrmMain
     Align = alLeft
     DataBinding.DataField = 'Aqs_Query'
     DataBinding.DataSource = DataSource1
+    ParentFont = False
     Properties.ScrollBars = ssBoth
+    Style.Font.Charset = ANSI_CHARSET
+    Style.Font.Color = clWindowText
+    Style.Font.Height = -11
+    Style.Font.Name = 'Consolas'
+    Style.Font.Style = []
     Style.LookAndFeel.NativeStyle = False
+    Style.IsFontAssigned = True
     StyleDisabled.LookAndFeel.NativeStyle = False
     StyleFocused.LookAndFeel.NativeStyle = False
     StyleHot.LookAndFeel.NativeStyle = False
@@ -92,11 +97,14 @@ object frmMain: TfrmMain
         OptionsView.Footer = True
         OptionsView.Indicator = True
         OptionsView.ShowColumnFilterButtons = sfbAlways
+        Styles.Content = cxStyle1
         object cxGrid1DBTableView1Alias_Group: TcxGridDBColumn
           DataBinding.FieldName = 'Alias_Group'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid1DBTableView1Aqs_Alias: TcxGridDBColumn
           DataBinding.FieldName = 'Aqs_Alias'
+          DataBinding.IsNullValueType = True
           Options.FilterRowOperator = foContains
           SortIndex = 0
           SortOrder = soAscending
@@ -104,6 +112,7 @@ object frmMain: TfrmMain
         end
         object cxGrid1DBTableView1Alias_Type: TcxGridDBColumn
           DataBinding.FieldName = 'Alias_Type'
+          DataBinding.IsNullValueType = True
           PropertiesClassName = 'TcxComboBoxProperties'
           Properties.Items.Strings = (
             'FIELDS'
@@ -113,10 +122,12 @@ object frmMain: TfrmMain
         end
         object cxGrid1DBTableView1Aqs_Query: TcxGridDBColumn
           DataBinding.FieldName = 'Aqs_Query'
+          DataBinding.IsNullValueType = True
           Width = 74
         end
         object cxGrid1DBTableView1SQLType: TcxGridDBColumn
           DataBinding.FieldName = 'SQLType'
+          DataBinding.IsNullValueType = True
           PropertiesClassName = 'TcxComboBoxProperties'
           Properties.Items.Strings = (
             'Oracle'
@@ -138,22 +149,28 @@ object frmMain: TfrmMain
         end
         object cxGrid1DBTableView1QueryType: TcxGridDBColumn
           DataBinding.FieldName = 'QueryType'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid1DBTableView1Detail: TcxGridDBColumn
           DataBinding.FieldName = 'Detail'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid1DBTableView1App: TcxGridDBColumn
           DataBinding.FieldName = 'App'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid1DBTableView1Owner: TcxGridDBColumn
           DataBinding.FieldName = 'Owner'
+          DataBinding.IsNullValueType = True
           Width = 87
         end
         object cxGrid1DBTableView1Version: TcxGridDBColumn
           DataBinding.FieldName = 'Version'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid1DBTableView1Info: TcxGridDBColumn
           DataBinding.FieldName = 'Info'
+          DataBinding.IsNullValueType = True
           PropertiesClassName = 'TcxPopupEditProperties'
           Properties.HideSelection = False
           Properties.PopupControl = popupMemoEdit
@@ -164,10 +181,12 @@ object frmMain: TfrmMain
         end
         object cxGrid1DBTableView1Prefilter_Prefix: TcxGridDBColumn
           DataBinding.FieldName = 'Prefilter_Prefix'
+          DataBinding.IsNullValueType = True
           Visible = False
         end
         object cxGrid1DBTableView1LastModified: TcxGridDBColumn
           DataBinding.FieldName = 'LastModified'
+          DataBinding.IsNullValueType = True
         end
       end
       object cxGrid1Level1: TcxGridLevel
@@ -218,42 +237,53 @@ object frmMain: TfrmMain
         OptionsView.Footer = True
         OptionsView.Indicator = True
         OptionsView.ShowColumnFilterButtons = sfbAlways
+        Styles.Content = cxStyle1
         object cxGrid2DBTableView1ID: TcxGridDBColumn
           DataBinding.FieldName = 'ID'
+          DataBinding.IsNullValueType = True
           Width = 32
         end
         object cxGrid2DBTableView1SID: TcxGridDBColumn
           DataBinding.FieldName = 'SID'
+          DataBinding.IsNullValueType = True
           Width = 39
         end
         object cxGrid2DBTableView1Source_UID: TcxGridDBColumn
           DataBinding.FieldName = 'Source_UID'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1BaseUID: TcxGridDBColumn
           DataBinding.FieldName = 'Base_UID'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1LastModified: TcxGridDBColumn
           DataBinding.FieldName = 'LastModified'
+          DataBinding.IsNullValueType = True
           Width = 84
         end
         object cxGrid2DBTableView1App: TcxGridDBColumn
           DataBinding.FieldName = 'App'
+          DataBinding.IsNullValueType = True
           Width = 35
         end
         object cxGrid2DBTableView1Version: TcxGridDBColumn
           DataBinding.FieldName = 'Version'
+          DataBinding.IsNullValueType = True
           Width = 42
         end
         object cxGrid2DBTableView1Subclass: TcxGridDBColumn
           DataBinding.FieldName = 'Subclass'
+          DataBinding.IsNullValueType = True
           Visible = False
           GroupIndex = 1
         end
         object cxGrid2DBTableView1Type: TcxGridDBColumn
           DataBinding.FieldName = 'Type'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Description: TcxGridDBColumn
           DataBinding.FieldName = 'Description'
+          DataBinding.IsNullValueType = True
           Options.FilterRowOperator = foContains
           SortIndex = 0
           SortOrder = soAscending
@@ -261,86 +291,112 @@ object frmMain: TfrmMain
         end
         object cxGrid2DBTableView1HighCapacity: TcxGridDBColumn
           DataBinding.FieldName = 'HighCapacity'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1KeyFields: TcxGridDBColumn
           DataBinding.FieldName = 'KeyFields'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1DateRange: TcxGridDBColumn
           DataBinding.FieldName = 'UsesDateRange'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1EndDate1: TcxGridDBColumn
           DataBinding.FieldName = 'UsesEndDate'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Active: TcxGridDBColumn
           DataBinding.FieldName = 'Active'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Security_Level: TcxGridDBColumn
           DataBinding.FieldName = 'Security_Level'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Owner: TcxGridDBColumn
           DataBinding.FieldName = 'Owner'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Last_Run: TcxGridDBColumn
           DataBinding.FieldName = 'Last_Run'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Class: TcxGridDBColumn
           DataBinding.FieldName = 'Class'
+          DataBinding.IsNullValueType = True
           Visible = False
           GroupIndex = 0
         end
         object cxGrid2DBTableView1StartDate: TcxGridDBColumn
           DataBinding.FieldName = 'StartDate'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1EndDate: TcxGridDBColumn
           DataBinding.FieldName = 'EndDate'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1InvnSelection: TcxGridDBColumn
           DataBinding.FieldName = 'InvnSelection'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Filter: TcxGridDBColumn
           DataBinding.FieldName = 'Filter'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Tag: TcxGridDBColumn
           DataBinding.FieldName = 'Tag'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1UseLayout: TcxGridDBColumn
           DataBinding.FieldName = 'UseLayout'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Fastload: TcxGridDBColumn
           DataBinding.FieldName = 'Fastload'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Time: TcxGridDBColumn
           DataBinding.FieldName = 'Time?'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Prefilter_Prefix: TcxGridDBColumn
           DataBinding.FieldName = 'Prefilter_Prefix'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1DynamicDate: TcxGridDBColumn
           DataBinding.FieldName = 'DynamicDate'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1X: TcxGridDBColumn
           DataBinding.FieldName = 'X'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Y: TcxGridDBColumn
           DataBinding.FieldName = 'Y'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1DMAType: TcxGridDBColumn
           DataBinding.FieldName = 'DMAType'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Info: TcxGridDBColumn
           DataBinding.FieldName = 'Info'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Column1: TcxGridDBColumn
           Caption = 'oldDateRange'
           DataBinding.FieldName = 'Daterange?'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Column2: TcxGridDBColumn
           Caption = 'OldEndDate'
           DataBinding.FieldName = 'EndDate?'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1ColumnNames: TcxGridDBColumn
           Caption = 'Column Names'
           DataBinding.FieldName = 'ColumnNames'
+          DataBinding.IsNullValueType = True
           PropertiesClassName = 'TcxPopupEditProperties'
           Properties.LookupItemsSorted = True
           Properties.PopupControl = popupMemoEdit
@@ -349,20 +405,25 @@ object frmMain: TfrmMain
         object cxGrid2DBTableView1UsesSubFilter: TcxGridDBColumn
           Caption = 'Sub Filter'
           DataBinding.FieldName = 'UsesSubFilter'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1SubFilterName: TcxGridDBColumn
           Caption = 'Sub Filter Name'
           DataBinding.FieldName = 'SubFilterName'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1UsesStoreFilter: TcxGridDBColumn
           DataBinding.FieldName = 'UsesStoreFilter'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1StoreFilterName: TcxGridDBColumn
           Caption = 'Store Filter Name'
           DataBinding.FieldName = 'StoreFilterName'
+          DataBinding.IsNullValueType = True
         end
         object cxGrid2DBTableView1Column3: TcxGridDBColumn
           DataBinding.FieldName = 'EXECSQL'
+          DataBinding.IsNullValueType = True
         end
       end
       object cxGrid2Level1: TcxGridLevel
@@ -724,8 +785,15 @@ object frmMain: TfrmMain
       Align = alClient
       DataBinding.DataField = 'SQL'
       DataBinding.DataSource = dsSourceQueries
+      ParentFont = False
       Properties.ScrollBars = ssBoth
+      Style.Font.Charset = ANSI_CHARSET
+      Style.Font.Color = clWindowText
+      Style.Font.Height = -11
+      Style.Font.Name = 'Consolas'
+      Style.Font.Style = []
       Style.LookAndFeel.NativeStyle = False
+      Style.IsFontAssigned = True
       StyleDisabled.LookAndFeel.NativeStyle = False
       StyleFocused.LookAndFeel.NativeStyle = False
       StyleHot.LookAndFeel.NativeStyle = False
@@ -740,8 +808,15 @@ object frmMain: TfrmMain
       Align = alLeft
       DataBinding.DataField = 'EXECSQL'
       DataBinding.DataSource = dsSourceQueries
+      ParentFont = False
       Properties.ScrollBars = ssBoth
+      Style.Font.Charset = ANSI_CHARSET
+      Style.Font.Color = clWindowText
+      Style.Font.Height = -11
+      Style.Font.Name = 'Consolas'
+      Style.Font.Style = []
       Style.LookAndFeel.NativeStyle = False
+      Style.IsFontAssigned = True
       StyleDisabled.LookAndFeel.NativeStyle = False
       StyleFocused.LookAndFeel.NativeStyle = False
       StyleHot.LookAndFeel.NativeStyle = False
@@ -773,7 +848,7 @@ object frmMain: TfrmMain
     Width = 1484
   end
   object ABSDatabase1: TABSDatabase
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseFileName = 'Source\RP9\RP9.abs'
     DatabaseName = 'FQContent'
     Exclusive = False
@@ -786,7 +861,7 @@ object frmMain: TfrmMain
     Top = 88
   end
   object ABSTable1: TABSTable
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -797,7 +872,7 @@ object frmMain: TfrmMain
     Top = 88
   end
   object tSourceQuery: TABSTable
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -1012,7 +1087,7 @@ object frmMain: TfrmMain
     Top = 448
   end
   object tAreas: TABSTable
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -1027,7 +1102,7 @@ object frmMain: TfrmMain
     Top = 288
   end
   object tAreaMembers: TABSTable
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -1037,7 +1112,7 @@ object frmMain: TfrmMain
     Top = 448
   end
   object qAreaListbyUID: TABSQuery
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -1064,7 +1139,7 @@ object frmMain: TfrmMain
       end>
   end
   object tVersion: TABSTable
-    CurrentVersion = '7.91 '
+    CurrentVersion = '7.93 '
     DatabaseName = 'FQContent'
     InMemory = False
     ReadOnly = False
@@ -1084,5 +1159,16 @@ object frmMain: TfrmMain
     SkinName = 'UserSkin'
     Left = 184
     Top = 192
+  end
+  object cxStyleRepository1: TcxStyleRepository
+    PixelsPerInch = 96
+    object cxStyle1: TcxStyle
+      AssignedValues = [svFont]
+      Font.Charset = ANSI_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -12
+      Font.Name = 'Consolas'
+      Font.Style = []
+    end
   end
 end

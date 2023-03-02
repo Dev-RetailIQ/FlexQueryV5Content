@@ -6477,8 +6477,10 @@ END
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressLibrary\Sources\dxOffice11.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressLibrary\Sources\dxSkinInfo.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressLibrary\Sources\cxLookAndFeelPainters.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressLibrary\Sources\cxLookAndFeelPainters_svg.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressLibrary\Sources\cxControls.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxEdit.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxEdit_svg.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxScrollCursors.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinBlack.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinBlue.res */
@@ -6526,16 +6528,19 @@ END
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressLayout Control\Sources\dxLayoutEditForm.DFM */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressLayout Control\Sources\dxLayoutCustomizeForm.DFM */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\dxMessageDialog.dfm */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxNavigator_svg.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\FilterControlIcons.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet Core\Sources\dxSpreadSheetCore.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet Core\Sources\dxExpressionEditor.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet Core\Sources\dxSpreadSheetConditionalFormattingIconSet.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet Core\Sources\dxSpreadSheetConditionalFormattingIconSet_svg.res */
 /* c:\program files (x86)\embarcadero\studio\22.0\lib\Win32\release\ExtDlgs.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\dxCameraControlRes.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\dxCameraDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\dxShellColumnCustomization.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\dxShellCustomDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxImage.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxImage_svg.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxFilterDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\cxFilterControlDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressQuantumGrid\Sources\cxGridViewLayoutCustomizationForm.dfm */
@@ -6561,6 +6566,7 @@ END
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinVisualStudio2013Light.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinTheBezier.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressQuantumTreeList\Sources\cxTL.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressQuantumTreeList\Sources\cxTL_svg.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressEditors Library\Sources\dxColorDialogForm.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetFormatXLSXReader.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetInplaceEdit.res */
@@ -6580,6 +6586,7 @@ END
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetUnhideSheetDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetPasteSpecialDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetPopupMenu.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetPopupMenu_svg.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressOfficeCore Library\Sources\dxCustomPreview.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetPageSetupHeaderFooterDialog.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSpreadSheet\Sources\dxSpreadSheetPageSetupDialog.dfm */
