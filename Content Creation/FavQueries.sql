@@ -41,7 +41,6 @@ Select
   Viewer,
   Tag,
   ExpandPivot,
-  OpenAfterExport,
   App,
   Source,
   Filter,
@@ -105,7 +104,7 @@ select
   Viewer,
   Tag,
   ExpandPivot,
-  OpenAfterExport,
+ 
   Source,
   Filter,
   Connection_Row_ID,
@@ -184,8 +183,8 @@ right join
   Groups
 on Groups.Group_UID=GroupQuerySettings.Group_UID
 
-where (Group_Owner = '' or Group_Owner='DEVELOPMENT2\JEFF')
 
+where (Group_Owner = '' or Group_Owner='DEVELOPMENT2\jeff')
 ) GrpDetails
  right join 
   MyFlexQuery
@@ -206,8 +205,8 @@ where
 
 
 
-and (Owner = '' or Owner='DEVELOPMENT2\JEFF')
 
+and (Owner = '' or Owner='DEVELOPMENT2\jeff')
 
 
 

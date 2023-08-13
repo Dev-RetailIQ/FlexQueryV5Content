@@ -3030,9 +3030,9 @@
 #define System_RTLConsts_SNoTableOfContents 65325
 #define System_RTLConsts_SNoTopics 65326
 #define System_RTLConsts_SNothingFound 65327
-#define System_RTLConsts_hNoFilterViewer 65328
-#define System_RTLConsts_sArgumentInvalid 65329
-#define System_RTLConsts_sArgumentOutOfRange_Index 65330
+#define System_RTLConsts_SLocalTimeInvalid 65328
+#define System_RTLConsts_hNoFilterViewer 65329
+#define System_RTLConsts_sArgumentInvalid 65330
 #define System_RTLConsts_sArgumentOutOfRange_StringIndex 65331
 #define System_RTLConsts_sArgumentOutOfRange_InvalidUTF32 65332
 #define System_RTLConsts_sArgument_InvalidHighSurrogate 65333
@@ -3046,38 +3046,38 @@
 #define System_RTLConsts_sInvalidInitialCount 65341
 #define System_RTLConsts_sInvalidDecrementCount 65342
 #define System_RTLConsts_sInvalidIncrementCount 65343
-#define System_RTLConsts_SWriteError 65344
-#define System_RTLConsts_SThreadCreateError 65345
-#define System_RTLConsts_SThreadError 65346
-#define System_RTLConsts_SThreadExternalTerminate 65347
-#define System_RTLConsts_SThreadExternalWait 65348
-#define System_RTLConsts_SThreadStartError 65349
-#define System_RTLConsts_SThreadExternalCheckTerminated 65350
-#define System_RTLConsts_SThreadExternalSetReturnValue 65351
-#define System_RTLConsts_SParamIsNil 65352
-#define System_RTLConsts_SParamIsNegative 65353
-#define System_RTLConsts_SInputBufferExceed 65354
-#define System_RTLConsts_SInvalidCharsInPath 65355
-#define System_RTLConsts_SInvalidCharsInFileName 65356
-#define System_RTLConsts_SDriveNotFound 65357
-#define System_RTLConsts_SMissingDateTimeField 65358
-#define System_RTLConsts_SLocalTimeInvalid 65359
-#define System_RTLConsts_SNumberExpected 65360
-#define System_RTLConsts_SAnsiUTF8Expected 65361
-#define System_RTLConsts_SParseError 65362
-#define System_RTLConsts_SPropertyException 65363
-#define System_RTLConsts_SReadError 65364
-#define System_RTLConsts_SReadOnlyProperty 65365
-#define System_RTLConsts_SRegCreateFailed 65366
-#define System_RTLConsts_SRegGetDataFailed 65367
-#define System_RTLConsts_SRegSetDataFailed 65368
-#define System_RTLConsts_SResNotFound 65369
-#define System_RTLConsts_SSeekNotImplemented 65370
-#define System_RTLConsts_SSortedListError 65371
-#define System_RTLConsts_SStringExpected 65372
-#define System_RTLConsts_SSymbolExpected 65373
-#define System_RTLConsts_SUnknownGroup 65374
-#define System_RTLConsts_SUnknownProperty 65375
+#define System_RTLConsts_SUnknownProperty 65344
+#define System_RTLConsts_SWriteError 65345
+#define System_RTLConsts_SThreadCreateError 65346
+#define System_RTLConsts_SThreadError 65347
+#define System_RTLConsts_SThreadExternalTerminate 65348
+#define System_RTLConsts_SThreadExternalWait 65349
+#define System_RTLConsts_SThreadStartError 65350
+#define System_RTLConsts_SThreadExternalCheckTerminated 65351
+#define System_RTLConsts_SThreadExternalSetReturnValue 65352
+#define System_RTLConsts_SParamIsNil 65353
+#define System_RTLConsts_SParamIsNegative 65354
+#define System_RTLConsts_SInputBufferExceed 65355
+#define System_RTLConsts_SInvalidCharsInPath 65356
+#define System_RTLConsts_SInvalidCharsInFileName 65357
+#define System_RTLConsts_SDriveNotFound 65358
+#define System_RTLConsts_SMissingDateTimeField 65359
+#define System_RTLConsts_SNoComSupport 65360
+#define System_RTLConsts_SNumberExpected 65361
+#define System_RTLConsts_SAnsiUTF8Expected 65362
+#define System_RTLConsts_SParseError 65363
+#define System_RTLConsts_SPropertyException 65364
+#define System_RTLConsts_SReadError 65365
+#define System_RTLConsts_SReadOnlyProperty 65366
+#define System_RTLConsts_SRegCreateFailed 65367
+#define System_RTLConsts_SRegGetDataFailed 65368
+#define System_RTLConsts_SRegSetDataFailed 65369
+#define System_RTLConsts_SResNotFound 65370
+#define System_RTLConsts_SSeekNotImplemented 65371
+#define System_RTLConsts_SSortedListError 65372
+#define System_RTLConsts_SStringExpected 65373
+#define System_RTLConsts_SSymbolExpected 65374
+#define System_RTLConsts_SUnknownGroup 65375
 #define System_RTLConsts_SInvalidImage 65376
 #define System_RTLConsts_SInvalidMask 65377
 #define System_RTLConsts_SInvalidName 65378
@@ -3092,8 +3092,8 @@
 #define System_RTLConsts_SListCapacityError 65387
 #define System_RTLConsts_SListCountError 65388
 #define System_RTLConsts_SListIndexError 65389
-#define System_RTLConsts_SMemoryStreamError 65390
-#define System_RTLConsts_SNoComSupport 65391
+#define System_RTLConsts_SListIndexErrorExt 65390
+#define System_RTLConsts_SMemoryStreamError 65391
 #define System_SysConst_SOperationCancelled 65392
 #define System_RTLConsts_SAncestorNotFound 65393
 #define System_RTLConsts_SAssignError 65394
@@ -6262,9 +6262,9 @@ BEGIN
 	System_RTLConsts_SNoTableOfContents,	L"Unable to find a Table of Contents"
 	System_RTLConsts_SNoTopics,	L"No topic-based help system installed"
 	System_RTLConsts_SNothingFound,	L"No help found for %s"
+	System_RTLConsts_SLocalTimeInvalid,	L"The given \"%s\" local time is invalid (situated within the missing period prior to DST)."
 	System_RTLConsts_hNoFilterViewer,	L"No help viewer that supports filters"
 	System_RTLConsts_sArgumentInvalid,	L"Invalid argument"
-	System_RTLConsts_sArgumentOutOfRange_Index,	L"Index out of range (%d).  Must be >= 0 and < %d"
 	System_RTLConsts_sArgumentOutOfRange_StringIndex,	L"String index out of range (%d).  Must be >= %d and <= %d"
 	System_RTLConsts_sArgumentOutOfRange_InvalidUTF32,	L"Invalid UTF32 character value.  Must be >= 0 and <= $10FFFF, excluding surrogate pair ranges"
 	System_RTLConsts_sArgument_InvalidHighSurrogate,	L"High surrogate char without a following low surrogate char at index: %d. Check that the string is encoded properly"
@@ -6278,6 +6278,7 @@ BEGIN
 	System_RTLConsts_sInvalidInitialCount,	L"Invalid Count: %d"
 	System_RTLConsts_sInvalidDecrementCount,	L"Invalid Decrement Count: %d"
 	System_RTLConsts_sInvalidIncrementCount,	L"Invalid Increment Count: %d"
+	System_RTLConsts_SUnknownProperty,	L"Property %s does not exist"
 	System_RTLConsts_SWriteError,	L"Stream write error"
 	System_RTLConsts_SThreadCreateError,	L"Thread creation error: %s"
 	System_RTLConsts_SThreadError,	L"Thread Error: %s (%d)"
@@ -6293,7 +6294,7 @@ BEGIN
 	System_RTLConsts_SInvalidCharsInFileName,	L"Invalid characters in file name"
 	System_RTLConsts_SDriveNotFound,	L"The drive cannot be found"
 	System_RTLConsts_SMissingDateTimeField,	L"?"
-	System_RTLConsts_SLocalTimeInvalid,	L"The given \"%s\" local time is invalid (situated within the missing period prior to DST)."
+	System_RTLConsts_SNoComSupport,	L"%s has not been registered as a COM class"
 	System_RTLConsts_SNumberExpected,	L"Number expected"
 	System_RTLConsts_SAnsiUTF8Expected,	L"ANSI or UTF8 encoding expected"
 	System_RTLConsts_SParseError,	L"%s on line %d"
@@ -6309,7 +6310,6 @@ BEGIN
 	System_RTLConsts_SStringExpected,	L"String expected"
 	System_RTLConsts_SSymbolExpected,	L"%s expected"
 	System_RTLConsts_SUnknownGroup,	L"%s not in a class registration group"
-	System_RTLConsts_SUnknownProperty,	L"Property %s does not exist"
 	System_RTLConsts_SInvalidImage,	L"Invalid stream format"
 	System_RTLConsts_SInvalidMask,	L"'%s' is an invalid mask at (%d)"
 	System_RTLConsts_SInvalidName,	L"''%s'' is not a valid component name"
@@ -6324,8 +6324,8 @@ BEGIN
 	System_RTLConsts_SListCapacityError,	L"List capacity out of bounds (%d)"
 	System_RTLConsts_SListCountError,	L"List count out of bounds (%d)"
 	System_RTLConsts_SListIndexError,	L"List index out of bounds (%d)"
+	System_RTLConsts_SListIndexErrorExt,	L"List index out of bounds (%0:d).  %2:s object range is 0..%1:d"
 	System_RTLConsts_SMemoryStreamError,	L"Out of memory while expanding memory stream"
-	System_RTLConsts_SNoComSupport,	L"%s has not been registered as a COM class"
 	System_SysConst_SOperationCancelled,	L"Operation Cancelled"
 	System_RTLConsts_SAncestorNotFound,	L"Ancestor for '%s' not found"
 	System_RTLConsts_SAssignError,	L"Cannot assign a %s to a %s"
@@ -6602,7 +6602,9 @@ END
 /* D:\GIT Workspace\FlexQuery\Source\FQCreate\ufrmInfo.dfm */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressBars\Sources\dxStatusBar.res */
 /* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinOffice2019Colorful.res */
-/* D:\GIT Workspace\FlexQuery\Source\FQCreate\umain.dfm */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinOffice2019Black.res */
+/* C:\Program Files (x86)\DevExpress\VCL\ExpressSkins Library\Sources\dxSkinOffice2019DarkGray.res */
+/* D:\GIT Workspace\FlexQuery\Source\FQCreate\ufrmmain.dfm */
 /* c:\program files (x86)\embarcadero\studio\22.0\lib\Win32\release\CategoryButtons.res */
 /* D:\GIT Workspace\FlexQuery\Source\FQCreate.res */
 /* D:\GIT Workspace\FlexQuery\Source\FQCreate.drf */
