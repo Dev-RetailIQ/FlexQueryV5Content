@@ -1,173 +1,511 @@
-SELECT 
-    rpsods.invn_sbs_item.sid                      AS INVN_SID, 
-    CREATEDBY.created_datetime                    AS INVN_CREATEDBY_CREATED_DATETIME, 
-    CREATEDBY.active                              AS INVN_CREATEDBY_ACTIVE, 
-    CREATEDBY.empl_id                             AS INVN_CREATEDBY_EMPL_ID, 
-    CREATEDBY.empl_name                           AS INVN_CREATEDBY_EMPL_NAME, 
-    CREATEDBY.empl_no1                            AS INVN_CREATEDBY_EMPL_NO1, 
-    CREATEDBY.empl_no2                            AS INVN_CREATEDBY_EMPL_NO2, 
-    CREATEDBY.full_name                           AS INVN_CREATEDBY_FULL_NAME, 
-    CREATEDBY.admin                               AS INVN_CREATEDBY_ADMIN, 
-    MODIFIEDBY.modified_datetime                  AS INVN_MODIFIEDBY_MODIFIED_DATETIME, 
-    MODIFIEDBY.active                             AS INVN_MODIFIEDBY_ACTIVE, 
-    MODIFIEDBY.empl_id                            AS INVN_MODIFIEDBY_EMPL_ID, 
-    MODIFIEDBY.empl_name                          AS INVN_MODIFIEDBY_EMPL_NAME, 
-    MODIFIEDBY.empl_no1                           AS INVN_MODIFIEDBY_EMPL_NO1, 
-    MODIFIEDBY.empl_no2                           AS INVN_MODIFIEDBY_EMPL_NO2, 
-    MODIFIEDBY.full_name                          AS INVN_MODIFIEDBY_FULLNAME, 
-    MODIFIEDBY.admin                              AS INVN_MODIFIEDBY_ADMIN, 
-    rpsods.invn_sbs_item.active                   AS INVN_ACTIVE, 
-    rpsods.invn_sbs_item.invn_item_uid            AS INVN_ITEM_UID, 
-    rpsods.invn_sbs_item.origin_application       AS INVN_ORIGIN_APPLICATION, 
-    rpsods.invn_sbs_item.use_qty_decimals         AS INVN_USE_QTY_DECIMALS, 
-    rpsods.invn_sbs_item.alu                      AS INVN_ALU, 
-    rpsods.invn_sbs_item.description              AS INVN_DESCRIPTION, 
-    rpsods.invn_sbs_item.description1             AS INVN_DESCRIPTION1, 
-    rpsods.invn_sbs_item.description2             AS INVN_DESCRIPTION2, 
-    rpsods.invn_sbs_item.description3             AS INVN_DESCRIPTION2, 
-    rpsods.invn_sbs_item.description4             AS INVN_DESCRIPTION3, 
-    rpsods.invn_sbs_item.discontinued_date        AS INVN_DISCONTINUED_DATE, 
-    rpsods.invn_sbs_item.disc_schedule_sid        AS INVN_DISC_SCHEDULE_SID, 
-    rpsods.invn_sbs_item.dcs_sid                  AS INVN_DCS_SID, 
-    rpsods.invn_sbs_item.vend_sid                 AS INVN_VEND_SID, 
-    rpsods.dcs.dcs_code                           AS INVN_DCS_CODE, 
-    rpsods.invn_sbs_item.sbs_sid                  AS INVN_SBS_SID, 
-    rpsods.invn_sbs_item.description1_uc          AS INVN_DESCRIPTION1_UC, 
-    rpsods.invn_sbs_item.long_description         AS INVN_LONG_DESCRIPTION, 
-    rpsods.vendor.vend_code                       AS INVN_VEND_CODE, 
-    rpsods.vendor.vend_name                       AS INVN_VEND_NAME, 
-    rpsods.vendor.vend_lead_time                  AS INVN_VEND_LEAD_TIME, 
-    rpsods.vendor.active                          AS INVN_VEND_ACTIVE, 
-    rpsods.dcs.active                             AS INVN_DCS_ACTIVE, 
-    rpsods.dcs.d_name                             AS INVN_DEPT_NAME, 
-    rpsods.dcs.d_long_name                        AS INVN_DEPT_LONG_NAME, 
-    rpsods.dcs.c_name                             AS INVN_CLASS_NAME, 
-    rpsods.dcs.c_long_name                        AS INVN_CLASS_LONG_NAME, 
-    rpsods.dcs.s_name                             AS INVN_SUBCLASS_NAME, 
-    rpsods.dcs.s_long_name                        AS INVN_SUBCLASS_LONG_NAME, 
-    rpsods.currency.alphabetic_code               AS INVN_CURRENCY_ALPHABETIC_CODE, 
-    rpsods.currency.currency_name                 AS INVN_CURRENCY_NAME, 
-    rpsods.invn_sbs_item.attribute                AS INVN_ATTRIBUTE, 
-    rpsods.invn_sbs_item.item_size                AS INVN_ITEM_SIZE, 
-    rpsods.invn_sbs_item.cost                     AS INVN_COST, 
-    rpsods.invn_sbs_item.fc_cost                  AS INVN_FC_COST, 
-    rpsods.invn_sbs_item.last_rcvd_cost           AS INVN_LAST_RCVD_COST, 
-    rpsods.invn_sbs_item.non_inventory            AS INVN_NON_INVENTORY, 
-    rpsods.invn_sbs_item.non_commited             AS INVN_NON_COMMITTED, 
-    rpsods.invn_sbs_item.orderable                AS INVN_ORDERABLE, 
-    rpsods.invn_sbs_item.upc                      AS INVN_UPC, 
-    rpsods.invn_sbs_item.item_no                  AS INVN_ITEM_NO, 
-    rpsods.invn_sbs_item.fst_price                AS INVN_FST_PRICE, 
-    rpsods.invn_sbs_item.first_rcvd_date          AS INVN_FIRST_RCVD_DATE, 
-    rpsods.invn_sbs_item.last_rcvd_date           AS INVN_LAST_RCVD_DATE, 
-    rpsods.invn_sbs_item.last_sold_date           AS INVN_LAST_SOLD_DATE, 
-    rpsods.invn_sbs_item.markdown_date            AS INVN_MARKDOWN_DATE, 
-    rpsods.invn_sbs_item.max_disc_perc1           AS INVN_MAX_DISC_PERC1, 
-    rpsods.invn_sbs_item.max_disc_perc2           AS INVN_MAX_DISC_PERC2, 
-    rpsods.invn_sbs_item.orderable_date           AS INVN_ORDERABLE_DATE, 
-    rpsods.invn_sbs_item.qty_per_case             AS INVN_QTY_PER_CASE, 
-    rpsods.invn_sbs_item.regional                 AS INVN_REGIONAL, 
-    rpsods.invn_sbs_item.sellable_date            AS INVN_SELLABLE_DATE, 
-    rpsods.invn_sbs_item.spif                     AS INVN_SPIF, 
-    rpsods.invn_sbs_item.style_sid                AS INVN_STYLE_SID, 
-    rpsods.invn_style.style_code                  AS INVN_STYLE_CODE, 
-    rpsods.invn_sbs_item.tax_code_sid             AS INVN_TAX_CODE_SID, 
-    rpsods.tax_code.tax_code                      AS INVN_TAX_CODE, 
-    rpsods.tax_code.tax_name                      AS INVN_TAX_CODE_NAME, 
-    rpsods.invn_sbs_item.udf1_date                AS INVN_UDF1_DATE, 
-    rpsods.invn_sbs_item.udf1_float               AS INVN_UDF1_FLOAT, 
-    rpsods.invn_sbs_item.udf1_string              AS INVN_UDF1_STRING, 
-    rpsods.invn_sbs_item.udf2_date                AS INVN_UDF2_DATE, 
-    rpsods.invn_sbs_item.udf2_float               AS INVN_UDF2_FLOAT, 
-    rpsods.invn_sbs_item.udf2_string              AS INVN_UDF2_STRING, 
-    rpsods.invn_sbs_item.udf3_date                AS INVN_UDF3_DATE, 
-    rpsods.invn_sbs_item.udf3_float               AS INVN_UDF3_FLOAT, 
-    rpsods.invn_sbs_item.udf3_string              AS INVN_UDF3_STRING, 
-    rpsods.invn_sbs_item.udf4_string              AS INVN_UDF4_STRING, 
-    rpsods.invn_sbs_item.udf5_string              AS INVN_UDF5_STRING, 
-    rpsods.invn_sbs_item.serial_type              AS INVN_SERIAL_TYPE, 
-    rpsods.invn_sbs_item.lot_type                 AS INVN_LOT_TYPE, 
-    rpsods.invn_sbs_item.kit_type                 AS INVN_KIT_TYPE, 
-    rpsods.scale.scale_name                       AS INVN_SCALE_NAME, 
-    rpsods.invn_sbs_item.promo_qtydiscweight      AS INVN_PROMO_QTYDISCWEIGHT, 
-    rpsods.invn_sbs_item.promo_invenexclude       AS INVN_PROMO_INVNEXCLUDE, 
-    rpsods.invn_sbs_item.lty_price_in_points      AS INVN_LTY_PRICE_IN_POINTS, 
-    rpsods.invn_sbs_item.lty_points_earned        AS INVN_LTY_POINTS_EARNED, 
-    rpsods.invn_sbs_item.item_state               AS INVN_ITEM_STATE, 
-    rpsods.invn_sbs_item.publish_status           AS INVN_PUBLISH_STATUS, 
-    rpsods.invn_sbs_item.vendor_list_cost         AS INVN_VENDOR_LIST_COST, 
-    rpsods.invn_sbs_item.min_ord_qty              AS INVN_MIN_ORD_QTY, 
-    rpsods.invn_sbs_item.trade_disc_perc          AS INVN_TRADE_DISC_PERC, 
-    rpsods.invn_sbs_item.text1                    AS INVN_TEXT1, 
-    rpsods.invn_sbs_item.text2                    AS INVN_TEXT2, 
-    rpsods.invn_sbs_item.text3                    AS INVN_TEXT3, 
-    rpsods.invn_sbs_item.text4                    AS INVN_TEXT4, 
-    rpsods.invn_sbs_item.text5                    AS INVN_TEXT5, 
-    rpsods.invn_sbs_item.text6                    AS INVN_TEXT6, 
-    rpsods.invn_sbs_item.text7                    AS INVN_TEXT7, 
-    rpsods.invn_sbs_item.text8                    AS INVN_TEXT8, 
-    rpsods.invn_sbs_item.text9                    AS INVN_TEXT9, 
-    rpsods.invn_sbs_item.text10                   AS INVN_TEXT10, 
-    rpsods.invn_sbs_item.alu_uc                   AS INVN_ALU_UC, 
-    rpsods.invn_sbs_item.height                   AS INVN_HEIGHT, 
-    rpsods.invn_sbs_item.length                   AS INVN_LENGTH, 
-    rpsods.invn_sbs_item.width                    AS INVN_WIDTH, 
-    rpsods.invn_sbs_item.special_order            AS INVN_SPECIAL_ORDER, 
-    rpsods.invn_sbs_item.external_transfer_status AS INVN_EXTERNAL_TRANSFER_STATUS, 
-    rpsods.invn_sbs_item.MEASURE_UNIT             AS INVN_MEASURE_UNIT, 
-    rpsods.invn_sbs_item.SHIP_MEASUREMENT1        AS INVN_SHIP_MEASUREMENT1, 
-    rpsods.invn_sbs_item.SHIP_MEASUREMENT2        AS INVN_SHIP_MEASUREMENT2 
-FROM 
-    rpsods.invn_sbs_item 
-LEFT OUTER JOIN 
-    rpsods.employee CREATEDBY 
-ON 
-    ( 
-        rpsods.invn_sbs_item.created_by = CREATEDBY.sid) 
-LEFT OUTER JOIN 
-    rpsods.employee MODIFIEDBY 
-ON 
-    ( 
-        rpsods.invn_sbs_item.modified_by = MODIFIEDBY.created_by) 
-LEFT OUTER JOIN 
-    rpsods.dcs 
-ON 
-    ( 
-        rpsods.invn_sbs_item.dcs_sid = rpsods.dcs.sid) 
-AND 
-    ( 
-        rpsods.invn_sbs_item.sbs_sid = rpsods.dcs.sbs_sid) 
-LEFT OUTER JOIN 
-    rpsods.vendor 
-ON 
-    ( 
-        rpsods.invn_sbs_item.vend_sid = rpsods.vendor.sid) 
-AND 
-    ( 
-        rpsods.invn_sbs_item.sbs_sid = rpsods.vendor.sbs_sid) 
-LEFT OUTER JOIN 
-    rpsods.currency 
-ON 
-    ( 
-        rpsods.invn_sbs_item.currency_sid = rpsods.currency.sid) 
-LEFT OUTER JOIN 
-    rpsods.invn_style 
-ON 
-    ( 
-        rpsods.invn_sbs_item.style_sid = rpsods.invn_style.sid) 
-LEFT OUTER JOIN 
-    rpsods.tax_code 
-ON 
-    ( 
-        rpsods.invn_sbs_item.tax_code_sid = rpsods.tax_code.sid) 
-AND 
-    ( 
-        rpsods.invn_sbs_item.sbs_sid = rpsods.tax_code.sbs_sid) 
-LEFT OUTER JOIN 
-    rpsods.scale 
-ON 
-    ( 
-        rpsods.invn_sbs_item.scale_sid = rpsods.scale.sid) 
-AND 
-    ( 
-        rpsods.invn_sbs_item.sbs_sid = rpsods.scale.sbs_sid) ;
+Select
+SBS_NO,
+SBS_NAME,
+SBS_ACTIVE
+,
+  SBS_STYLE_DEF,
+SBS_BASE_CURRENCY_CODE,
+SBS_BASE_CURRENCY_NAME,
+SBS_ACTIVE_PRICE_LVL,
+SBS_ACTIVE_PRICE_LVL_NAME,
+SBS_SEASON_ID,
+SBS_SEASON_CODE,
+SBS_SEASON_NAME,
+SBS_SEASON_BEGIN,
+SBS_SEASON_END,
+SBS_DOC_NO_PREFIX,
+SBS_CAL_ID,
+SBS_CAL_TYPE,
+SBS_CAL_NAME,
+SBS_CAL_FREQUENCY,
+SBS_CAL_ANCHOR_DATE,
+SBS_CAL_BEGIN,
+SBS_CAL_END,
+SBS_CAL_PLAN_YEAR,
+SBS_STATUS,
+SBS_MASTER,
+SBS_DIM_UNITS,
+SBS_WEIGHT_UNITS,
+SBS_FOREIGN_CURRENCY_CODE,
+SBS_FOREIGN_CURRENCY_NAME,
+SBS_LANGUAGE_NAME,
+SBS_COUNTRY_CODE,
+SBS_COUNTRY_NAME,
+SBS_PREFERENCES,
+SBS_AUTO_SEASON,
+SBS_SEASON_APPLIED_DATETIME
+,
+  STORE_NO,
+STORE_CODE,
+GLOBAL_STORE_CODE,
+STORE_NAME,
+STORE_FISCAL_CODE,
+STORE_ACTIVE
+,
+  STORE_ADDRESS1,
+STORE_ADDRESS2,
+STORE_ADDRESS3,
+STORE_ADDRESS4,
+STORE_ADDRESS5,
+STORE_ADDRESS6,
+STORE_ZIP,
+STORE_PHONE1,
+STORE_PHONE2,
+STORE_TOTAL_SURFACE,
+STORE_DISPLAY_SURFACE,
+STORE_WINDOWS,
+STORE_FLOORS,
+STORE_FULL_TIME_EMPL,
+STORE_PART_TIME_EMPL,
+STORE_SEASONAL_EMPL,
+STORE_SALES_TARGET_PERC,
+STORE_UDF1_STRING,
+STORE_UDF2_STRING,
+STORE_UDF3_STRING,
+STORE_UDF4_STRING,
+STORE_UDF5_STRING,
+STORE_ISECOMMERCE_CATALOG,
+STORE_IS_WEBSTORE_CATALOG,
+STORE_PREFERENCES,
+STORE_SERVER_ADDRESS,
+STORE_TAX_AREA2_NAME,
+STORE_TAX_AREA_NAME,
+STORE_TYPE,
+STORE_PRICE_LVL,
+STORE_PRICE_LVL_NAME,
+STORE_PRICE_LVL_DESC, 
+  ADJ.ADJ_CREATEDBY,
+ADJ.ADJ_CREATED_DATETIME,
+ADJ.ADJ_MODIFIED_BY,
+ADJ.ADJ_MODIFIED_DATETIME,
+ADJ.ADJ_CONTROLLER_SID,
+ADJ.ADJ_ORIGIN_APPLICATION,
+ADJ.ADJ_POST_DATE,
+ADJ.ADJ_ROW_VERSION,
+ADJ.ADJ_TENANT_SID,
+ADJ.ADJ_NO,
+ADJ.ADJ_TYPE,
+ADJ.ADJ_CREATING_DOC_NO,
+ADJ.CREATING_DOC_TYPE,
+ADJ.ORIG_STORE_SID,
+ADJ.ADJ_ORIG_STATION,
+ADJ.ADJ_EMPL_NO1,
+ADJ.ADJ_EMPL_NO2,
+ADJ.ADJ_EMPL_NAME,
+ADJ.ADJ_EMPL_FULL_NAME,
+ADJ.ADJ_EMPL_USERNAME,
+ADJ.ADJ_PRICE_LVL_NAME,
+ADJ.ADJ_PRICE_LVL_DESCRIPTION,
+ADJ.ADJ_WORKSTATION_NO,
+ADJ.ADJ_WORKSTATION,
+ADJ.ADJ_WORKSTATION_TYPE,
+ADJ.STATUS,
+ADJ.ADJ_TAX_AREA_NAME,
+ADJ.ADJ_TAX_AREA2_NAME,
+ADJ.ADJ_USE_VAT,
+ADJ.ADJ_AUDITED,
+ADJ.ADJ_CMS,
+ADJ.ADJ_VERIFIED,
+ADJ.ADJ_WS_SEQ_NO,
+ADJ.ADJ_HELD,
+ADJ.ADJ_CONTROLLER,
+ADJ.ADJ_ORIG_CONTROLLER,
+ADJ.ADJ_CREATEDBY_NAME,
+ADJ.ADJ_CREATEDBY_FULL_NAME,
+ADJ.ADJ_MODIFIEDBY_NAME,
+ADJ.ADJ_MODIFIEDBY_FULL_NAME,
+ADJ.ADJ_DOC_REF_NO,
+ADJ.ADJ_NOTE,
+ADJ.ADJ_GL_FLAG,
+ADJ.ADJ_COPIED_FLAG,
+ADJ.ADJ_REVERSED_FLAG,
+ADJ.ADJ_TOT_ORIG_QTY,
+ADJ.ADJ_TOT_ADJ_QTY,
+ADJ.ADJ_TOT_ORIG_EXT_COST,
+ADJ.ADJ_TOT_ORIG_EXT_PRICE,
+ADJ.ADJ_TOT_ADJ_EXT_PRICE,
+ADJ.ADJ_TOT_ADJ_EXT_COST,
+ADJ.ADJ_TOT_ORIG_EXT_PRICE_WO_TAX,
+ADJ.ADJ_TOT_ADJ_EXT_PRICE_WO_TAX,
+ADJ.ADJ_TOT_ORIG_EXT_PRICE_W_TAX,
+ADJ.ADJ_TOT_ADJ_EXT_PRICE_W_TAX,
+ADJ.EXTERNAL_TRANSFER_STATUS,
+ADJ.ADJ_DOC_REASON_ID,
+ADJ.ADJ_DOC_REASON_TYPE,
+ADJ.ADJ_DOC_REASON_NAME,
+ADJ.ADJ_DOC_REASON_DESCRIPTION,
+ADJ.ADJ_REASON_ID,
+ADJ.ADJ_REASON_TYPE,
+ADJ.ADJ_REASON_NAME,
+ADJ.ADJ_REASON_DESCRIPTION
+from
+(
+SELECT
+  MS.STORE_SID,
+  MS.SBS_SID, 
+  SBS_NO,
+SBS_NAME,
+SBS_ACTIVE
+,
+  SBS_STYLE_DEF,
+SBS_BASE_CURRENCY_CODE,
+SBS_BASE_CURRENCY_NAME,
+SBS_ACTIVE_PRICE_LVL,
+SBS_ACTIVE_PRICE_LVL_NAME,
+SBS_SEASON_ID,
+SBS_SEASON_CODE,
+SBS_SEASON_NAME,
+SBS_SEASON_BEGIN,
+SBS_SEASON_END,
+SBS_DOC_NO_PREFIX,
+SBS_CAL_ID,
+SBS_CAL_TYPE,
+SBS_CAL_NAME,
+SBS_CAL_FREQUENCY,
+SBS_CAL_ANCHOR_DATE,
+SBS_CAL_BEGIN,
+SBS_CAL_END,
+SBS_CAL_PLAN_YEAR,
+SBS_STATUS,
+SBS_MASTER,
+SBS_DIM_UNITS,
+SBS_WEIGHT_UNITS,
+SBS_FOREIGN_CURRENCY_CODE,
+SBS_FOREIGN_CURRENCY_NAME,
+SBS_LANGUAGE_NAME,
+SBS_COUNTRY_CODE,
+SBS_COUNTRY_NAME,
+SBS_PREFERENCES,
+SBS_AUTO_SEASON,
+SBS_SEASON_APPLIED_DATETIME
+,
+  STORE_NO,
+STORE_CODE,
+GLOBAL_STORE_CODE,
+STORE_NAME,
+STORE_FISCAL_CODE,
+STORE_ACTIVE
+,
+  STORE_ADDRESS1,
+STORE_ADDRESS2,
+STORE_ADDRESS3,
+STORE_ADDRESS4,
+STORE_ADDRESS5,
+STORE_ADDRESS6,
+STORE_ZIP,
+STORE_PHONE1,
+STORE_PHONE2,
+STORE_TOTAL_SURFACE,
+STORE_DISPLAY_SURFACE,
+STORE_WINDOWS,
+STORE_FLOORS,
+STORE_FULL_TIME_EMPL,
+STORE_PART_TIME_EMPL,
+STORE_SEASONAL_EMPL,
+STORE_SALES_TARGET_PERC,
+STORE_UDF1_STRING,
+STORE_UDF2_STRING,
+STORE_UDF3_STRING,
+STORE_UDF4_STRING,
+STORE_UDF5_STRING,
+STORE_ISECOMMERCE_CATALOG,
+STORE_IS_WEBSTORE_CATALOG,
+STORE_PREFERENCES,
+STORE_SERVER_ADDRESS,
+STORE_TAX_AREA2_NAME,
+STORE_TAX_AREA_NAME,
+STORE_TYPE,
+STORE_PRICE_LVL,
+STORE_PRICE_LVL_NAME,
+STORE_PRICE_LVL_DESC
+FROM
+(SELECT
+    SBS_SID,
+    STORE_SID,
+    STORE_NO,
+    STORE_CODE,
+    GLOBAL_STORE_CODE,
+    STORE_NAME,
+    STORE_ACTIVE,
+    STORE_ADDRESS1,
+    STORE_ADDRESS2,
+    STORE_ADDRESS3,
+    STORE_ADDRESS4,
+    STORE_ADDRESS5,
+    STORE_ADDRESS6,
+    STORE_ZIP,
+    STORE_PHONE1,
+    STORE_PHONE2,
+    STORE_TOTAL_SURFACE,
+    STORE_DISPLAY_SURFACE,
+    STORE_WINDOWS,
+    STORE_FLOORS,
+    STORE_FULL_TIME_EMPL,
+    STORE_PART_TIME_EMPL,
+    STORE_SEASONAL_EMPL,
+    STORE_SALES_TARGET_PERC,
+    STORE_UDF1_STRING,
+    STORE_UDF2_STRING,
+    STORE_UDF3_STRING,
+    STORE_UDF4_STRING,
+    STORE_UDF5_STRING,
+    STORE_ISECOMMERCE_CATALOG,
+    STORE_IS_WEBSTORE_CATALOG,
+    STORE_PREFERENCES,
+    STORE_SERVER_ADDRESS,
+    STORE_FISCAL_CODE,
+    STORE_TAX_AREA2_NAME,
+    STORE_TAX_AREA_NAME,
+    STORE_TYPE,
+    STORE_PRICE_LVL,
+    STORE_PRICE_LVL_NAME,
+    STORE_PRICE_LVL_DESC
+FROM
+    (   SELECT
+            STORE.SID AS STORE_SID,
+            STORE.SBS_SID,
+            (   SELECT 
+                    SBS_NO 
+                FROM 
+                    rpsods.subsidiary s 
+                WHERE 
+                    s.SID = STORE.SBS_SID) SBS_NO,
+            STORE.STORE_NO,
+            STORE.STORE_CODE,
+            STORE.GLOBAL_STORE_CODE,
+            STORE.STORE_NAME,
+            STORE.ACTIVE               AS STORE_ACTIVE,
+            STORE.ADDRESS1             AS STORE_ADDRESS1,
+            STORE.ADDRESS2             AS STORE_ADDRESS2,
+            STORE.ADDRESS3             AS STORE_ADDRESS3,
+            STORE.ADDRESS4             AS STORE_ADDRESS4,
+            STORE.ADDRESS5             AS STORE_ADDRESS5,
+            STORE.ADDRESS6             AS STORE_ADDRESS6,
+            STORE.ZIP                  AS STORE_ZIP,
+            STORE.PHONE1               AS STORE_PHONE1,
+            STORE.PHONE2               AS STORE_PHONE2,
+            STORE.TOTAL_SURFACE        AS STORE_TOTAL_SURFACE,
+            STORE.DISPLAY_SURFACE      AS STORE_DISPLAY_SURFACE,
+            STORE.WINDOWS              AS STORE_WINDOWS,
+            STORE.FLOORS               AS STORE_FLOORS,
+            STORE.FULL_TIME_EMPL       AS STORE_FULL_TIME_EMPL,
+            STORE.PART_TIME_EMPL       AS STORE_PART_TIME_EMPL,
+            STORE.SEASONAL_EMPL        AS STORE_SEASONAL_EMPL,
+            STORE.SALES_TARGET_PERC    AS STORE_SALES_TARGET_PERC,
+            STORE.UDF1_STRING          AS STORE_UDF1_STRING,
+            STORE.UDF2_STRING          AS STORE_UDF2_STRING,
+            STORE.UDF3_STRING          AS STORE_UDF3_STRING,
+            STORE.UDF4_STRING          AS STORE_UDF4_STRING,
+            STORE.UDF5_STRING          AS STORE_UDF5_STRING,
+            STORE.IS_ECOMMERCE_CATALOG AS STORE_ISECOMMERCE_CATALOG,
+            STORE.IS_WEBSTORE_CATALOG  AS STORE_IS_WEBSTORE_CATALOG,
+            STORE.PREFERENCES          AS STORE_PREFERENCES,
+            STORE.SERVER_ADDRESS       AS STORE_SERVER_ADDRESS,
+            STORE.FISCAL_CODE          AS STORE_FISCAL_CODE,
+            TAXAREA2.TAX_AREA2_NAME    AS STORE_TAX_AREA2_NAME,
+            TAX_AREA.TAX_AREA_NAME     AS STORE_TAX_AREA_NAME,
+            STORE_TYPE.STORE_TYPE,
+            PRICE_LEVEL.PRICE_LVL             AS STORE_PRICE_LVL,
+            PRICE_LEVEL.PRICE_LVL_NAME        AS STORE_PRICE_LVL_NAME,
+            PRICE_LEVEL.PRICE_LVL_DESCRIPTION AS STORE_PRICE_LVL_DESC
+        FROM 
+            RPSODS.STORE
+        LEFT OUTER JOIN 
+            (   SELECT 
+                    TAX_AREA.SID,
+                    TAX_AREA.SBS_SID,
+                    TAX_AREA.TAX_AREA_NAME AS TAX_AREA2_NAME
+                FROM 
+                    RPSODS.TAX_AREA) TAXAREA2
+        ON 
+            STORE.TAX_AREA2_SID = TAXAREA2.SID
+        AND STORE.SBS_SID = TAXAREA2.SBS_SID
+        LEFT OUTER JOIN 
+            RPSODS.TAX_AREA
+        ON 
+            STORE.TAX_AREA_SID = TAX_AREA.SID
+        AND STORE.SBS_SID = TAX_AREA.SBS_SID
+        LEFT OUTER JOIN 
+            RPSODS.STORE_TYPE
+        ON 
+            STORE.STORE_TYPE_SID = STORE_TYPE.SID
+        AND STORE_TYPE.SBS_SID = STORE.SBS_SID
+        LEFT OUTER JOIN 
+            RPSODS.PRICE_LEVEL
+        ON 
+            STORE.ACTIVE_PRICE_LVL_SID = PRICE_LEVEL.SID
+        AND STORE.SBS_SID = PRICE_LEVEL.SBS_SID) SM
+   ) MS
+LEFT OUTER JOIN
+(SELECT SUBSIDIARY.SID AS SBS_SID,
+       SUBSIDIARY.SBS_NO,
+       SUBSIDIARY.SBS_NAME,
+       SUBSIDIARY.STYLE_DEF AS SBS_STYLE_DEF,
+       BASE_CURRENCY.BASE_CURRENCY_CODE AS SBS_BASE_CURRENCY_CODE,
+       BASE_CURRENCY.BASE_CURRENCY_NAME AS SBS_BASE_CURRENCY_NAME,
+       PRICE_LEVEL.PRICE_LVL AS SBS_ACTIVE_PRICE_LVL,
+       PRICE_LEVEL.PRICE_LVL_NAME AS SBS_ACTIVE_PRICE_LVL_NAME,
+       SEASON.SEASON_ID AS SBS_SEASON_ID,
+       SEASON.SEASON_CODE AS SBS_SEASON_CODE,
+       SEASON.SEASON_NAME AS SBS_SEASON_NAME,
+       SEASON.BEGIN_DATE AS SBS_SEASON_BEGIN,
+       SEASON.END_DATE AS SBS_SEASON_END,
+       SUBSIDIARY.DOC_NO_PREFIX AS SBS_DOC_NO_PREFIX,
+       CALENDAR.CAL_ID AS SBS_CAL_ID,
+       CALENDAR.CAL_TYPE AS SBS_CAL_TYPE,
+       CALENDAR.CAL_NAME AS SBS_CAL_NAME,
+       CALENDAR.FREQUENCY AS SBS_CAL_FREQUENCY,
+       CALENDAR.ANCHOR_DATE AS SBS_CAL_ANCHOR_DATE,
+       CALENDAR.BEGIN_DATE AS SBS_CAL_BEGIN,
+       CALENDAR.END_DATE AS SBS_CAL_END,
+       CALENDAR.PLAN_YEAR AS SBS_CAL_PLAN_YEAR,
+       SUBSIDIARY.STATUS AS SBS_STATUS,
+       SUBSIDIARY.MASTER AS SBS_MASTER,
+       SUBSIDIARY.DIM_UNITS AS SBS_DIM_UNITS,
+       SUBSIDIARY.WEIGHT_UNITS AS SBS_WEIGHT_UNITS,
+       CURRENCY.ALPHABETIC_CODE AS SBS_FOREIGN_CURRENCY_CODE,
+       CURRENCY.CURRENCY_NAME AS SBS_FOREIGN_CURRENCY_NAME,
+       RPS_LANGUAGE.LANGUAGE_NAME AS SBS_LANGUAGE_NAME,
+       COUNTRY.COUNTRY_CODE AS SBS_COUNTRY_CODE,
+       COUNTRY.COUNTRY_NAME AS SBS_COUNTRY_NAME,
+       SUBSIDIARY.PREFERENCES AS SBS_PREFERENCES,
+       SUBSIDIARY.ACTIVE AS SBS_ACTIVE,
+       SUBSIDIARY.AUTO_SEASON AS SBS_AUTO_SEASON,
+       SUBSIDIARY.SEASON_APPLIED_DATETIME AS SBS_SEASON_APPLIED_DATETIME
+  FROM RPSODS.SUBSIDIARY
+    LEFT OUTER JOIN (SELECT CURRENCY.SID,
+                            CURRENCY.ALPHABETIC_CODE AS BASE_CURRENCY_CODE,
+                            CURRENCY.CURRENCY_NAME AS BASE_CURRENCY_NAME
+        FROM RPSODS.CURRENCY) BASE_CURRENCY
+      ON SUBSIDIARY.BASE_CURRENCY_SID = BASE_CURRENCY.SID
+    LEFT OUTER JOIN RPSODS.PRICE_LEVEL
+      ON PRICE_LEVEL.SBS_SID = SUBSIDIARY.SID
+      AND SUBSIDIARY.ACTIVE_PRICE_LVL_SID = PRICE_LEVEL.SID
+    LEFT OUTER JOIN RPSODS.SEASON
+      ON SUBSIDIARY.ACTIVE_SEASON_SID = SEASON.SID
+    LEFT OUTER JOIN RPSODS.CALENDAR
+      ON SUBSIDIARY.CALENDAR_SID = CALENDAR.SID
+    LEFT OUTER JOIN RPSODS.CURRENCY
+      ON SUBSIDIARY.FOREIGN_CURRENCY_SID = CURRENCY.SID
+    LEFT OUTER JOIN RPSODS.RPS_LANGUAGE
+      ON SUBSIDIARY.LANGUAGE_SID = RPS_LANGUAGE.SID
+    LEFT OUTER JOIN RPSODS.COUNTRY
+      ON SUBSIDIARY.COUNTRY_SID = COUNTRY.SID
+   WHERE SBS_NO BETWEEN 0 and 239
+
+
+
+) MSB
+
+ON MS.SBS_SID = MSB.SBS_SID
+) SUB_STR
+INNER JOIN
+
+(SELECT ADJUSTMENT.SID,
+       ADJUSTMENT.CREATED_BY AS ADJ_CREATEDBY,
+       ADJUSTMENT.CREATED_DATETIME AS ADJ_CREATED_DATETIME,
+       ADJUSTMENT.MODIFIED_BY AS ADJ_MODIFIED_BY,
+       ADJUSTMENT.MODIFIED_DATETIME AS ADJ_MODIFIED_DATETIME,
+       ADJUSTMENT.CONTROLLER_SID AS ADJ_CONTROLLER_SID,
+       ADJUSTMENT.ORIGIN_APPLICATION AS ADJ_ORIGIN_APPLICATION,
+       ADJUSTMENT.POST_DATE AS ADJ_POST_DATE,
+       ADJUSTMENT.ROW_VERSION AS ADJ_ROW_VERSION,
+       ADJUSTMENT.TENANT_SID AS ADJ_TENANT_SID,
+       ADJUSTMENT.SBS_SID AS ADJ_SBS_SID,
+       ADJUSTMENT.STORE_SID AS ADJ_STORE_SID,
+       ADJUSTMENT.ADJ_NO,
+       ADJUSTMENT.ADJ_TYPE,
+       ADJUSTMENT.CREATING_DOC_NO AS ADJ_CREATING_DOC_NO,
+       ADJUSTMENT.CREATING_DOC_TYPE,
+       ADJUSTMENT.ORIG_STORE_SID,
+       ADJUSTMENT.ORIG_STATION AS ADJ_ORIG_STATION,
+       EMPLOYEE.EMPL_NO1 AS ADJ_EMPL_NO1,
+       EMPLOYEE.EMPL_NO2 AS ADJ_EMPL_NO2,
+       EMPLOYEE.EMPL_NAME AS ADJ_EMPL_NAME,
+       EMPLOYEE.FULL_NAME AS ADJ_EMPL_FULL_NAME,
+       EMPLOYEE.USER_NAME AS ADJ_EMPL_USERNAME,
+       PRICE_LEVEL.PRICE_LVL_NAME AS ADJ_PRICE_LVL_NAME,
+       PRICE_LEVEL.PRICE_LVL_DESCRIPTION AS ADJ_PRICE_LVL_DESCRIPTION,
+       WORKSTATION.WORKSTATION_NO AS ADJ_WORKSTATION_NO,
+       WORKSTATION.WORKSTATION AS ADJ_WORKSTATION,
+       WORKSTATION.WORKSTATION_TYPE AS ADJ_WORKSTATION_TYPE,
+       ADJUSTMENT.STATUS,
+       TAX_AREA.TAX_AREA_NAME AS ADJ_TAX_AREA_NAME,
+       TAX_AREA2.TAX_AREA_NAME AS ADJ_TAX_AREA2_NAME,
+       ADJUSTMENT.USE_VAT AS ADJ_USE_VAT,
+       ADJUSTMENT.AUDITED AS ADJ_AUDITED,
+       ADJUSTMENT.CMS AS ADJ_CMS,
+       ADJUSTMENT.VERIFIED AS ADJ_VERIFIED,
+       ADJUSTMENT.WS_SEQ_NO AS ADJ_WS_SEQ_NO,
+       ADJUSTMENT.HELD AS ADJ_HELD,
+       ADJUSTMENT.CONTROLLER AS ADJ_CONTROLLER,
+       ADJUSTMENT.ORIG_CONTROLLER AS ADJ_ORIG_CONTROLLER,
+       CB_EMPLOYEE.EMPL_NAME AS ADJ_CREATEDBY_NAME,
+       CB_EMPLOYEE.FULL_NAME AS ADJ_CREATEDBY_FULL_NAME,
+       MB_EMPLOYEE.EMPL_NAME AS ADJ_MODIFIEDBY_NAME,
+       MB_EMPLOYEE.FULL_NAME AS ADJ_MODIFIEDBY_FULL_NAME,
+       ADJUSTMENT.DOC_REF_NO AS ADJ_DOC_REF_NO,         
+       ADJUSTMENT.NOTE AS ADJ_NOTE,
+       ADJUSTMENT.GL_FLAG AS ADJ_GL_FLAG,
+       ADJUSTMENT.COPIED_FLAG AS ADJ_COPIED_FLAG,
+       ADJUSTMENT.REVERSED_FLAG AS ADJ_REVERSED_FLAG,
+       ADJUSTMENT.TOT_ORIG_QTY AS ADJ_TOT_ORIG_QTY,
+       ADJUSTMENT.TOT_ADJ_QTY AS ADJ_TOT_ADJ_QTY,
+       ADJUSTMENT.TOT_ORIG_EXT_COST AS ADJ_TOT_ORIG_EXT_COST,
+       ADJUSTMENT.TOT_ORIG_EXT_PRICE AS ADJ_TOT_ORIG_EXT_PRICE,
+       ADJUSTMENT.TOT_ADJ_EXT_PRICE AS ADJ_TOT_ADJ_EXT_PRICE,
+       ADJUSTMENT.TOT_ADJ_EXT_COST AS ADJ_TOT_ADJ_EXT_COST,
+       ADJUSTMENT.TOT_ORIG_EXT_PRICE_WO_TAX AS ADJ_TOT_ORIG_EXT_PRICE_WO_TAX,
+       ADJUSTMENT.TOT_ADJ_EXT_PRICE_WO_TAX AS ADJ_TOT_ADJ_EXT_PRICE_WO_TAX,
+       ADJUSTMENT.TOT_ORIG_EXT_PRICE_W_TAX AS ADJ_TOT_ORIG_EXT_PRICE_W_TAX,
+       ADJUSTMENT.TOT_ADJ_EXT_PRICE_W_TAX AS ADJ_TOT_ADJ_EXT_PRICE_W_TAX,
+       ADJUSTMENT.EXTERNAL_TRANSFER_STATUS,
+       DOC_REASON.REASON_ID AS ADJ_DOC_REASON_ID,
+       DOC_REASON.REASON_TYPE AS ADJ_DOC_REASON_TYPE,
+       DOC_REASON.NAME AS ADJ_DOC_REASON_NAME,
+       DOC_REASON.DESCRIPTION AS ADJ_DOC_REASON_DESCRIPTION,
+       ADJ_REASON.REASON_ID AS ADJ_REASON_ID,
+       ADJ_REASON.REASON_TYPE AS ADJ_REASON_TYPE,
+       ADJ_REASON.NAME AS ADJ_REASON_NAME,
+       ADJ_REASON.DESCRIPTION AS ADJ_REASON_DESCRIPTION
+  FROM RPSODS.ADJUSTMENT
+    LEFT OUTER JOIN RPSODS.EMPLOYEE
+      ON ADJUSTMENT.CLERK_SID = EMPLOYEE.SID
+      AND ADJUSTMENT.SBS_SID = EMPLOYEE.SBS_SID
+    LEFT OUTER JOIN RPSODS.PRICE_LEVEL
+      ON ADJUSTMENT.PRICE_LVL_SID = PRICE_LEVEL.SID
+      AND ADJUSTMENT.STORE_SID = PRICE_LEVEL.SBS_SID
+    LEFT OUTER JOIN RPSODS.WORKSTATION
+      ON ADJUSTMENT.WORKSTATION_SID = WORKSTATION.SID
+      AND WORKSTATION.SBS_SID = ADJUSTMENT.SBS_SID
+      AND ADJUSTMENT.STORE_SID = WORKSTATION.STORE_SID
+    LEFT OUTER JOIN RPSODS.TAX_AREA
+      ON ADJUSTMENT.TAX_AREA_SID = TAX_AREA.SID
+      AND TAX_AREA.SBS_SID = ADJUSTMENT.SBS_SID
+    LEFT OUTER JOIN RPSODS.TAX_AREA TAX_AREA2
+      ON ADJUSTMENT.TAX_AREA_SID = TAX_AREA2.SID
+      AND ADJUSTMENT.TAX_AREA2_SID = TAX_AREA2.SID
+      AND TAX_AREA2.SBS_SID = ADJUSTMENT.SBS_SID
+    LEFT OUTER JOIN RPSODS.EMPLOYEE CB_EMPLOYEE
+      ON ADJUSTMENT.CREATEDBY_SID = CB_EMPLOYEE.SID
+      AND CB_EMPLOYEE.SBS_SID = ADJUSTMENT.SBS_SID
+    LEFT OUTER JOIN RPSODS.EMPLOYEE MB_EMPLOYEE
+      ON ADJUSTMENT.SBS_SID = MB_EMPLOYEE.SBS_SID
+      AND ADJUSTMENT.MODIFIEDBY_SID = MB_EMPLOYEE.SID
+   
+    LEFT OUTER JOIN RPSODS.PREF_REASON DOC_REASON
+      ON ADJUSTMENT.DOC_REASON_SID = DOC_REASON.SID
+      AND ADJUSTMENT.DOC_REASON_SID = DOC_REASON.SID
+      AND ADJUSTMENT.DOC_REASON_SID = DOC_REASON.SID
+      AND ADJUSTMENT.DOC_REASON_SID = DOC_REASON.SID
+      AND ADJUSTMENT.SBS_SID = DOC_REASON.SBS_SID
+    LEFT OUTER JOIN RPSODS.PREF_REASON ADJ_REASON
+      ON ADJUSTMENT.ADJ_REASON_SID = ADJ_REASON.SID
+      AND ADJUSTMENT.ADJ_REASON_SID = ADJ_REASON.SID
+      AND ADJUSTMENT.SBS_SID = ADJ_REASON.SBS_SID
+WHERE ADJUSTMENT.CREATED_DATETIME BETWEEN STR_TO_DATE('01/08/2023 00:00:00', '%d/%m/%Y %H:%i:%s') AND STR_TO_DATE('31/08/2023 23:59:59', '%d/%m/%Y %H:%i:%s')) ADJ
+
+
+ON    ADJ.ADJ_STORE_SID = SUB_STR.STORE_SID 
+  AND ADJ.ADJ_SBS_SID = SUB_STR.SBS_SID
+WHERE SUB_STR.STORE_SID is not null
