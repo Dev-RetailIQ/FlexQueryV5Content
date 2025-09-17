@@ -26,7 +26,7 @@ AlignmentHorz=0
 Index=0
 Visible="False"
 SortOrder="soAscending"
-SortIndex=2
+SortIndex=-1
 WasVisibleBeforeGrouping="True"
 Expression=""
 
@@ -41,7 +41,7 @@ AlignmentHorz=0
 Index=1
 Visible="False"
 SortOrder="soAscending"
-SortIndex=1
+SortIndex=-1
 WasVisibleBeforeGrouping="True"
 Expression=""
 
@@ -56,7 +56,7 @@ AlignmentHorz=0
 Index=2
 Visible="False"
 SortOrder="soAscending"
-SortIndex=0
+SortIndex=-1
 WasVisibleBeforeGrouping="True"
 Expression=""
 
