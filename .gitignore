@@ -1,9 +1,8 @@
 __history
-*.abs
 *.bmp
-*.dll
 *.drc
 *.exx
+*.exe
 *.gif
 *.jpg
 *.jpeg
@@ -13,8 +12,13 @@ __history
 *.nupkg
 *.png
 *.rsm
-*.exe
 *.user
 *.zip
 *.7z
 .vs/
+
+# Runtime user data — machine-specific, not source content
+Content Creation/Users/Users.ABS
+Content Creation/Users/Connections.abs
+Content Creation/Users/*/settings.abs
+Content Creation/Users/*/Settings.abs

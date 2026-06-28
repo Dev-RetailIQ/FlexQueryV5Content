@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard CurrencyCulture="en-NZ">
+  <Title Text="Dashboard" />
+      <ResultSchema>
+        <DataSet Name="SQL Data Source 1">
+          <View Name="Query">
+            <Field Name = "SBS_NO" Type = "Integer" />
+            <Field Name = "STORE_NO" Type = "Integer" />
+            <Field Name = "DOC_SID" Type = "LargeInt" />
+            <Field Name = "DOC_DATE" Type = "DateTime" />
+            <Field Name = "CUST_FLD" Type = "WideString" />
+            <Field Name = "CUST_FLD_BIT_SETTINGS" Type = "Float" />
+            <Field Name = "PROC_STATUS" Type = "LargeInt" />
+            <Field Name = "REVA" Type = "Float" />
+            <Field Name = "CAR" Type = "Float" />
+            <Field Name = "VFAP" Type = "Float" />
+            <Field Name = "SHOPPERTRAK" Type = "Float" />
+            <Field Name = "ZAP" Type = "Float" />
+            <Field Name = "SET_REVA" Type = "Float" />
+            <Field Name = "SET_CAR" Type = "Float" />
+            <Field Name = "SET_VFAP" Type = "Float" />
+            <Field Name = "SET_SHOPPERTRAK" Type = "Float" />
+            <Field Name = "SET_ZAP" Type = "Float" />
+            <Field Name = "UNSET_REVA" Type = "Float" />
+            <Field Name = "UNSET_CAR" Type = "Float" />
+            <Field Name = "UNSET_VFAP" Type = "Float" />
+            <Field Name = "UNSET_SHOPPERTRAK" Type = "Float" />
+            <Field Name = "UNSET_ZAP" Type = "Float" />
+          </View>
+        </DataSet>
+      </ResultSchema>
+</Dashboard>

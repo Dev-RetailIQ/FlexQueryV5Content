@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard CurrencyCulture="en-NZ">
+  <Title Text="Dashboard" />
+      <ResultSchema>
+        <DataSet Name="SQL Data Source 1">
+          <View Name="Query">
+            <Field Name = "SBS_NO" Type = "Integer" />
+            <Field Name = "SBS_NAME" Type = "WideString" />
+            <Field Name = "COUNTRY_NAME" Type = "WideString" />
+            <Field Name = "HOME_SBS_NO" Type = "Integer" />
+            <Field Name = "HOME_SBS_NAME" Type = "WideString" />
+            <Field Name = "BASE_SBS_NO" Type = "Integer" />
+            <Field Name = "BASE_SBS_NAME" Type = "WideString" />
+            <Field Name = "ACTIVE" Type = "SmallInt" />
+            <Field Name = "EMPL_ID" Type = "LargeInt" />
+            <Field Name = "EMPL_CODE" Type = "WideString" />
+            <Field Name = "LOGIN_CODE" Type = "WideString" />
+            <Field Name = "FULL_NAME" Type = "WideString" />
+            <Field Name = "DESCRIPTION" Type = "WideString" />
+            <Field Name = "JOB_NAME" Type = "WideString" />
+            <Field Name = "COMM_LVL" Type = "WideString" />
+            <Field Name = "DRAWER" Type = "Integer" />
+            <Field Name = "TIME_SHIFT_NO" Type = "Integer" />
+            <Field Name = "MAX_DISC_PERC" Type = "Float" />
+            <Field Name = "HIRE_DATE" Type = "DateTime" />
+            <Field Name = "SBS_1" Type = "WideString" />
+            <Field Name = "SBS_2" Type = "WideString" />
+            <Field Name = "SBS_3" Type = "WideString" />
+            <Field Name = "SBS_4" Type = "WideString" />
+            <Field Name = "SBS_5" Type = "WideString" />
+            <Field Name = "SBS_6" Type = "WideString" />
+            <Field Name = "SBS_7" Type = "WideString" />
+            <Field Name = "SBS_8" Type = "WideString" />
+            <Field Name = "SBS_9" Type = "WideString" />
+            <Field Name = "SBS_10" Type = "WideString" />
+          </View>
+        </DataSet>
+      </ResultSchema>
+</Dashboard>

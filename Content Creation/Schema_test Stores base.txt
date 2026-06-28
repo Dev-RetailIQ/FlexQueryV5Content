@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard CurrencyCulture="en-NZ">
+  <Title Text="Dashboard" />
+      <ResultSchema>
+        <DataSet Name="SQL Data Source 1">
+          <View Name="Query">
+            <Field Name = "SBS_NO" Type = "Integer" />
+            <Field Name = "STORE_NO" Type = "Integer" />
+            <Field Name = "STORE_CLASS_NAME" Type = "WideString" />
+            <Field Name = "STORE_TYPE_NAME" Type = "WideString" />
+            <Field Name = "REGION" Type = "WideString" />
+            <Field Name = "DISTRICT" Type = "WideString" />
+            <Field Name = "STORE_CODE" Type = "WideString" />
+            <Field Name = "GLOB_STORE_CODE" Type = "WideString" />
+            <Field Name = "STORE_PRICE_LVL" Type = "Integer" />
+            <Field Name = "STORE_PRICE_LVL_NAME" Type = "WideString" />
+            <Field Name = "STORE_TAX_AREA" Type = "WideString" />
+            <Field Name = "STORE_TAX_AREA2" Type = "WideString" />
+            <Field Name = "STORE_NAME" Type = "WideString" />
+            <Field Name = "STORE_ADDR1" Type = "WideString" />
+            <Field Name = "STORE_ADDR2" Type = "WideString" />
+            <Field Name = "STORE_ADDR3" Type = "WideString" />
+            <Field Name = "STORE_ADDR4" Type = "WideString" />
+            <Field Name = "STORE_ADDR5" Type = "WideString" />
+            <Field Name = "STORE_ADDR6" Type = "WideString" />
+            <Field Name = "STORE_ZIP" Type = "WideString" />
+            <Field Name = "STORE_PHONE1" Type = "WideString" />
+            <Field Name = "STORE_PHONE2" Type = "WideString" />
+            <Field Name = "STORE_FISCAL_CODE" Type = "WideString" />
+            <Field Name = "TOTAL_SURFACE" Type = "Float" />
+            <Field Name = "DISPLAY_SURFACE" Type = "Float" />
+            <Field Name = "WINDOWS" Type = "Float" />
+            <Field Name = "FLOORS" Type = "Integer" />
+            <Field Name = "FULL_TIME_EMPL" Type = "LargeInt" />
+            <Field Name = "PART_TIME_EMPL" Type = "LargeInt" />
+            <Field Name = "SEASON_EMPL" Type = "LargeInt" />
+            <Field Name = "NUM_POS" Type = "LargeInt" />
+            <Field Name = "STORE_CAL_TYPE" Type = "Float" />
+            <Field Name = "STORE_CAL_NAME" Type = "WideString" />
+            <Field Name = "STORE_CAL_FREQUENCY" Type = "Float" />
+            <Field Name = "STORE_CAL_ANCHOR_DATE" Type = "DateTime" />
+            <Field Name = "STORE_CAL_BEGIN_DATE" Type = "DateTime" />
+            <Field Name = "STORE_CAL_END_DATE" Type = "DateTime" />
+            <Field Name = "STORE_CAL_PLAN_YEAR" Type = "Float" />
+            <Field Name = "STORE_ACTIVE" Type = "SmallInt" />
+            <Field Name = "STORE_SALES_TARGET_PC" Type = "Float" />
+            <Field Name = "STORE_CONTROLLER" Type = "Integer" />
+            <Field Name = "USE_STORE_CURRENCY" Type = "SmallInt" />
+            <Field Name = "STORE_UDF1" Type = "WideString" />
+            <Field Name = "STORE_UDF2" Type = "WideString" />
+            <Field Name = "STORE_UDF3" Type = "WideString" />
+            <Field Name = "STORE_UDF4" Type = "WideString" />
+            <Field Name = "STORE_MODIFIED_DATE" Type = "TimeStampOffset" />
+            <Field Name = "STORE_CMS_POST_DATE" Type = "DateTime" />
+            <Field Name = "CAT_INCL_FLAG" Type = "SmallInt" />
+            <Field Name = "STORE_PREF_CARRIER" Type = "WideString" />
+            <Field Name = "STORE_BASE_PRICE_LVL" Type = "Integer" />
+            <Field Name = "STORE_BASE_PRICE_LVL_NAME" Type = "WideString" />
+            <Field Name = "STORE_CMPR_PRICE_LVL" Type = "Integer" />
+            <Field Name = "STORE_CMPR_PRICE_LVL_NAME" Type = "WideString" />
+            <Field Name = "WEB_STORE" Type = "SmallInt" />
+            <Field Name = "STORE_ACTIVATION_DATE" Type = "DateTime" />
+            <Field Name = "STORE_REGION_NAME" Type = "WideString" />
+          </View>
+        </DataSet>
+      </ResultSchema>
+</Dashboard>

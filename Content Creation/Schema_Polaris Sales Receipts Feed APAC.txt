@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard CurrencyCulture="en-NZ">
+  <Title Text="Dashboard" />
+      <ResultSchema>
+        <DataSet Name="SQL Data Source 1">
+          <View Name="Query">
+            <Field Name = "SBS_NO" Type = "Integer" />
+            <Field Name = "RETAILSTOREID" Type = "WideString" />
+            <Field Name = "BUSINESSDAYDATE" Type = "WideString" />
+            <Field Name = "TRANSTYPECODE" Type = "WideString" />
+            <Field Name = "WORKSTATIONID" Type = "Integer" />
+            <Field Name = "INVC_SID" Type = "LargeInt" />
+            <Field Name = "TRANSNUMBER" Type = "LargeInt" />
+            <Field Name = "BEGINTIMESTAMP" Type = "WideString" />
+            <Field Name = "ENDTIMESTAMP" Type = "WideString" />
+            <Field Name = "DEPARTMENT" Type = "WideString" />
+            <Field Name = "CLERK_ID" Type = "LargeInt" />
+            <Field Name = "OPERATORID" Type = "WideString" />
+            <Field Name = "GLOBAL_DISC_AMT" Type = "Float" />
+            <Field Name = "ROUND_AMT" Type = "Float" />
+            <Field Name = "FNAME" Type = "WideString" />
+            <Field Name = "LNAME" Type = "WideString" />
+            <Field Name = "ADDR1" Type = "WideString" />
+            <Field Name = "CITY" Type = "WideString" />
+            <Field Name = "STATE" Type = "WideString" />
+            <Field Name = "ZIP" Type = "WideString" />
+            <Field Name = "COUNTRY" Type = "WideString" />
+            <Field Name = "EMAIL" Type = "WideString" />
+            <Field Name = "PHONE" Type = "WideString" />
+            <Field Name = "CUST_ID" Type = "LargeInt" />
+            <Field Name = "TAX_AREA_NAME" Type = "WideString" />
+            <Field Name = "TAX_AREA2_NAME" Type = "WideString" />
+            <Field Name = "TENDERS" Type = "WideMemo" />
+            <Field Name = "ITEM_POS" Type = "Integer" />
+            <Field Name = "RETURNREASONCODE" Type = "WideString" />
+            <Field Name = "DISCREASONCODE" Type = "WideString" />
+            <Field Name = "ITEMID" Type = "Float" />
+            <Field Name = "RETAILQUANTITY" Type = "Float" />
+            <Field Name = "SALESAMOUNT" Type = "Float" />
+            <Field Name = "NORMALSALESAMT" Type = "Float" />
+            <Field Name = "LINEDISCAMT" Type = "Float" />
+            <Field Name = "ENTRYMETHODCODE" Type = "WideString" />
+            <Field Name = "ORIGRETAILSTOREID_IT" Type = "WideString" />
+            <Field Name = "ORIGBUSINESSDAYDATE_IT" Type = "WideString" />
+            <Field Name = "ORIGWORKSTATIONID_IT" Type = "Integer" />
+            <Field Name = "ORIGTRANSNUMBER_IT" Type = "LargeInt" />
+            <Field Name = "TAXNUMBER" Type = "Float" />
+            <Field Name = "TAXTYPECODE" Type = "WideString" />
+            <Field Name = "TAXAMOUNT1" Type = "Float" />
+            <Field Name = "TAXCODE1" Type = "WideString" />
+            <Field Name = "TAXAMOUNT2" Type = "Float" />
+            <Field Name = "TAXCODE2" Type = "WideString" />
+            <Field Name = "BALANCINGAMT" Type = "Float" />
+          </View>
+        </DataSet>
+      </ResultSchema>
+</Dashboard>

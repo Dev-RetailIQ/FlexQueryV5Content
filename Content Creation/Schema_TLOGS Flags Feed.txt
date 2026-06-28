@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard CurrencyCulture="en-NZ">
+  <Title Text="Dashboard" />
+      <ResultSchema>
+        <DataSet Name="SQL Data Source 1">
+          <View Name="Query">
+            <Field Name = "SBS_NO" Type = "Integer" />
+            <Field Name = "STORE_NO" Type = "Integer" />
+            <Field Name = "DOC_SID" Type = "LargeInt" />
+            <Field Name = "DOC_NO" Type = "LargeInt" />
+            <Field Name = "DOC_DATE" Type = "DateTime" />
+            <Field Name = "CUST_FLD" Type = "WideString" />
+            <Field Name = "CUST_BITS" Type = "Float" />
+            <Field Name = "PROC_STATUS" Type = "LargeInt" />
+            <Field Name = "PROC_BITS" Type = "Float" />
+            <Field Name = "REVA" Type = "Float" />
+            <Field Name = "CAR" Type = "Float" />
+            <Field Name = "FLAG3" Type = "Float" />
+            <Field Name = "FLAG4" Type = "Float" />
+            <Field Name = "FLAG5" Type = "Float" />
+            <Field Name = "FLAG6" Type = "Float" />
+            <Field Name = "FLAG7" Type = "Float" />
+            <Field Name = "FLAG8" Type = "Float" />
+            <Field Name = "FLAG9" Type = "Float" />
+            <Field Name = "FLAG10" Type = "Float" />
+            <Field Name = "VFAP" Type = "Float" />
+            <Field Name = "SHOPPERTRAK" Type = "Float" />
+            <Field Name = "ZAP" Type = "Float" />
+            <Field Name = "SET_CF_REVA" Type = "Float" />
+            <Field Name = "SET_CF_CAR" Type = "Float" />
+            <Field Name = "SET_CF_FLAG3" Type = "Float" />
+            <Field Name = "SET_CF_FLAG4" Type = "Float" />
+            <Field Name = "SET_CF_FLAG5" Type = "Float" />
+            <Field Name = "SET_CF_FLAG6" Type = "Float" />
+            <Field Name = "SET_CF_FLAG7" Type = "Float" />
+            <Field Name = "SET_CF_FLAG8" Type = "Float" />
+            <Field Name = "SET_CF_FLAG9" Type = "Float" />
+            <Field Name = "SET_CF_FLAG10" Type = "Float" />
+            <Field Name = "SET_PS_VFAP" Type = "Float" />
+            <Field Name = "SET_PS_SHOPPERTRAK" Type = "Float" />
+            <Field Name = "SET_PS_ZAP" Type = "Float" />
+            <Field Name = "UNSET_CF_REVA" Type = "Float" />
+            <Field Name = "UNSET_CF_CAR" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG3" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG4" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG5" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG6" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG7" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG8" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG9" Type = "Float" />
+            <Field Name = "UNSET_CF_FLAG10" Type = "Float" />
+            <Field Name = "UNSET_PS_VFAP" Type = "Float" />
+            <Field Name = "UNSET_PS_SHOPPERTRAK" Type = "Float" />
+            <Field Name = "UNSET_PS_ZAP" Type = "Float" />
+          </View>
+        </DataSet>
+      </ResultSchema>
+</Dashboard>
